@@ -5,62 +5,190 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/hbo-max.xml</link>
     <description>Películas y series estrenadas disponibles en Max. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Wed, 30 Dec 2026 02:10:23 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 02:27:35 +0000</lastBuildDate>
     <item>
-      <title>Top Trumps: The Comedy Pack (2026)</title>
-      <link>https://www.themoviedb.org/tv/329437</link>
-      <guid isPermaLink="false">tmdb-tv-329437</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/rwngFpJ5rQ02Ek2nsFHBUQqHHdI.jpg" type="image/jpeg" length="0"/>
+      <title>En Tierra Lejana — T03E16: 79. Bölüm</title>
+      <link>https://trakt.tv/shows/far-away/seasons/3/episodes/16</link>
+      <guid isPermaLink="false">trakt-episode-14400010</guid>
+      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Una doctora que vive en Canadá cuya vida da un giro inesperado tras la repentina muerte de su esposo. Cuando regresa con su pequeño hijo al pueblo natal de su marido, Mardin, Turquía, para lo que pensaba sería una breve despedida, se ve arrastrada a un mundo gobernado por poderosas tradiciones, secretos enterrados y despiadadas rivalidades familiares.&lt;/p&gt;</description>
+      <pubDate>Mon, 28 Dec 2026 17:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/3B6KkxzOj3P3zxfPExbbbVXtzeo.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Fixer Upper: Chip Bought a Mansion (2026)</title>
-      <link>https://www.themoviedb.org/tv/339979</link>
-      <guid isPermaLink="false">tmdb-tv-339979</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/g0lDISbZAhHprp5nSEYeteIeGLd.jpg" type="image/jpeg" length="0"/>
+      <title>Dragon Ball Super: Beerus — T01E12: Universe 6's God of Destruction</title>
+      <link>https://trakt.tv/shows/dragon-ball-super-beerus/seasons/1/episodes/12</link>
+      <guid isPermaLink="false">trakt-episode-14538271</guid>
+      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Años después de la derrota de Majin Buu, la Tierra ha recuperado la paz. Sin embargo, cuando Beerus, el Dios de la Destrucción, despierta, dicha paz se ve truncada. Atraído a la Tierra por los rumores sobre el Saiyan que derrotó a Freezer, Beerus busca desafiar a Goku con un poder capaz de destruir planetas enteros. Ahora, Goku y sus aliados deben enfrentarse a Beerus en una batalla que sacudirá el universo.&lt;/p&gt;</description>
+      <pubDate>Sun, 27 Dec 2026 14:15:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/kIDWT8gOEu6AufLKvT3Zq0gRodh.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Harry Potter (2026)</title>
-      <link>https://www.themoviedb.org/tv/224377</link>
-      <guid isPermaLink="false">tmdb-tv-224377</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Harry Potter no tiene nada de especial, o al menos eso es lo que le dice su tía Petunia. Pero cuando llega una misteriosa carta de admisión en el Colegio Hogwarts de Magia y Hechicería se abre la puerta a un mundo oculto de magia, amistad y aventura. Sin embargo, tras los muros encantados de Hogwarts se esconden oscuros secretos. Harry debe encontrar el coraje para demostrar su valía frente al mago más oscuro de todos.&lt;/p&gt;</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Así es Florida, tío — T03E04: Rockstar</title>
+      <link>https://trakt.tv/shows/it-s-florida-man/seasons/3/episodes/4</link>
+      <guid isPermaLink="false">trakt-episode-14648329</guid>
+      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Esta serie de comedia nocturna destaca las historias más impactantes del Estado del Sol, recreadas por algunos de los favoritos de Hollywood.&lt;/p&gt;</description>
+      <pubDate>Sat, 26 Dec 2026 04:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/hbWqmgF9NYU2ATBWqvhLnOCeW2V.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Harry Potter — T01E01: The Boy Who Lived</title>
+      <link>https://trakt.tv/shows/harry-potter/seasons/1/episodes/1</link>
+      <guid isPermaLink="false">trakt-episode-7477963</guid>
+      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Harry Potter no tiene nada de especial, o al menos eso es lo que le dice su tía Petunia. Pero cuando llega una misteriosa carta de admisión en el Colegio Hogwarts de Magia y Hechicería se abre la puerta a un mundo oculto de magia, amistad y aventura. Sin embargo, tras los muros encantados de Hogwarts se esconden oscuros secretos. Harry debe encontrar el coraje para demostrar su valía frente al mago más oscuro de todos.&lt;/p&gt;</description>
+      <pubDate>Fri, 25 Dec 2026 05:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>너의 그라운드 (2026)</title>
-      <link>https://www.themoviedb.org/tv/302986</link>
-      <guid isPermaLink="false">tmdb-tv-302986</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/u6lLmH2AyIHhi2gRS7eOoYAbMF7.jpg" type="image/jpeg" length="0"/>
+      <title>Harry Potter — T01E02: The Sorting Hat</title>
+      <link>https://trakt.tv/shows/harry-potter/seasons/1/episodes/2</link>
+      <guid isPermaLink="false">trakt-episode-14720427</guid>
+      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Harry Potter no tiene nada de especial, o al menos eso es lo que le dice su tía Petunia. Pero cuando llega una misteriosa carta de admisión en el Colegio Hogwarts de Magia y Hechicería se abre la puerta a un mundo oculto de magia, amistad y aventura. Sin embargo, tras los muros encantados de Hogwarts se esconden oscuros secretos. Harry debe encontrar el coraje para demostrar su valía frente al mago más oscuro de todos.&lt;/p&gt;</description>
+      <pubDate>Fri, 25 Dec 2026 05:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Breaking Alcatraz: New Evidence (2026)</title>
-      <link>https://www.themoviedb.org/tv/346243</link>
-      <guid isPermaLink="false">tmdb-tv-346243</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/3mS61NuI20LPcZlbBju4FAFNK6O.jpg" type="image/jpeg" length="0"/>
+      <title>Totally Spies ! — T08E18: Episode 18</title>
+      <link>https://trakt.tv/shows/totally-spies/seasons/8/episodes/18</link>
+      <guid isPermaLink="false">trakt-episode-14372756</guid>
+      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Clover, Alex y Sam tres chicas adolescentes de Beverly Hills que se convierten en agentes secretas internacionales para la Organización Mundial de Protección Humana.&lt;/p&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 07:45:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/gbmN2y9Dqm6XKEev1kd8GkGLLn.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Gary Gulman: Grandiloquent (2026)</title>
-      <link>https://www.themoviedb.org/movie/1859842</link>
-      <guid isPermaLink="false">tmdb-movie-1859842</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/i7nb7CE5ubne1BY5h17l4UROEri.jpg" type="image/jpeg" length="0"/>
+      <title>House Hunters International — T217E01: Second Chances in Amsterdam</title>
+      <link>https://trakt.tv/shows/house-hunters-international/seasons/217/episodes/1</link>
+      <guid isPermaLink="false">trakt-episode-14722156</guid>
+      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 03:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/q0zY5AbqOhCghYWWwzpfT7dhcfb.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>ted: the animated series (2026)</title>
-      <link>https://www.themoviedb.org/tv/291074</link>
-      <guid isPermaLink="false">tmdb-tv-291074</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/gs9wen73Ct7IIEADgYmEa5viOVt.jpg" type="image/jpeg" length="0"/>
+      <title>Beat Bobby Flay — T45E06: Holiday Throwdown: Bahhh Humbug</title>
+      <link>https://trakt.tv/shows/beat-bobby-flay/seasons/45/episodes/6</link>
+      <guid isPermaLink="false">trakt-episode-14632198</guid>
+      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 02:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/kSFEIZS3HplqY1uN9U1GR0aEKlP.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>En Tierra Lejana — T03E15: 78. Bölüm</title>
+      <link>https://trakt.tv/shows/far-away/seasons/3/episodes/15</link>
+      <guid isPermaLink="false">trakt-episode-14400009</guid>
+      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Una doctora que vive en Canadá cuya vida da un giro inesperado tras la repentina muerte de su esposo. Cuando regresa con su pequeño hijo al pueblo natal de su marido, Mardin, Turquía, para lo que pensaba sería una breve despedida, se ve arrastrada a un mundo gobernado por poderosas tradiciones, secretos enterrados y despiadadas rivalidades familiares.&lt;/p&gt;</description>
+      <pubDate>Mon, 21 Dec 2026 17:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/3B6KkxzOj3P3zxfPExbbbVXtzeo.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Los diarios de la boticaria — T00E63: The Maomao Diaries: Screeches</title>
+      <link>https://trakt.tv/shows/the-apothecary-diaries/seasons/0/episodes/63</link>
+      <guid isPermaLink="false">trakt-episode-14770324</guid>
+      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Maomao llevaba una vida tranquila ayudando a su padre, un boticario. Todo cambia el día que la venden como sirvienta al palacio del emperador, pero la vida entre nobles y realeza no es para ella. Cuando la familia imperial enferma, ella decide intervenir para encontrar una cura, lo que llama la atención de Jinshi, un guapo oficial de palacio que decide ascenderla como dama de compañía de una de las concubinas del emperador. ¡Su habilidad con la medicina la hará conocida en el palacio por ayudar a resolver muchos misterios!&lt;/p&gt;</description>
+      <pubDate>Mon, 21 Dec 2026 14:40:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>La edad dorada — T04E08: Break the Glass</title>
+      <link>https://trakt.tv/shows/the-gilded-age/seasons/4/episodes/8</link>
+      <guid isPermaLink="false">trakt-episode-14411096</guid>
+      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;La Edad Dorada comienza en 1882 con la mudanza de la joven Marian Brook de la zona rural de Pensilvania a la ciudad de Nueva York después de la muerte de su padre para vivir con sus tías adineradas Agnes van Rhijn y Ada Brook. Acompañada por Peggy Scott, una aspirante a escritora que busca un nuevo comienzo, Marian se ve envuelta de forma inesperada en una guerra social entre una de sus tías, hija de la vieja riqueza, y sus vecinos tremendamente ricos, un magnate ferroviario despiadado y su ambiciosa esposa, George y Bertha Russell. Expuesta a un mundo al borde de la Edad moderna, ¿Marian seguirá las reglas ya establecidas por la sociedad o forjará su propio camino?&lt;/p&gt;</description>
+      <pubDate>Mon, 21 Dec 2026 02:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/afUVsProh46h31w2EvL7qyHXrqj.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Dragon Ball Super: Beerus — T01E11: Climax 'F'</title>
+      <link>https://trakt.tv/shows/dragon-ball-super-beerus/seasons/1/episodes/11</link>
+      <guid isPermaLink="false">trakt-episode-14538269</guid>
+      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Años después de la derrota de Majin Buu, la Tierra ha recuperado la paz. Sin embargo, cuando Beerus, el Dios de la Destrucción, despierta, dicha paz se ve truncada. Atraído a la Tierra por los rumores sobre el Saiyan que derrotó a Freezer, Beerus busca desafiar a Goku con un poder capaz de destruir planetas enteros. Ahora, Goku y sus aliados deben enfrentarse a Beerus en una batalla que sacudirá el universo.&lt;/p&gt;</description>
+      <pubDate>Sun, 20 Dec 2026 14:15:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/kIDWT8gOEu6AufLKvT3Zq0gRodh.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Así es Florida, tío — T03E03: Cobra</title>
+      <link>https://trakt.tv/shows/it-s-florida-man/seasons/3/episodes/3</link>
+      <guid isPermaLink="false">trakt-episode-14648328</guid>
+      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Esta serie de comedia nocturna destaca las historias más impactantes del Estado del Sol, recreadas por algunos de los favoritos de Hollywood.&lt;/p&gt;</description>
+      <pubDate>Sat, 19 Dec 2026 04:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/hbWqmgF9NYU2ATBWqvhLnOCeW2V.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Diners, Drive-Ins and Dives — T57E09: Butcher, Baker and Pizza Maker</title>
+      <link>https://trakt.tv/shows/diners-drive-ins-and-dives/seasons/57/episodes/9</link>
+      <guid isPermaLink="false">trakt-episode-14730618</guid>
+      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
+      <pubDate>Sat, 19 Dec 2026 02:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/tKtxE1KzqKDg3HIXNnlr7VpuWzd.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>La fiebre del oro — T17E12: Catch Tony if You Can</title>
+      <link>https://trakt.tv/shows/gold-rush/seasons/17/episodes/12</link>
+      <guid isPermaLink="false">trakt-episode-14731169</guid>
+      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;El oro es sinónimo de riqueza y lujo pero, como bien saben los espectadores de DMAX, detrás de la extracción del metal más preciado del mundo se esconden historias dramáticas y terribles, protagonizas por hombres que ponen sus cuerpos y sus mentes al límite para superar a los elementos y conseguir, finalmente, el preciado tesoro.&lt;/p&gt;</description>
+      <pubDate>Sat, 19 Dec 2026 01:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/7phPrvswZeLQDc0n381q6xmgJGw.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Bob Esponja — T18E03: The Family Worm</title>
+      <link>https://trakt.tv/shows/spongebob-squarepants/seasons/18/episodes/3</link>
+      <guid isPermaLink="false">trakt-episode-14591663</guid>
+      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Cerca del Atolón Bikini, a algunas leguas bajo el mar, en una ciudad submarina llamada Fondo de Bikini, vive Bob Esponja. No tiene un modo lógico de actuar en la vida, todo lo hace de una manera poco convencional. Sus buenas intenciones y sus ansias de hacer el bien suelen crear bastantes problemas. Bob Esponja ha sido producida en los estudios de Burbank, en California. Fue creado por Steve Hillenburg, el guionista de la serie de culto &quot;La vida moderna de Rocko&quot;.&lt;/p&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/f3f5OzzYd8m3zN47DAjKs0sbx00.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Los diarios de la boticaria — T01E60: The Imperial Brother and the Princess of La</title>
+      <link>https://trakt.tv/shows/the-apothecary-diaries/seasons/1/episodes/60</link>
+      <guid isPermaLink="false">trakt-episode-14500633</guid>
+      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Maomao llevaba una vida tranquila ayudando a su padre, un boticario. Todo cambia el día que la venden como sirvienta al palacio del emperador, pero la vida entre nobles y realeza no es para ella. Cuando la familia imperial enferma, ella decide intervenir para encontrar una cura, lo que llama la atención de Jinshi, un guapo oficial de palacio que decide ascenderla como dama de compañía de una de las concubinas del emperador. ¡Su habilidad con la medicina la hará conocida en el palacio por ayudar a resolver muchos misterios!&lt;/p&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 14:40:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>House Hunters International — T212E02: Phnom Penh Price Relief</title>
+      <link>https://trakt.tv/shows/house-hunters-international/seasons/212/episodes/2</link>
+      <guid isPermaLink="false">trakt-episode-14722154</guid>
+      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 03:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/q0zY5AbqOhCghYWWwzpfT7dhcfb.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>House Hunters International — T00E80: Second Chances Abroad: Scotland and Australia</title>
+      <link>https://trakt.tv/shows/house-hunters-international/seasons/0/episodes/80</link>
+      <guid isPermaLink="false">trakt-episode-14722151</guid>
+      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 03:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/q0zY5AbqOhCghYWWwzpfT7dhcfb.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Totally Spies ! — T08E17: Episode 17</title>
+      <link>https://trakt.tv/shows/totally-spies/seasons/8/episodes/17</link>
+      <guid isPermaLink="false">trakt-episode-14372755</guid>
+      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Clover, Alex y Sam tres chicas adolescentes de Beverly Hills que se convierten en agentes secretas internacionales para la Organización Mundial de Protección Humana.&lt;/p&gt;</description>
+      <pubDate>Wed, 16 Dec 2026 07:45:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/gbmN2y9Dqm6XKEev1kd8GkGLLn.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>House Hunters International — T211E12: Trading Van Life for School in Sydney</title>
+      <link>https://trakt.tv/shows/house-hunters-international/seasons/211/episodes/12</link>
+      <guid isPermaLink="false">trakt-episode-14722153</guid>
+      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
+      <pubDate>Wed, 16 Dec 2026 03:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/q0zY5AbqOhCghYWWwzpfT7dhcfb.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Beat Bobby Flay — T45E05: Holiday Throwdown: Happy Hog-idays</title>
+      <link>https://trakt.tv/shows/beat-bobby-flay/seasons/45/episodes/5</link>
+      <guid isPermaLink="false">trakt-episode-14628041</guid>
+      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
+      <pubDate>Wed, 16 Dec 2026 02:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/kSFEIZS3HplqY1uN9U1GR0aEKlP.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Cormoran Strike (C.B. Strike) — T07E05: The Running Grave: Part 5</title>
+      <link>https://trakt.tv/shows/strike-2017/seasons/7/episodes/5</link>
+      <guid isPermaLink="false">trakt-episode-14704801</guid>
+      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Cormoran Strike es un veterano de guerra que se convierte en detective privado y trabaja en una pequeña oficina en la calle Denmark de Londres, a pesar de tener heridas psicológicas y físicas. La experiencia de Cormoran como investigador de la Sección de Investigación Especial es importante en la resolución de los casos que han eludido a la policía por algún tiempo. Contará con la ayuda de su asistente de confianza Robin Ellacott.&lt;/p&gt;</description>
+      <pubDate>Tue, 15 Dec 2026 21:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/ddkxC9D1dQdyInPGiVMTDXTSr7V.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Harry Potter and the Philosopher's Stone Yule Log (2026)</title>
@@ -71,180 +199,52 @@
       <enclosure url="https://image.tmdb.org/t/p/w1280/yYzqOMrkCj3vqtPiPavmUldt5Sn.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>90 Day: Florida (2026)</title>
-      <link>https://www.themoviedb.org/tv/342304</link>
-      <guid isPermaLink="false">tmdb-tv-342304</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/odWRsi41b5o0JJftGa0DYj3odIT.jpg" type="image/jpeg" length="0"/>
+      <title>Cormoran Strike (C.B. Strike) — T07E04: The Running Grave: Part 4</title>
+      <link>https://trakt.tv/shows/strike-2017/seasons/7/episodes/4</link>
+      <guid isPermaLink="false">trakt-episode-14704800</guid>
+      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Cormoran Strike es un veterano de guerra que se convierte en detective privado y trabaja en una pequeña oficina en la calle Denmark de Londres, a pesar de tener heridas psicológicas y físicas. La experiencia de Cormoran como investigador de la Sección de Investigación Especial es importante en la resolución de los casos que han eludido a la policía por algún tiempo. Contará con la ayuda de su asistente de confianza Robin Ellacott.&lt;/p&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 21:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/ddkxC9D1dQdyInPGiVMTDXTSr7V.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Strana axê (2026)</title>
-      <link>https://www.themoviedb.org/movie/1204010</link>
-      <guid isPermaLink="false">tmdb-movie-1204010</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/1ynlJ7OQZaQu0M71EnzBovG7Zlr.jpg" type="image/jpeg" length="0"/>
+      <title>En Tierra Lejana — T03E14: 77. Bölüm</title>
+      <link>https://trakt.tv/shows/far-away/seasons/3/episodes/14</link>
+      <guid isPermaLink="false">trakt-episode-14400008</guid>
+      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Una doctora que vive en Canadá cuya vida da un giro inesperado tras la repentina muerte de su esposo. Cuando regresa con su pequeño hijo al pueblo natal de su marido, Mardin, Turquía, para lo que pensaba sería una breve despedida, se ve arrastrada a un mundo gobernado por poderosas tradiciones, secretos enterrados y despiadadas rivalidades familiares.&lt;/p&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 17:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/3B6KkxzOj3P3zxfPExbbbVXtzeo.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Men v Food (2026)</title>
-      <link>https://www.themoviedb.org/tv/343119</link>
-      <guid isPermaLink="false">tmdb-tv-343119</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/2PR9uBhhCF3H0nZGLqRBNKj6sH1.jpg" type="image/jpeg" length="0"/>
+      <title>Los diarios de la boticaria — T00E62: The Maomao Diaries: Weak Points</title>
+      <link>https://trakt.tv/shows/the-apothecary-diaries/seasons/0/episodes/62</link>
+      <guid isPermaLink="false">trakt-episode-14754018</guid>
+      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Maomao llevaba una vida tranquila ayudando a su padre, un boticario. Todo cambia el día que la venden como sirvienta al palacio del emperador, pero la vida entre nobles y realeza no es para ella. Cuando la familia imperial enferma, ella decide intervenir para encontrar una cura, lo que llama la atención de Jinshi, un guapo oficial de palacio que decide ascenderla como dama de compañía de una de las concubinas del emperador. ¡Su habilidad con la medicina la hará conocida en el palacio por ayudar a resolver muchos misterios!&lt;/p&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 14:40:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Karters (2026)</title>
-      <link>https://www.themoviedb.org/tv/228696</link>
-      <guid isPermaLink="false">tmdb-tv-228696</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/rhu3mzOz2AEWiSkweNUi5q58xFv.jpg" type="image/jpeg" length="0"/>
+      <title>Barrio Sesamo — T56E17: Elmo's Game Night</title>
+      <link>https://trakt.tv/shows/sesame-street/seasons/56/episodes/17</link>
+      <guid isPermaLink="false">trakt-episode-14691500</guid>
+      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Barrio Sésamo fue una serie de programas infantiles emitidos por la primera cadena de TVE, entre 1979 y 2000. Aunque todos tuvieron el mismo esquema de tele-teatro infantil, con actores (en el caso de los protagonistas, disfrazados) acompañados de tiras de guiñol, sólo las dos primeras entregas eran productos de la familia Henson. El Barrio Sésamo español incluía los sketches del programa en el que se había basado, el Sesame Street (1969) del creador estadounidense de marionetas Jim Henson, en el que diversos personajes de guiñol acabarían por convertirse en auténticas estrellas del mundo del espectáculo y el show-bussiness.&lt;/p&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/tNi2aJPdCKfielGYzIi3IKxStz9.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>90 Day Diaries: Sleigh the Holidays (2026)</title>
-      <link>https://www.themoviedb.org/tv/345099</link>
-      <guid isPermaLink="false">tmdb-tv-345099</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/oultVlxxsztAfuszF5mxHIsJLp2.jpg" type="image/jpeg" length="0"/>
+      <title>La edad dorada — T04E07: Vive la Révolution!</title>
+      <link>https://trakt.tv/shows/the-gilded-age/seasons/4/episodes/7</link>
+      <guid isPermaLink="false">trakt-episode-14411095</guid>
+      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;La Edad Dorada comienza en 1882 con la mudanza de la joven Marian Brook de la zona rural de Pensilvania a la ciudad de Nueva York después de la muerte de su padre para vivir con sus tías adineradas Agnes van Rhijn y Ada Brook. Acompañada por Peggy Scott, una aspirante a escritora que busca un nuevo comienzo, Marian se ve envuelta de forma inesperada en una guerra social entre una de sus tías, hija de la vieja riqueza, y sus vecinos tremendamente ricos, un magnate ferroviario despiadado y su ambiciosa esposa, George y Bertha Russell. Expuesta a un mundo al borde de la Edad moderna, ¿Marian seguirá las reglas ya establecidas por la sociedad o forjará su propio camino?&lt;/p&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 02:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/afUVsProh46h31w2EvL7qyHXrqj.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Tapping into Christmas (2026)</title>
-      <link>https://www.themoviedb.org/movie/1864114</link>
-      <guid isPermaLink="false">tmdb-movie-1864114</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/rQGzDoCtBUN7v6EZ3mKNWJrPr6b.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Alice (2026)</title>
-      <link>https://www.themoviedb.org/tv/300398</link>
-      <guid isPermaLink="false">tmdb-tv-300398</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/bgZXJ9wUkl3rnZyfsWfmWgjdCgP.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Seveso: el desastre de la dioxina (2026)</title>
-      <link>https://www.themoviedb.org/tv/328128</link>
-      <guid isPermaLink="false">tmdb-tv-328128</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Un pueblo contaminado por dioxinas. La empresa responsable del accidente intenta encubrirlo. La historia del peor desastre industrial de Italia.&lt;/p&gt;</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/jsxGF4pamTv3OeNtzB2TCZrlphz.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>My Favorite Murder (2026)</title>
-      <link>https://www.themoviedb.org/tv/342644</link>
-      <guid isPermaLink="false">tmdb-tv-342644</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/rc7ggGGGQe51K31d7Z4BvAzpxgK.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Return to Santa (2026)</title>
-      <link>https://www.themoviedb.org/movie/1773042</link>
-      <guid isPermaLink="false">tmdb-movie-1773042</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;La vida de un adulto pragmático, que dejó de creer en la Navidad después de que la carta que le envió a Papá Noel quedara sin respuesta, da un vuelco cuando Santa decide enmendar la situación y cumplir cada uno de los deseos.&lt;/p&gt;</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/zzZEIjchkmolknh1oNQ9Cqv1lyY.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Los Segelström: El Arte del Engaño (2026)</title>
-      <link>https://www.themoviedb.org/tv/335251</link>
-      <guid isPermaLink="false">tmdb-tv-335251</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Serie documental en tres partes sobre los crímenes de Joanna Segelström, quien dirigió un esquema piramidal millonario bajo la apariencia de un imperio de galerías de arte en Polonia, Suecia, España y Estados Unidos.&lt;/p&gt;</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/veDby1jiMvHKml9kdjCtgvjrM80.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Expediente Linares (2026)</title>
-      <link>https://www.themoviedb.org/tv/343835</link>
-      <guid isPermaLink="false">tmdb-tv-343835</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;En el Madrid de los años 90, un palacio abandonado se convierte en el centro de una tormenta mediática en medio de informes de fenómenos paranormales inexplicables.&lt;/p&gt;</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/fK0n4zYn5PDFSuQjJX41hfmF0Dx.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>El zoo de los horrores (2026)</title>
-      <link>https://www.themoviedb.org/tv/341960</link>
-      <guid isPermaLink="false">tmdb-tv-341960</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;En 2007, abre un pequeño zoológico en Næstved, Dinamarca. Cuatro años después, tres personas mueren por hechos ligados al parque.&lt;/p&gt;</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/hkrTeXUz5AFg0i1tOwag5XKffMa.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Time+ (2026)</title>
-      <link>https://www.themoviedb.org/movie/1853999</link>
-      <guid isPermaLink="false">tmdb-movie-1853999</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/uxdXPW4ZNWXDxwFxkvnXsguRPty.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>The Buffalo Miracle (2026)</title>
-      <link>https://www.themoviedb.org/movie/1764131</link>
-      <guid isPermaLink="false">tmdb-movie-1764131</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/65P2rjBi89U4qsFLdzUxeYecgS1.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Entre Fãs - Com Tiago Abravanel (2026)</title>
-      <link>https://www.themoviedb.org/tv/343376</link>
-      <guid isPermaLink="false">tmdb-tv-343376</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/nYM1bGc9TQbkDvNO0Z1QpCKQLIH.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>I Want To Kill My Boss (2026)</title>
-      <link>https://www.themoviedb.org/tv/343244</link>
-      <guid isPermaLink="false">tmdb-tv-343244</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/naXQzzeKTff6hSKXe4KhfqFoGjo.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>DIG (2026)</title>
-      <link>https://www.themoviedb.org/tv/290826</link>
-      <guid isPermaLink="false">tmdb-tv-290826</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sigue la historia de cuatro mujeres que trabajan en una excavación arqueológica en Grecia. Cuando el equipo descubre un secreto enterrado hace mucho tiempo con el potencial de reescribir la historia, se ven envueltas en una peligrosa conspiración internacional.&lt;/p&gt;</description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/apHJDHRa0LMtZlcMvKK74InRMfc.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Oobah: Timando por un mundo mejor (2026)</title>
-      <link>https://www.themoviedb.org/tv/341164</link>
-      <guid isPermaLink="false">tmdb-tv-341164</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Oobah Butler pone sus miras en las industrias más grandes y las instituciones más poderosas del mundo.&lt;/p&gt;</description>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/z2e43le4BfA1l2g16nN9M9DEGyl.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Savage Mountain (2026)</title>
-      <link>https://www.themoviedb.org/movie/1686178</link>
-      <guid isPermaLink="false">tmdb-movie-1686178</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Kristin Harila asombró a la comunidad de escaladores en 2023 al proponerse convertirse en la persona más rápida en coronar las 14 cumbres más altas del mundo. Junto a su compañero de escalada, Tenjen Lama Sherpa, logró lo que muchos creían imposible: coronar las 14 en tan solo 92 días, reduciendo a la mitad el récord de Nims Purja. Sin embargo, lo que debería haber sido su mayor triunfo se convirtió en una polémica. Durante el ascenso final, Harila fue acusada de pasar por encima de un porteador moribundo, lo que desencadenó una reacción global y un intenso debate sobre la ambición, la ética y quién controla la narrativa. Con imágenes inéditas del K2, Savage Mountain desvela la historia detrás de la controversia.&lt;/p&gt;</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/3FSuZw2UzJ25uyBTnDi0lZmwGUT.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>The Mad Pooper (2026)</title>
-      <link>https://www.themoviedb.org/tv/342695</link>
-      <guid isPermaLink="false">tmdb-tv-342695</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/vlIMuXMZ3BYUNddKXzBhsrG8pjk.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Long Haired Businessmen (2026)</title>
-      <link>https://www.themoviedb.org/movie/1819503</link>
-      <guid isPermaLink="false">tmdb-movie-1819503</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/qAeO2UOdLpDfCRGfkeaPKcnrsQQ.jpg" type="image/jpeg" length="0"/>
+      <title>Cormoran Strike (C.B. Strike) — T07E03: The Running Grave: Part 3</title>
+      <link>https://trakt.tv/shows/strike-2017/seasons/7/episodes/3</link>
+      <guid isPermaLink="false">trakt-episode-14704799</guid>
+      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Cormoran Strike es un veterano de guerra que se convierte en detective privado y trabaja en una pequeña oficina en la calle Denmark de Londres, a pesar de tener heridas psicológicas y físicas. La experiencia de Cormoran como investigador de la Sección de Investigación Especial es importante en la resolución de los casos que han eludido a la policía por algún tiempo. Contará con la ayuda de su asistente de confianza Robin Ellacott.&lt;/p&gt;</description>
+      <pubDate>Sun, 13 Dec 2026 21:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/ddkxC9D1dQdyInPGiVMTDXTSr7V.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
