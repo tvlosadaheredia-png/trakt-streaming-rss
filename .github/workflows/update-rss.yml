@@ -1,6 +1,8 @@
 name: Update Trakt Streaming RSS
 
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
   schedule:
     - cron: "17 */12 * * *"
