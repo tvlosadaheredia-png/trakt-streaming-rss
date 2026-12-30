@@ -1,6 +1,7 @@
 """Construye feeds locales usando disponibilidad colombiana de TMDB y episodios de Trakt."""
 import os
 import re
+import unicodedata
 from datetime import date, datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 from pathlib import Path
@@ -15,7 +16,9 @@ CALENDAR_DAYS = 33  # Trakt permite como máximo 33 días por consulta.
 DISCOVER_MAX_PAGES = 10
 
 def normalize(value):
-    return re.sub(r"[^a-z0-9]+", "", (value or "").casefold())
+    value = unicodedata.normalize("NFKD", (value or "").casefold())
+    value = "".join(char for char in value if not unicodedata.combining(char))
+    return re.sub(r"[^a-z0-9]+", "", value)
 
 def find_provider(providers, aliases):
     wanted = {normalize(alias) for alias in aliases}
