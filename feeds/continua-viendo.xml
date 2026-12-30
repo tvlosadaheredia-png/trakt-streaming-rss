@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/continua-viendo.xml</link>
     <description>Películas y series estrenadas disponibles en Seguir viendo. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Wed, 30 Dec 2026 05:22:19 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:02:12 +0000</lastBuildDate>
     <item>
       <title>Grey's Anatomy (2005)</title>
       <link>https://trakt.tv/shows/grey-s-anatomy</link>
@@ -117,6 +117,14 @@
       <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Lista Seguir viendo&lt;/p&gt;&lt;p&gt;Jake es un SEAL de la Marina herido que se convierte en el mentor de su tímido sobrino Marc. Utilizando los principios de su formación militar, Jake enseña a Marc a ser un pequeño guerrero cuando empieza el instituto.&lt;/p&gt;</description>
       <pubDate>Wed, 30 Dec 2026 05:21:09 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Dexter: Original Sin (2024)</title>
+      <link>https://trakt.tv/shows/dexter-original-sin</link>
+      <guid isPermaLink="false">trakt-personal-show-202335</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Lista Seguir viendo&lt;/p&gt;&lt;p&gt;En 1991, en Miami, Dexter Morgan pasa de ser estudiante a ser un asesino en serie vengador. Cuando sus impulsos sanguinarios ya no pueden ignorarse, Dexter debe aprender a canalizar su oscuridad interior. Con la guía de su padre, Harry, adopta un código diseñado para ayudarlo a encontrar y matar a personas que merecen ser eliminadas de la sociedad sin llamar la atención de las fuerzas del orden. Este es un desafío particular para el joven Dexter, ya que comienza una pasantía forense en el Departamento de Policía Metropolitana de Miami.&lt;/p&gt;</description>
+      <pubDate>Wed, 30 Dec 2026 05:26:25 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/7f2bZ9TdBOlnKpdiir8xWDv6yOi.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
