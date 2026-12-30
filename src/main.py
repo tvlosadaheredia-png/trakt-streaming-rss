@@ -102,24 +102,38 @@ def get_calendar_episodes():
         })
     return episodes
 
+def latest_episode_per_show(episodes):
+    """Conserva solo el episodio más reciente de cada serie."""
+    latest = {}
+    for record in episodes:
+        show_id = record["show_tmdb_id"]
+        previous = latest.get(show_id)
+        if previous is None or record["aired"] > previous["aired"]:
+            latest[show_id] = record
+    return latest
+
 def episode_item(record, platform, show_details):
     episode = record["episode"]
     show = record["show"]
-    season = episode.get("season", 0)
-    number = episode.get("number", 0)
+    season = int(episode.get("season") or 0)
+    number = int(episode.get("number") or 0)
     show_title = show_details.get("name") or show.get("title") or show.get("name") or "Serie"
     episode_title = episode.get("title") or "Nuevo episodio"
     aired = record["aired"]
     backdrop = show_details.get("backdrop_path")
     image = f"https://image.tmdb.org/t/p/w1280{backdrop}" if backdrop else ""
+    slug = (show.get("ids") or {}).get("slug")
     return {
-        "title": f"{show_title} — T{int(season):02d}E{int(number):02d}: {episode_title}",
-        "url": f"https://trakt.tv/shows/{(show.get('ids') or {}).get('slug') or record['show_tmdb_id']}/seasons/{season}/episodes/{number}",
-        "guid": f"trakt-episode-{record['episode_id']}",
+        # Un solo elemento por serie; la fecha corresponde al último episodio emitido.
+        "title": show_title,
+        "url": f"https://trakt.tv/shows/{slug or record['show_tmdb_id']}",
+        "guid": f"trakt-show-{record['show_tmdb_id']}",
         "date": aired.isoformat(),
         "image": image,
         "description": (
-            f"<p><b>Nuevo episodio</b> · {platform['name']}</p>"
+            f"<p><b>Serie</b> · {platform['name']}</p>"
+            f"<p>Último episodio: T{season:02d}E{number:02d} — {episode_title}</p>"
+            f"<p>Emitido: {aired.astimezone(ZoneInfo('America/Bogota')).strftime('%d/%m/%Y')}</p>"
             f"<p>{show_details.get('overview') or 'Sin sinopsis disponible.'}</p>"
         ),
     }
@@ -145,10 +159,14 @@ def collect_platform(platform, movie_provider_id, tv_provider_id, movies, tv_cat
 
     if tv_provider_id:
         available_shows = tv_catalogs.get(tv_provider_id, {})
-        for record in episodes:
-            details = available_shows.get(record["show_tmdb_id"])
-            if details:
-                items.append(episode_item(record, platform, details))
+        # Primero filtra por disponibilidad en Colombia y luego conserva un solo
+        # registro por serie: el episodio con la fecha de emisión más reciente.
+        eligible = [
+            record for record in episodes
+            if record["show_tmdb_id"] in available_shows
+        ]
+        for show_id, record in latest_episode_per_show(eligible).items():
+            items.append(episode_item(record, platform, available_shows[show_id]))
 
     # Un mismo episodio/estreno puede aparecer en más de una entrada del calendario.
     unique = {}
