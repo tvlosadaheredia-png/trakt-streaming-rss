@@ -370,6 +370,10 @@ def main():
     build_feed("trending", "Tendencias globales", trending_items, feed_type="trending")
     print(f"OK trending: {len(trending_items)} películas y series en tendencia")
 
+    personal_items = collect_personal_list()
+    build_feed("continua-viendo", "Continua viendo", personal_items, feed_type="personal")
+    print(f"OK continua-viendo: {len(personal_items)} elementos de la lista personal")
+
     Path("index.html").write_text(make_index(), encoding="utf-8")
 
 if __name__ == "__main__":
