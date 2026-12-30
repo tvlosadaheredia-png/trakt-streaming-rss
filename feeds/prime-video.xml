@@ -5,7 +5,23 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/prime-video.xml</link>
     <description>Películas y series estrenadas disponibles en Prime Video. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Wed, 30 Dec 2026 07:24:15 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:01:03 +0000</lastBuildDate>
+    <item>
+      <title>Beast Games</title>
+      <link>https://trakt.tv/shows/beast-games</link>
+      <guid isPermaLink="false">trakt-show-249522</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T03E06 — Last Ship Standing&lt;/p&gt;&lt;p&gt;Emitido: 30/12/2026&lt;/p&gt;&lt;p&gt;Unos increíbles 1000 concursantes compiten en desafíos físicos y mentales por una oportunidad de ganar un enorme premio en efectivo de 5 millones de dólares. Semana a semana, los concursantes utilizarán su fuerza e ingenio para permanecer en el juego, ¡con la esperanza de ser el ganador multimillonario!&lt;/p&gt;</description>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/vK4dOhUKeBvroylOwFaNISLbJdg.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Totally Spies !</title>
+      <link>https://trakt.tv/shows/totally-spies</link>
+      <guid isPermaLink="false">trakt-show-2808</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T08E19 — Episode 19&lt;/p&gt;&lt;p&gt;Emitido: 30/12/2026&lt;/p&gt;&lt;p&gt;Clover, Alex y Sam tres chicas adolescentes de Beverly Hills que se convierten en agentes secretas internacionales para la Organización Mundial de Protección Humana.&lt;/p&gt;</description>
+      <pubDate>Wed, 30 Dec 2026 07:45:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/gbmN2y9Dqm6XKEev1kd8GkGLLn.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>Super Jett</title>
       <link>https://trakt.tv/shows/super-wings</link>
@@ -35,22 +51,6 @@ SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 
       <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T02E05 — Are You Up to Anything Dodgy?&lt;/p&gt;&lt;p&gt;Emitido: 24/12/2026&lt;/p&gt;&lt;p&gt;Rhiannon Lewis no causa mucha impresión,la gente se cruza con ella y no la mira dos veces hasta que es llevada al extremo y pierde el control. La vida de Rhiannon se transforma, pero ¿puede guardar su secreto mortal?&lt;/p&gt;</description>
       <pubDate>Thu, 24 Dec 2026 21:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/xE8SLBIwNQ1kkCz45XDaPYzv0wz.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Beast Games</title>
-      <link>https://trakt.tv/shows/beast-games</link>
-      <guid isPermaLink="false">trakt-show-249522</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T03E04 — The Golden Games&lt;/p&gt;&lt;p&gt;Emitido: 23/12/2026&lt;/p&gt;&lt;p&gt;Unos increíbles 1000 concursantes compiten en desafíos físicos y mentales por una oportunidad de ganar un enorme premio en efectivo de 5 millones de dólares. Semana a semana, los concursantes utilizarán su fuerza e ingenio para permanecer en el juego, ¡con la esperanza de ser el ganador multimillonario!&lt;/p&gt;</description>
-      <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/vK4dOhUKeBvroylOwFaNISLbJdg.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Totally Spies !</title>
-      <link>https://trakt.tv/shows/totally-spies</link>
-      <guid isPermaLink="false">trakt-show-2808</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T08E18 — Episode 18&lt;/p&gt;&lt;p&gt;Emitido: 23/12/2026&lt;/p&gt;&lt;p&gt;Clover, Alex y Sam tres chicas adolescentes de Beverly Hills que se convierten en agentes secretas internacionales para la Organización Mundial de Protección Humana.&lt;/p&gt;</description>
-      <pubDate>Wed, 23 Dec 2026 07:45:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/gbmN2y9Dqm6XKEev1kd8GkGLLn.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Maxton Hall: Un mundo entre nosotros</title>
