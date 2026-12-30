@@ -1,6 +1,6 @@
 # Trakt Streaming RSS
 
-Genera siete feeds RSS 2.0 por servicio, un feed global de tendencias y un feed de la lista pública personal «Continua viendo» de Trakt.
+Genera siete feeds RSS 2.0 por servicio, un feed global de tendencias y un feed de la lista pública personal «Seguir viendo» de Trakt.
 
 ## Configuración
 
