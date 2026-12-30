@@ -1,6 +1,6 @@
 # Trakt Streaming RSS
 
-Genera siete feeds RSS 2.0 combinados para Netflix, Max, Disney+, Prime Video, Apple TV+, Paramount+ y Crunchyroll.
+Genera siete feeds RSS 2.0 por servicio y un octavo feed global de películas y series en tendencia, sin importar la plataforma.
 
 ## Configuración
 
@@ -12,7 +12,7 @@ Activa GitHub Pages desde **Settings → Pages → Deploy from a branch → main
 
 ## Feeds
 
-Cuando se ejecute el workflow, los feeds se publicarán en `feeds/` y el índice en `index.html`.
+Cuando se ejecute el workflow, los feeds se publicarán en `feeds/` y el índice en `index.html`.\n\n- `feeds/trending.xml`: tendencias globales semanales de películas y series según TMDB, sin filtrar por servicio. Solo incluye títulos ya estrenados/emitidos y hasta 30 elementos.\n- Se prioriza el backdrop horizontal; el póster solo se usa si no existe backdrop.
 
 ## Región y contenido
 
