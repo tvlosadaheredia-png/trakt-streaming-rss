@@ -228,6 +228,83 @@ def collect_trending():
             break
     return items
 
+def collect_personal_list():
+    """Obtiene la lista pública 'Continua viendo' del perfil del usuario."""
+    username = "losada-heredia-5969bd"
+    lists = trakt_get(f"/users/{username}/lists")
+    target = next(
+        (entry for entry in lists if normalize(entry.get("name")) == normalize("Continua viendo")),
+        None,
+    )
+    if not target:
+        available = ", ".join(entry.get("name", "(sin nombre)") for entry in lists)
+        raise APIError(
+            "No se encontró la lista pública 'Continua viendo'. "
+            f"Listas visibles: {available or 'ninguna'}"
+        )
+
+    ids = target.get("ids") or {}
+    list_id = ids.get("slug") or ids.get("trakt") or target.get("slug") or target.get("id")
+    if not list_id:
+        raise APIError("Trakt encontró la lista, pero no devolvió un identificador utilizable.")
+
+    rows = trakt_get(
+        f"/users/{username}/lists/{list_id}/items",
+        {"extended": "full"},
+    )
+    items = []
+    seen = set()
+    for row in rows:
+        media_type = "movie" if row.get("movie") else "show" if row.get("show") else None
+        media = row.get(media_type) if media_type else None
+        if not media:
+            continue
+        media_ids = media.get("ids") or {}
+        trakt_id = media_ids.get("trakt")
+        tmdb_id = media_ids.get("tmdb")
+        if not trakt_id and not tmdb_id:
+            continue
+        unique_id = f"{media_type}-{trakt_id or tmdb_id}"
+        if unique_id in seen:
+            continue
+        seen.add(unique_id)
+
+        title = media.get("title") or media.get("name") or "Sin título"
+        year = media.get("year")
+        if tmdb_id:
+            try:
+                details = tmdb_get(f"/{media_type if media_type == 'movie' else 'tv'}/{tmdb_id}", {
+                    "language": LANGUAGE,
+                })
+                image = tmdb_image(details)
+                overview = details.get("overview") or media.get("overview") or ""
+            except APIError as exc:
+                print(f"AVISO: no se pudo obtener imagen TMDB de {title}: {exc}")
+                image = ""
+                overview = media.get("overview") or ""
+        else:
+            image = ""
+            overview = media.get("overview") or ""
+
+        slug = media_ids.get("slug")
+        url = (
+            f"https://trakt.tv/{'movies' if media_type == 'movie' else 'shows'}/{slug or trakt_id or tmdb_id}"
+        )
+        items.append({
+            "title": f"{title} ({year})" if year else title,
+            "url": url,
+            "guid": f"trakt-personal-{unique_id}",
+            "date": row.get("listed_at") or target.get("updated_at") or "",
+            "image": image,
+            "description": (
+                f"<p><b>{'Película' if media_type == 'movie' else 'Serie'}</b> · Lista Continua viendo</p>"
+                f"<p>{overview or 'Sin sinopsis disponible.'}</p>"
+            ),
+        })
+        if len(items) >= MAX_ITEMS:
+            break
+    return items
+
 def make_index():
     links = "\\n".join(
         f'<li><a href="feeds/{slug}.xml">{platform["name"]} RSS</a></li>'
