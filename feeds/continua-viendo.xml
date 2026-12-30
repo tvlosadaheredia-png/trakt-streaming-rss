@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Continua viendo – Lista personal</title>
+    <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/continua-viendo.xml</link>
+    <description>Películas y series estrenadas disponibles en Continua viendo. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
+    <language>es-CO</language>
+    <lastBuildDate>Wed, 30 Dec 2026 04:24:04 +0000</lastBuildDate>
+    <item>
+      <title>Way of the Warrior Kid (2026)</title>
+      <link>https://trakt.tv/movies/way-of-the-warrior-kid-2026</link>
+      <guid isPermaLink="false">trakt-personal-movie-1040495</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Lista Continua viendo&lt;/p&gt;&lt;p&gt;Jake es un SEAL de la Marina herido que se convierte en el mentor de su tímido sobrino Marc. Utilizando los principios de su formación militar, Jake enseña a Marc a ser un pequeño guerrero cuando empieza el instituto.&lt;/p&gt;</description>
+      <pubDate>Wed, 30 Dec 2026 04:15:27 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg" type="image/jpeg" length="0"/>
+    </item>
+  </channel>
+</rss>
