@@ -190,11 +190,47 @@ def collect_platform(platform, movie_provider_id, tv_provider_id, movies, tv_cat
     )
     return ordered[:MAX_ITEMS]
 
+def collect_trending():
+    """Obtiene tendencias globales de películas y series, sin filtrar por plataforma."""
+    data = tmdb_get("/trending/all/week", {"language": LANGUAGE})
+    items = []
+    seen = set()
+    today = local_today().isoformat()
+    for entry in data.get("results", []):
+        media_type = entry.get("media_type")
+        if media_type not in ("movie", "tv"):
+            continue
+        tmdb_id = entry.get("id")
+        released = release_date(entry, media_type)
+        if not tmdb_id or not released or released > today:
+            continue
+        guid = f"tmdb-{media_type}-{tmdb_id}"
+        if guid in seen:
+            continue
+        seen.add(guid)
+        is_movie = media_type == "movie"
+        title = (entry.get("title") if is_movie else entry.get("name")) or "Sin título"
+        items.append({
+            "title": f"{title} ({released[:4]})",
+            "url": f"https://www.themoviedb.org/{'movie' if is_movie else 'tv'}/{tmdb_id}",
+            "guid": guid,
+            "date": released,
+            "image": tmdb_image(entry),
+            "description": (
+                f"<p><b>{'Película' if is_movie else 'Serie'}</b> · Tendencia global</p>"
+                f"<p>{entry.get('overview') or 'Sin sinopsis disponible.'}</p>"
+            ),
+        })
+        if len(items) >= MAX_ITEMS:
+            break
+    return items
+
 def make_index():
     links = "\\n".join(
         f'<li><a href="feeds/{slug}.xml">{platform["name"]} RSS</a></li>'
         for slug, platform in PLATFORMS.items()
     )
+    links += "<li><a href=\"feeds/trending.xml\">Tendencias globales (series y películas) RSS</a></li>"
     return (
         "<!doctype html><html lang='es'><head><meta charset='utf-8'>"
         "<meta name='viewport' content='width=device-width,initial-scale=1'>"
@@ -249,6 +285,10 @@ def main():
         )
         build_feed(slug, platform["name"], items)
         print(f"OK {slug}: {len(items)} títulos/episodios colombianos únicos")
+
+    trending_items = collect_trending()
+    build_feed("trending", "Tendencias globales", trending_items, feed_type="trending")
+    print(f"OK trending: {len(trending_items)} películas y series en tendencia")
 
     Path("index.html").write_text(make_index(), encoding="utf-8")
 
