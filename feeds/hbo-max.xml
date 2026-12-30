@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/hbo-max.xml</link>
     <description>Películas y series estrenadas disponibles en Max. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Wed, 30 Dec 2026 06:02:11 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 07:24:15 +0000</lastBuildDate>
     <item>
       <title>House Hunters International</title>
       <link>https://trakt.tv/shows/house-hunters-international</link>
@@ -135,6 +135,14 @@
       <enclosure url="https://image.tmdb.org/t/p/w1280/h927CLfeAjiy0MNKRxWZgEq7bHR.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
+      <title>Los Soprano</title>
+      <link>https://trakt.tv/shows/the-sopranos</link>
+      <guid isPermaLink="false">trakt-show-1398</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Último episodio: T00E17 — Restoring The Sopranos with David Chase&lt;/p&gt;&lt;p&gt;Emitido: 05/12/2026&lt;/p&gt;&lt;p&gt;Los Soprano (The Sopranos) es una serie de televisión estadounidense creada y producida por David Chase. La serie se estrenó en Estados Unidos el 10 de enero de 1999 por el canal de televisión por cable HBO, que la emitió ininterrumpidamente hasta su desenlace, el 10 de junio de 2007. La trama de la serie gira en torno al mafioso de Nueva Jersey Tony Soprano (James Gandolfini) y las dificultades que enfrenta tanto en su hogar como en la organización criminal que dirige. A su vez, la serie también se centra en la historia de los personajes cercanos a Tony, especialmente su esposa Carmela (Edie Falco) y su sobrino y protegido Christopher Moltisanti (Michael Imperioli).&lt;/p&gt;</description>
+      <pubDate>Sun, 06 Dec 2026 02:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/lNpkvX2s8LGB0mjGODMT4o6Up7j.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>JoJo's Bizarre Adventure</title>
       <link>https://trakt.tv/shows/jojo-s-bizarre-adventure</link>
       <guid isPermaLink="false">trakt-show-45790</guid>
@@ -237,14 +245,6 @@
       <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
       <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/7C22EDwURBWO1fuLuNBkGLzZVoN.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Território do Crime (2026)</title>
-      <link>https://www.themoviedb.org/movie/1772626</link>
-      <guid isPermaLink="false">tmdb-movie-1772626</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/4prxj3x8Ls5TWyebJVNeETgI2Y6.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
