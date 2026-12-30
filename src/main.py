@@ -192,11 +192,14 @@ def collect_platform(platform, movie_provider_id, tv_provider_id, movies, tv_cat
 
 def collect_trending():
     """Obtiene tendencias globales de películas y series, sin filtrar por plataforma."""
-    data = tmdb_get("/trending/all/week", {"language": LANGUAGE})
+    entries = []
+    for page in (1, 2):
+        data = tmdb_get("/trending/all/week", {"language": LANGUAGE, "page": page})
+        entries.extend(data.get("results", []))
     items = []
     seen = set()
     today = local_today().isoformat()
-    for entry in data.get("results", []):
+    for entry in entries:
         media_type = entry.get("media_type")
         if media_type not in ("movie", "tv"):
             continue
