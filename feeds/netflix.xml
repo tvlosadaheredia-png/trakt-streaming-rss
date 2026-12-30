@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/netflix.xml</link>
     <description>Películas y series estrenadas disponibles en Netflix. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Wed, 30 Dec 2026 15:59:41 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 16:58:26 +0000</lastBuildDate>
     <item>
       <title>WWE NXT</title>
       <link>https://trakt.tv/shows/wwe-nxt</link>
@@ -39,14 +39,6 @@
       <enclosure url="https://image.tmdb.org/t/p/w1280/8p39Ud6ZKMixBQ7R4frg2o3idzc.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Dragon Ball Super: Beerus</title>
-      <link>https://trakt.tv/shows/dragon-ball-super-beerus</link>
-      <guid isPermaLink="false">trakt-show-312359</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Último episodio: T01E12 — Universe 6's God of Destruction&lt;/p&gt;&lt;p&gt;Emitido: 27/12/2026&lt;/p&gt;&lt;p&gt;Años después de la derrota de Majin Buu, la Tierra ha recuperado la paz. Sin embargo, cuando Beerus, el Dios de la Destrucción, despierta, dicha paz se ve truncada. Atraído a la Tierra por los rumores sobre el Saiyan que derrotó a Freezer, Beerus busca desafiar a Goku con un poder capaz de destruir planetas enteros. Ahora, Goku y sus aliados deben enfrentarse a Beerus en una batalla que sacudirá el universo.&lt;/p&gt;</description>
-      <pubDate>Sun, 27 Dec 2026 14:15:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/kIDWT8gOEu6AufLKvT3Zq0gRodh.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
       <title>Detective Conan</title>
       <link>https://trakt.tv/shows/case-closed-1996</link>
       <guid isPermaLink="false">trakt-show-30983</guid>
@@ -55,18 +47,10 @@
       <enclosure url="https://image.tmdb.org/t/p/w1280/z67lpMtm8YGykJO4p89meuNMvj8.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>WWE Friday Night SmackDown</title>
-      <link>https://trakt.tv/shows/wwe-smackdown</link>
-      <guid isPermaLink="false">trakt-show-1549</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Último episodio: T28E52 — December 25, 2026&lt;/p&gt;&lt;p&gt;Emitido: 25/12/2026&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Sat, 26 Dec 2026 01:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/mWIyoSdVQxdr1bA423tObJwJSR.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
       <title>The King's Trust (2026)</title>
       <link>https://www.themoviedb.org/movie/1843733</link>
       <guid isPermaLink="false">tmdb-movie-1843733</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;El actor Idris Elba se reúne con el rey Carlos III para reflexionar sobre cómo The King's Trust, una organización benéfica británica, cambia la vida de jóvenes en Reino Unido y más allá, igual que cambió la suya.&lt;/p&gt;</description>
       <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/eQpylC8lxR9SRUcW053DrS42T3X.jpg" type="image/jpeg" length="0"/>
     </item>
@@ -151,14 +135,6 @@
       <enclosure url="https://image.tmdb.org/t/p/w1280/eEHzyly6Vzl82KOWr0IMK96QvvQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Ranma1/2</title>
-      <link>https://trakt.tv/shows/ranma1-2</link>
-      <guid isPermaLink="false">trakt-show-259140</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Último episodio: T01E36 — Hold Me Close&lt;/p&gt;&lt;p&gt;Emitido: 19/12/2026&lt;/p&gt;&lt;p&gt;Akane Tendô conoce a su prometido, Ranma Saotome, un prodigio de las artes marciales con una peculiaridad: se transforma mágicamente en chica al tocar el agua fría.&lt;/p&gt;</description>
-      <pubDate>Sat, 19 Dec 2026 15:55:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/qWQVi9ScSAlU14ktjULqzFxSZPP.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
       <title>Fire Country</title>
       <link>https://trakt.tv/shows/fire-country</link>
       <guid isPermaLink="false">trakt-show-202297</guid>
@@ -167,6 +143,14 @@
 La tensión aumenta cuando Bode es asignado al programa en su pequeño pueblo natal, donde alguna vez fue un héroe local hasta que sus problemas comenzaron. Hace cinco años, Bode lo perdió todo y dejó el pueblo con un gran secreto. Ahora ha vuelto, con un historial criminal y la audacia de creer en una segunda oportunidad de redención con Cal Fire.&lt;/p&gt;</description>
       <pubDate>Sat, 19 Dec 2026 02:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/r6jUY6q3ObYOeFFWxM7jemS7IWE.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>La Patrulla Canina</title>
+      <link>https://trakt.tv/shows/paw-patrol</link>
+      <guid isPermaLink="false">trakt-show-57532</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Último episodio: T14E21 — Pups Stop a Snow Queen&lt;/p&gt;&lt;p&gt;Emitido: 18/12/2026&lt;/p&gt;&lt;p&gt;Protagonizada por 6 heroicos cachorros: Chase, Marshall, Rocky, Zuma, Rubble y Skye, que son entrenados y dirigidos por Ryder, un niño de 10 años que los rescató y les enseñó a utilizar sus habilidades para ayudar a los demás, formando la patrulla canina.&lt;/p&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 17:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/7OrV2aAH5Yp7hA9zCCvUloLvZtl.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Tougen Anki</title>
@@ -201,22 +185,6 @@ La tensión aumenta cuando Bode es asignado al programa en su pequeño pueblo na
       <enclosure url="https://image.tmdb.org/t/p/w1280/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Sin senos sí hay paraíso</title>
-      <link>https://trakt.tv/shows/sin-senos-si-hay-paraiso</link>
-      <guid isPermaLink="false">trakt-show-67335</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Último episodio: T05E20 — Una nueva esperanza&lt;/p&gt;&lt;p&gt;Emitido: 16/12/2026&lt;/p&gt;&lt;p&gt;Catalina Manrique es hija de Doña Hilda y Albeiro y nació el día en que su madre se enteró que su hija mayor había sido asesinada. Hilda, destrozada por la muerte de su hija Catalina, la grande decidió que su segunda hija llevaría el mismo nombre. La infancia de Catalina, la pequeña estará marcada por el fantasma de su difunta hermana, ya que su madre y su padre harán todo lo posible para alejarla del entorno de mafiosos que acabaron con la vida de su primera hija. Catalina tendrá que desenterrar los dolorosos secretos de sus padres y soportar la maldad de La Diabla, quien tratará de convencerla de operarse los senos para ofrecerle su inocencia y virginidad a los narcos y políticos poderosos. Pero lo que muchos no saben es que Catalina tiene una personalidad desafiante y demostrará que sin senos sí hay paraíso.&lt;/p&gt;</description>
-      <pubDate>Thu, 17 Dec 2026 02:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/oAkpvVvoyZWMo9cpNk3aQoVKsjM.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Masha y el Oso</title>
-      <link>https://trakt.tv/shows/masha-and-the-bear</link>
-      <guid isPermaLink="false">trakt-show-46080</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Último episodio: T09E04 — Как снег на голову&lt;/p&gt;&lt;p&gt;Emitido: 16/12/2026&lt;/p&gt;&lt;p&gt;Masha vive en el bosque con sus mascotas: un perro, una cabra y un cerdo. Ella obliga a los animales del bosque a que jueguen con ella, por lo que ellos le temen. Masha vive cerca del transiberiano y una mañana, Masha mira a una mariposa y la sigue cuando viene a darse cuenta entra a la casa de un oso que había salido a purgar. Mientras juega allí, Masha termina haciendo un gran desorden en la casa. El oso regresa a su hogar y ve el desastre causado por Masha. El oso intenta sin éxito deshacerse de ella. Al final, Masha y el oso se vuelven amigos.&lt;/p&gt;</description>
-      <pubDate>Wed, 16 Dec 2026 22:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/mZmxNM7XMMT1QroznAQWmRf7duP.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
       <title>A Deadly Affair: The Pamela Smart Story (2026)</title>
       <link>https://www.themoviedb.org/movie/1831555</link>
       <guid isPermaLink="false">tmdb-movie-1831555</guid>
@@ -247,6 +215,38 @@ La tensión aumenta cuando Bode es asignado al programa en su pequeño pueblo na
       <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;En un crucero, una corona de valor incalculable se convierte en el eje central de un peligroso juego de engaños, trasfondo del mayor atraco jamás visto en el mar.&lt;/p&gt;</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/hflmFzOxsxxBrHifrGfMiohqJEw.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Un equipo de campeones (2026)</title>
+      <link>https://www.themoviedb.org/movie/1620662</link>
+      <guid isPermaLink="false">tmdb-movie-1620662</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Marco es un entrenador de baloncesto caído en desgracia. Tras un arrebato de ira, se ve obligado a entrenar a los Squinternati, un equipo formado por jugadores neurodivergentes con discapacidad cognitiva, con sede en una parroquia de la provincia de Bolonia. Lo que en un principio parecía un castigo acabará siendo su oportunidad de redimirse.&lt;/p&gt;</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/7wxoJmFd8NCkE3cgpuXpO9XQtT0.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>The Chosen (Los elegidos)</title>
+      <link>https://trakt.tv/shows/the-chosen</link>
+      <guid isPermaLink="false">trakt-show-85077</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Último episodio: T00E332 — The Three Kings&lt;/p&gt;&lt;p&gt;Emitido: 14/12/2026&lt;/p&gt;&lt;p&gt;Por primera vez, la historia más grande jamás contada se presenta en una serie de varias temporadas. Enfocada en los personajes y el contexto histórico de los Evangelios, la primera temporada del mayor proyecto audiovisual producido mediante crowdfunding nos muestra a personas como Pedro, Nicodemo, María Magdalena, Mateo y, por supuesto, Jesús, de una manera nunca vista antes en pantalla. La serie muestra la parte más auténtica e íntima de la vida y el ministerio de una de las figuras más importantes e influyentes de la Historia de la humanidad.&lt;/p&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/2YQFwn9aF7huTFHxn9lFTAn14F.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Barrio Sesamo</title>
+      <link>https://trakt.tv/shows/sesame-street</link>
+      <guid isPermaLink="false">trakt-show-502</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Último episodio: T56E17 — Elmo's Game Night&lt;/p&gt;&lt;p&gt;Emitido: 14/12/2026&lt;/p&gt;&lt;p&gt;Barrio Sésamo fue una serie de programas infantiles emitidos por la primera cadena de TVE, entre 1979 y 2000. Aunque todos tuvieron el mismo esquema de tele-teatro infantil, con actores (en el caso de los protagonistas, disfrazados) acompañados de tiras de guiñol, sólo las dos primeras entregas eran productos de la familia Henson. El Barrio Sésamo español incluía los sketches del programa en el que se había basado, el Sesame Street (1969) del creador estadounidense de marionetas Jim Henson, en el que diversos personajes de guiñol acabarían por convertirse en auténticas estrellas del mundo del espectáculo y el show-bussiness.&lt;/p&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/tNi2aJPdCKfielGYzIi3IKxStz9.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>The Chosen - Los tres Reyes (2026)</title>
+      <link>https://www.themoviedb.org/movie/1822888</link>
+      <guid isPermaLink="false">tmdb-movie-1822888</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Sigue el viaje de los Tres Reyes a Belén siguiendo una señal profética que les lleva al descubrimiento del Rey recién nacido.&lt;/p&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/g1usV1NkXUuq6gasZkxn0RzAFTx.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

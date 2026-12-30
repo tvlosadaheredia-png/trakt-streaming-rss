@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/prime-video.xml</link>
     <description>Películas y series estrenadas disponibles en Prime Video. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Wed, 30 Dec 2026 15:59:41 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 16:58:26 +0000</lastBuildDate>
     <item>
       <title>Beast Games</title>
       <link>https://trakt.tv/shows/beast-games</link>
@@ -51,6 +51,14 @@ SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 
       <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T02E05 — Are You Up to Anything Dodgy?&lt;/p&gt;&lt;p&gt;Emitido: 24/12/2026&lt;/p&gt;&lt;p&gt;Rhiannon Lewis no causa mucha impresión,la gente se cruza con ella y no la mira dos veces hasta que es llevada al extremo y pierde el control. La vida de Rhiannon se transforma, pero ¿puede guardar su secreto mortal?&lt;/p&gt;</description>
       <pubDate>Thu, 24 Dec 2026 21:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/xE8SLBIwNQ1kkCz45XDaPYzv0wz.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Amazon Music presents: ROSALÍA, The LUX Tour - Live from Miami (2026)</title>
+      <link>https://www.themoviedb.org/movie/1879724</link>
+      <guid isPermaLink="false">tmdb-movie-1879724</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/bySPgZf3Nbl1trSbIideYgwaasq.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Maxton Hall: Un mundo entre nosotros</title>
@@ -165,6 +173,14 @@ SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 
       <enclosure url="https://image.tmdb.org/t/p/w1280/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
+      <title>La hora del diablo</title>
+      <link>https://trakt.tv/shows/the-devil-s-hour</link>
+      <guid isPermaLink="false">trakt-show-157061</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T03E01 — What Would Be&lt;/p&gt;&lt;p&gt;Emitido: 03/12/2026&lt;/p&gt;&lt;p&gt;Lucy se despierta todas las noches con visiones aterradoras exactamente a las 3:33 am: la hora del diablo. Cuando el nombre de Lucy se relaciona inexplicablemente con una serie de brutales asesinatos en el área, las respuestas que la han eludido todos estos años finalmente se enfocarán.&lt;/p&gt;</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/8rBrzG1JbZPmuolA26Og3k8pPQA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>पंचायत</title>
       <link>https://trakt.tv/shows/panchayat</link>
       <guid isPermaLink="false">trakt-show-101352</guid>
@@ -235,22 +251,6 @@ SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 
       <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Cuatro ex-oficiales de inteligencia españoles son asesinados al mismo tiempo en distintas embajadas del mundo. El CNI descubre que todos participaron hace 35 años en la oculta “Operación Ciénaga”, que ocurrió en Colombia y donde un quinto oficial de inteligencia –el único que ha escapado de los asesinos– estuvo implicado. Encontrarle será el primer objetivo para el CNI, que pone al frente de la misión a su mejor miembro: Zeta.&lt;/p&gt;</description>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/cmP55W8EqqIE41Ck9D7uWRpzLwS.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>El último rescate en la Patagonia (2026)</title>
-      <link>https://www.themoviedb.org/movie/1822838</link>
-      <guid isPermaLink="false">tmdb-movie-1822838</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/8eXgozAp6by2PKKzjUgd52ColgH.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Bronca Navidad (2026)</title>
-      <link>https://www.themoviedb.org/movie/1611767</link>
-      <guid isPermaLink="false">tmdb-movie-1611767</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Dos editores rivales, Ryan Michell y Hannah Hendricks, se quedan tirados por una nevada navideña y se ven obligados a alquilar un coche para viajar a Nueva York, donde podrán salvar su carrera. Conforme se acumulan los percances en carretera y los desvíos hacia pueblecitos, el espíritu navideño consigue que su gran rivalidad se convierta en algo inesperado.&lt;/p&gt;</description>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/ouvyKKbxVOQZLKDufQH5nF8ajh1.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
