@@ -8,15 +8,19 @@ from html import escape
 
 BASE_URL = "https://tvlosadaheredia-png.github.io/trakt-streaming-rss"
 
-def build_feed(slug, platform, items):
+def build_feed(slug, platform, items, feed_type="releases"):
     rss = Element("rss", {"version": "2.0"})
     channel = SubElement(rss, "channel")
-    SubElement(channel, "title").text = f"{platform} – Estrenos en streaming"
+    suffix = "– Tendencias globales" if feed_type == "trending" else "– Estrenos en streaming"
+    SubElement(channel, "title").text = f"{platform} {suffix}"
     SubElement(channel, "link").text = f"{BASE_URL}/feeds/{slug}.xml"
-    SubElement(channel, "description").text = (
+    description = (
+        "Películas y series en tendencia semanal a nivel global, sin filtrar por servicio de streaming."
+        if feed_type == "trending" else
         f"Películas y series estrenadas disponibles en {platform}. "
         "Disponibilidad agregada de los territorios catalogados por TMDB."
     )
+    SubElement(channel, "description").text = description
     SubElement(channel, "language").text = "es-CO"
     SubElement(channel, "lastBuildDate").text = format_datetime(datetime.now(timezone.utc))
     for item in items:
