@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/netflix.xml</link>
     <description>Películas y series estrenadas disponibles en Netflix. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:59:05 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 10:57:31 +0000</lastBuildDate>
     <item>
       <title>WWE NXT</title>
       <link>https://trakt.tv/shows/wwe-nxt</link>
@@ -201,6 +201,14 @@ La tensión aumenta cuando Bode es asignado al programa en su pequeño pueblo na
       <enclosure url="https://image.tmdb.org/t/p/w1280/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
+      <title>Sin senos sí hay paraíso</title>
+      <link>https://trakt.tv/shows/sin-senos-si-hay-paraiso</link>
+      <guid isPermaLink="false">trakt-show-67335</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Último episodio: T05E20 — Una nueva esperanza&lt;/p&gt;&lt;p&gt;Emitido: 16/12/2026&lt;/p&gt;&lt;p&gt;Catalina Manrique es hija de Doña Hilda y Albeiro y nació el día en que su madre se enteró que su hija mayor había sido asesinada. Hilda, destrozada por la muerte de su hija Catalina, la grande decidió que su segunda hija llevaría el mismo nombre. La infancia de Catalina, la pequeña estará marcada por el fantasma de su difunta hermana, ya que su madre y su padre harán todo lo posible para alejarla del entorno de mafiosos que acabaron con la vida de su primera hija. Catalina tendrá que desenterrar los dolorosos secretos de sus padres y soportar la maldad de La Diabla, quien tratará de convencerla de operarse los senos para ofrecerle su inocencia y virginidad a los narcos y políticos poderosos. Pero lo que muchos no saben es que Catalina tiene una personalidad desafiante y demostrará que sin senos sí hay paraíso.&lt;/p&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 02:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/oAkpvVvoyZWMo9cpNk3aQoVKsjM.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>Masha y el Oso</title>
       <link>https://trakt.tv/shows/masha-and-the-bear</link>
       <guid isPermaLink="false">trakt-show-46080</guid>
@@ -239,14 +247,6 @@ La tensión aumenta cuando Bode es asignado al programa en su pequeño pueblo na
       <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;En un crucero, una corona de valor incalculable se convierte en el eje central de un peligroso juego de engaños, trasfondo del mayor atraco jamás visto en el mar.&lt;/p&gt;</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/hflmFzOxsxxBrHifrGfMiohqJEw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Un equipo de campeones (2026)</title>
-      <link>https://www.themoviedb.org/movie/1620662</link>
-      <guid isPermaLink="false">tmdb-movie-1620662</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Marco es un entrenador de baloncesto caído en desgracia. Tras un arrebato de ira, se ve obligado a entrenar a los Squinternati, un equipo formado por jugadores neurodivergentes con discapacidad cognitiva, con sede en una parroquia de la provincia de Bolonia. Lo que en un principio parecía un castigo acabará siendo su oportunidad de redimirse.&lt;/p&gt;</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/7wxoJmFd8NCkE3cgpuXpO9XQtT0.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
