@@ -5,7 +5,15 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/hbo-max.xml</link>
     <description>Películas y series estrenadas disponibles en Max. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Wed, 30 Dec 2026 02:53:56 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 03:04:29 +0000</lastBuildDate>
+    <item>
+      <title>House Hunters International</title>
+      <link>https://trakt.tv/shows/house-hunters-international</link>
+      <guid isPermaLink="false">trakt-show-29173</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Último episodio: T213E03 — Melbourne: First Home, Mom in Tow&lt;/p&gt;&lt;p&gt;Emitido: 29/12/2026&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
+      <pubDate>Wed, 30 Dec 2026 03:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/q0zY5AbqOhCghYWWwzpfT7dhcfb.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>En Tierra Lejana</title>
       <link>https://trakt.tv/shows/far-away</link>
@@ -45,14 +53,6 @@
       <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Último episodio: T08E18 — Episode 18&lt;/p&gt;&lt;p&gt;Emitido: 23/12/2026&lt;/p&gt;&lt;p&gt;Clover, Alex y Sam tres chicas adolescentes de Beverly Hills que se convierten en agentes secretas internacionales para la Organización Mundial de Protección Humana.&lt;/p&gt;</description>
       <pubDate>Wed, 23 Dec 2026 07:45:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/gbmN2y9Dqm6XKEev1kd8GkGLLn.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>House Hunters International</title>
-      <link>https://trakt.tv/shows/house-hunters-international</link>
-      <guid isPermaLink="false">trakt-show-29173</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Último episodio: T217E01 — Second Chances in Amsterdam&lt;/p&gt;&lt;p&gt;Emitido: 22/12/2026&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Wed, 23 Dec 2026 03:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/q0zY5AbqOhCghYWWwzpfT7dhcfb.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Beat Bobby Flay</title>
