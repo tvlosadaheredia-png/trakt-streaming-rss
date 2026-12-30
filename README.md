@@ -1,6 +1,6 @@
 # Trakt Streaming RSS
 
-Genera siete feeds RSS 2.0 combinados (películas y series) para Netflix, Max, Disney+, Prime Video, Apple TV+, Paramount+ y Crunchyroll.
+Genera siete feeds RSS 2.0 combinados para Netflix, Max, Disney+, Prime Video, Apple TV+, Paramount+ y Crunchyroll.
 
 ## Configuración
 
@@ -14,9 +14,15 @@ Activa GitHub Pages desde **Settings → Pages → Deploy from a branch → main
 
 Cuando se ejecute el workflow, los feeds se publicarán en `feeds/` y el índice en `index.html`.
 
-## Alcance y disponibilidad
+## Región y contenido
 
-El proyecto usa Trakt para identificar títulos y TMDB para metadatos, imágenes horizontales y disponibilidad por proveedor. La cobertura global depende de los países y proveedores que TMDB tenga catalogados; no debe interpretarse como garantía de disponibilidad en cada país. Los IDs de proveedores se resuelven por región, no se asumen universales.
+- La disponibilidad se comprueba exclusivamente para Colombia (CO) mediante los proveedores de streaming de TMDB.
+- Las películas se obtienen del catálogo colombiano de cada proveedor, recorriendo varias páginas de resultados.
+- Las series se representan mediante episodios ya emitidos obtenidos del calendario global de Trakt; cada serie/episodio se incluye únicamente si TMDB confirma que la serie está disponible por suscripción (`flatrate`) en Colombia para esa plataforma.
+- Se incluyen hasta 30 elementos por plataforma, ordenados por fecha de emisión/estreno y sin GUID duplicados.
+- La actualización automática se ejecuta cada 12 horas.
+
+La disponibilidad depende de la cobertura y actualización de datos de TMDB/JustWatch. La fecha de emisión del episodio procede de Trakt y puede estar expresada originalmente en UTC.
 
 ## Desarrollo local
 
@@ -26,5 +32,3 @@ export TRAKT_CLIENT_ID="..."
 export TMDB_API_KEY="..."
 python -m src.main
 ```
-
-Actualización automática cada 12 horas mediante GitHub Actions.
