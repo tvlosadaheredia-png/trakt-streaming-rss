@@ -5,7 +5,8 @@ un título no debe desaparecer solo porque no esté entre los 100 más populares
 """
 import os
 import re
-from datetime import date
+from datetime import datetime
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 from config import PLATFORMS, MAX_ITEMS, LANGUAGE
@@ -71,6 +72,10 @@ def discover_region(media_type, region, provider_id):
     })
     return data.get("results", [])
 
+def local_today():
+    """Fecha civil de Colombia; evita usar la fecha UTC del runner de GitHub."""
+    return datetime.now(ZoneInfo("America/Bogota")).date()
+
 def release_date(item, media_type):
     return item.get("release_date" if media_type == "movie" else "first_air_date") or ""
 
@@ -86,7 +91,7 @@ def collect_platform(platform, regions, catalogs, trends):
                 tmdb_id = item.get("id")
                 released = release_date(item, media_type)
                 # Evita próximos estrenos y registros sin fecha verificable.
-                if not tmdb_id or not released or released > date.today().isoformat():
+                if not tmdb_id or not released or released > local_today().isoformat():
                     continue
                 key = (media_type, int(tmdb_id))
                 if key not in found:
