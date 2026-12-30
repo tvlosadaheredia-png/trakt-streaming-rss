@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/netflix.xml</link>
     <description>Películas y series estrenadas disponibles en Netflix. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Wed, 30 Dec 2026 15:02:14 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:59:41 +0000</lastBuildDate>
     <item>
       <title>WWE NXT</title>
       <link>https://trakt.tv/shows/wwe-nxt</link>
@@ -177,6 +177,14 @@ La tensión aumenta cuando Bode es asignado al programa en su pequeño pueblo na
       <enclosure url="https://image.tmdb.org/t/p/w1280/k7h9p81H6X6TGV70TgOp4TmjXco.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
+      <title>Good Mythical Morning</title>
+      <link>https://trakt.tv/shows/good-mythical-morning</link>
+      <guid isPermaLink="false">trakt-show-65701</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Último episodio: T31E75 — How Unpopular Are Our Food Opinions?&lt;/p&gt;&lt;p&gt;Emitido: 18/12/2026&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 10:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/hvFCS0dMeC3ffiF4uYTKzUAkvYL.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>Love Scam Aur Dhokha: The Sukesh Chandrashekhar Story (2026)</title>
       <link>https://www.themoviedb.org/movie/1852796</link>
       <guid isPermaLink="false">tmdb-movie-1852796</guid>
@@ -239,14 +247,6 @@ La tensión aumenta cuando Bode es asignado al programa en su pequeño pueblo na
       <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;En un crucero, una corona de valor incalculable se convierte en el eje central de un peligroso juego de engaños, trasfondo del mayor atraco jamás visto en el mar.&lt;/p&gt;</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/hflmFzOxsxxBrHifrGfMiohqJEw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Un equipo de campeones (2026)</title>
-      <link>https://www.themoviedb.org/movie/1620662</link>
-      <guid isPermaLink="false">tmdb-movie-1620662</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Marco es un entrenador de baloncesto caído en desgracia. Tras un arrebato de ira, se ve obligado a entrenar a los Squinternati, un equipo formado por jugadores neurodivergentes con discapacidad cognitiva, con sede en una parroquia de la provincia de Bolonia. Lo que en un principio parecía un castigo acabará siendo su oportunidad de redimirse.&lt;/p&gt;</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/7wxoJmFd8NCkE3cgpuXpO9XQtT0.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

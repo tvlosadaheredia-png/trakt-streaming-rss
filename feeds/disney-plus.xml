@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/disney-plus.xml</link>
     <description>Películas y series estrenadas disponibles en Disney+. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Wed, 30 Dec 2026 15:02:14 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:59:41 +0000</lastBuildDate>
     <item>
       <title>Solo asesinatos en el edificio</title>
       <link>https://trakt.tv/shows/only-murders-in-the-building</link>
@@ -175,6 +175,14 @@
       <enclosure url="https://image.tmdb.org/t/p/w1280/vPw5Gpg0YEEk1VsE8QlmyTxIJuU.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
+      <title>Doc (EEUU)</title>
+      <link>https://trakt.tv/shows/doc-2025</link>
+      <guid isPermaLink="false">trakt-show-255055</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Disney+&lt;/p&gt;&lt;p&gt;Último episodio: T03E09 — When It Rains...&lt;/p&gt;&lt;p&gt;Emitido: 01/12/2026&lt;/p&gt;&lt;p&gt;La doctora Amy Elias, que pierde la memoria durante un accidente de coche. Debe volver a ser interna y reconstruir de algún modo su vida a partir de los pedazos que le quedan.&lt;/p&gt;</description>
+      <pubDate>Wed, 02 Dec 2026 02:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/iTt37Rl8AidvU5aQf5M4odroCuF.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>Phineas y Ferb</title>
       <link>https://trakt.tv/shows/phineas-and-ferb</link>
       <guid isPermaLink="false">trakt-show-1877</guid>
@@ -237,14 +245,6 @@
       <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Disney+&lt;/p&gt;&lt;p&gt;Dasher es la reno más rápida del mundo, pero vive bajo el sol de un circo ambulante y sueña con la nieve del Polo Norte. Una noche de tormenta, escapa en busca del hogar que imagina y se embarca en una aventura que cambiará la Navidad para siempre. Por el camino, descubrirá qué significa sentirse en casa.&lt;/p&gt;</description>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/sqkwlQgZnrCI99I4wFFphhI0CY4.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Mickey: Solo en casa (2026)</title>
-      <link>https://www.themoviedb.org/movie/1715686</link>
-      <guid isPermaLink="false">tmdb-movie-1715686</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Disney+&lt;/p&gt;&lt;p&gt;Cuando la pandilla se deja en casa sin querer a Mickey y Pluto por Navidad, la pareja debe proteger su cena de Nochebuena de unos peludos ladrones. Mientras, Minnie y sus amigos vuelven corriendo a casa.&lt;/p&gt;</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/pP46ZQ9o8ibKMmopr4cIBlIX9x9.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
