@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/prime-video.xml</link>
     <description>Películas y series estrenadas disponibles en Prime Video. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Wed, 30 Dec 2026 22:52:15 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:48:16 +0000</lastBuildDate>
     <item>
       <title>Beast Games</title>
       <link>https://trakt.tv/shows/beast-games</link>
@@ -53,14 +53,6 @@ SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 
       <enclosure url="https://image.tmdb.org/t/p/w1280/xE8SLBIwNQ1kkCz45XDaPYzv0wz.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>ROSALÍA, The LUX Tour - Live from Miami (2026)</title>
-      <link>https://www.themoviedb.org/movie/1879724</link>
-      <guid isPermaLink="false">tmdb-movie-1879724</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/bySPgZf3Nbl1trSbIideYgwaasq.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
       <title>Maxton Hall: Un mundo entre nosotros</title>
       <link>https://trakt.tv/shows/maxton-hall-the-world-between-us</link>
       <guid isPermaLink="false">trakt-show-250670</guid>
@@ -75,30 +67,6 @@ SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 
       <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T02E12 — The Warm-Up Is Over&lt;/p&gt;&lt;p&gt;Emitido: 18/12/2026&lt;/p&gt;&lt;p&gt;Los descendientes de Momotarou y Oni han tenido una rivalidad de siglos. Shiki Ichinose, un adolescente rebelde, descubre que su padre adoptivo, Tsuyoshi, ha estado ocultando su origen Oni. Cuando un Momotarou llega buscando a Shiki, Tsuyoshi muere protegiéndolo, revelando la verdad y despertando el poder Oni de Shiki, quien se transforma en un monstruo lleno de furia.  Atraído por este estallido, Naito Mudano, un profesor Oni, lo lleva a la Academia Rakshasa, donde Shiki debe aprender a controlar su naturaleza impulsiva y luchar contra su sangre demoníaca antes de buscar venganza.&lt;/p&gt;</description>
       <pubDate>Fri, 18 Dec 2026 14:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/k7h9p81H6X6TGV70TgOp4TmjXco.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Il ministero dell’amore (2026)</title>
-      <link>https://www.themoviedb.org/movie/1092934</link>
-      <guid isPermaLink="false">tmdb-movie-1092934</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/AgoQV31gcHH7GSzCag8OHU6arP4.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Harry Potter and the Philosopher's Stone Yule Log (2026)</title>
-      <link>https://www.themoviedb.org/movie/1883281</link>
-      <guid isPermaLink="false">tmdb-movie-1883281</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/yYzqOMrkCj3vqtPiPavmUldt5Sn.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>5 -嵐という時間- (2026)</title>
-      <link>https://www.themoviedb.org/movie/1761050</link>
-      <guid isPermaLink="false">tmdb-movie-1761050</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/hXXZCC2tdjmf6ikrmoBaj0cIdJ8.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>The Chosen (Los elegidos)</title>
@@ -187,70 +155,6 @@ SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 
       <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T05E01 — Ghaayal Sher&lt;/p&gt;&lt;p&gt;Emitido: 02/12/2026&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
       <pubDate>Wed, 02 Dec 2026 18:30:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/iZ8EtGAqKWZdRJPzWfFseNfVxjh.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>En busca del saco mágico (2026)</title>
-      <link>https://www.themoviedb.org/movie/1137888</link>
-      <guid isPermaLink="false">tmdb-movie-1137888</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Cuando una elfa rebelde y con sed de venganza roba el icónico saco rojo de Papá Noel, la Navidad se ve amenazada. Con la noche más importante del año a la vuelta de la esquina, Papá Noel recluta a un ladrón de su &quot;lista de los malos&quot;, quien rápidamente reúne a un equipo de inadaptados con habilidades delictivas que, con un poco de ayuda de elfos y renos, darán el golpe más insólito de sus vidas.&lt;/p&gt;</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Time+ (2026)</title>
-      <link>https://www.themoviedb.org/movie/1853999</link>
-      <guid isPermaLink="false">tmdb-movie-1853999</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/uxdXPW4ZNWXDxwFxkvnXsguRPty.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Perfectos mentirosos (2026)</title>
-      <link>https://www.themoviedb.org/movie/1568060</link>
-      <guid isPermaLink="false">tmdb-movie-1568060</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Bienvenidos a Tagus, donde el poder, el privilegio y los secretos mortales se esconden tras fachadas perfectas. Jude Derry llega a esta exclusiva universidad con una misión oculta: infiltrarse en el círculo de los hermanos Cash para descubrir la verdad sobre la muerte de su hermano. Los tres herederos del imperio familiar, Aegan, el carismático y calculador primogénito, Adrik, el enigmático y misterioso hermano mediano, y Alex, el rebelde e impredecible hermano pequeño, dominan Tagus con un magnetismo al que nadie puede resistirse. Lo que comienza como una venganza personal se transforma en un peligroso triángulo de seducción, atracción prohibida y mentiras cuando Jude queda envuelta en la compleja dinámica familiar de los Cash. Con cada pista que descubre, se acerca más a una verdad que podría no solo destruir a la poderosa familia… sino también desvelar secretos que quizás ella misma no está preparada para enfrentar.&lt;/p&gt;</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/qKFLZz7rnZAJuyZ9HVEhwIINftz.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>El Asesino de Gatos (2026)</title>
-      <link>https://www.themoviedb.org/movie/1851712</link>
-      <guid isPermaLink="false">tmdb-movie-1851712</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Detrás de la fachada de un joven carismático y amante de los animales, se escondía una mente perversa y manipuladora. La sorpresa llegaría cuando al denunciarlo destaparían algo mucho peor.&lt;/p&gt;</description>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/rGrF1AL327NHsCfKX0VGyrgNDzJ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>La última cena (2026)</title>
-      <link>https://www.themoviedb.org/movie/1561834</link>
-      <guid isPermaLink="false">tmdb-movie-1561834</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Bekir está en una misión encubierta, y en su ruta de escape se cruza con una joven pianista, Sebahat. Este es el inicio de los sucesos que unirán sus destinos. Sebahat, años después, invita a sus cuatro vecinas a cenar. Ahí, las invitadas comienzan a escuchar la épica historia de amor de Sebahat, y el doloroso pasado de ella y Bekir resurge. Una relación amorosa que desafía al destino.&lt;/p&gt;</description>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/u3riq0UYL2aowB6u1xScMfDUFmr.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Madden (2026)</title>
-      <link>https://www.themoviedb.org/movie/1131943</link>
-      <guid isPermaLink="false">tmdb-movie-1131943</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Narra la increíble trayectoria de John Madden junto a su mejor amigo y figura verdaderamente singular, Al Davis: desde su colaboración con los Raiders —con quienes ganaron un Super Bowl— hasta convertirse en la voz más reconocible del fútbol americano y crear la serie de videojuegos Madden NFL, conocida a nivel mundial.&lt;/p&gt;</description>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/lRsapglJZIyMfGl8oQyNASlZqDC.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Dead of Night (2026)</title>
-      <link>https://www.themoviedb.org/movie/1505424</link>
-      <guid isPermaLink="false">tmdb-movie-1505424</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/uyaSdkCnGDWnb0YQP36s6WQe1J7.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Zeta (2026)</title>
-      <link>https://www.themoviedb.org/movie/1314786</link>
-      <guid isPermaLink="false">tmdb-movie-1314786</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Cuatro ex-oficiales de inteligencia españoles son asesinados al mismo tiempo en distintas embajadas del mundo. El CNI descubre que todos participaron hace 35 años en la oculta “Operación Ciénaga”, que ocurrió en Colombia y donde un quinto oficial de inteligencia –el único que ha escapado de los asesinos– estuvo implicado. Encontrarle será el primer objetivo para el CNI, que pone al frente de la misión a su mejor miembro: Zeta.&lt;/p&gt;</description>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/cmP55W8EqqIE41Ck9D7uWRpzLwS.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

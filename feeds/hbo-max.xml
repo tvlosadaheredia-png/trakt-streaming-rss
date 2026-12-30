@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/hbo-max.xml</link>
     <description>Películas y series estrenadas disponibles en Max. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Wed, 30 Dec 2026 22:52:15 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:48:16 +0000</lastBuildDate>
     <item>
       <title>Totally Spies !</title>
       <link>https://trakt.tv/shows/totally-spies</link>
@@ -111,14 +111,6 @@
       <enclosure url="https://image.tmdb.org/t/p/w1280/ddkxC9D1dQdyInPGiVMTDXTSr7V.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Harry Potter and the Philosopher's Stone Yule Log (2026)</title>
-      <link>https://www.themoviedb.org/movie/1883281</link>
-      <guid isPermaLink="false">tmdb-movie-1883281</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/yYzqOMrkCj3vqtPiPavmUldt5Sn.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
       <title>Barrio Sesamo</title>
       <link>https://trakt.tv/shows/sesame-street</link>
       <guid isPermaLink="false">trakt-show-502</guid>
@@ -149,102 +141,6 @@
       <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Último episodio: T06E12 — Third Stage Finish Line: Cañon City&lt;/p&gt;&lt;p&gt;Emitido: 04/12/2026&lt;/p&gt;&lt;p&gt;La trama se desarrolla en torno a la historia del linaje Joestar, una poderosa familia de origen británico destinada a combatir fuerzas sobrenaturales malvadas usando poderes adquiridos; la obra abarca varias generaciones de dicho linaje, las cuales son adaptadas en cada parte poniendo un descendiente como protagonista, empezando con Jonathan en el año 1880.  El nombre «JoJo», presente en el título de la obra, consiste en un juego de palabras compuesto por el nombre de los protagonistas de cada parte, los cuales pueden abreviarse como «Jojo» y usarse a forma de apodo; sin embargo, en las últimas partes de la obra se hacen juegos de palabras más complejos: por ejemplo, Josuke es un juego de palabras en japonés en que la sílaba «suke» (助) se puede leer también como «jo», y el diminutivo de Giorno Giovana (Gio. Gio.) tiene una pronunciación bastante similar a «Jojo». Todos los Joestar se identifican porque tienen una marca de nacimiento en forma de estrella de cinco puntas.&lt;/p&gt;</description>
       <pubDate>Fri, 04 Dec 2026 07:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/l2gc2dPRUPe3bAfYCRTjc6uAMmB.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Return to Santa (2026)</title>
-      <link>https://www.themoviedb.org/movie/1773042</link>
-      <guid isPermaLink="false">tmdb-movie-1773042</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;La vida de un adulto pragmático, que dejó de creer en la Navidad después de que la carta que le envió a Papá Noel quedara sin respuesta, da un vuelco cuando Santa decide enmendar la situación y cumplir cada uno de los deseos.&lt;/p&gt;</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/zzZEIjchkmolknh1oNQ9Cqv1lyY.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>The Buffalo Miracle (2026)</title>
-      <link>https://www.themoviedb.org/movie/1764131</link>
-      <guid isPermaLink="false">tmdb-movie-1764131</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/65P2rjBi89U4qsFLdzUxeYecgS1.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Savage Mountain (2026)</title>
-      <link>https://www.themoviedb.org/movie/1686178</link>
-      <guid isPermaLink="false">tmdb-movie-1686178</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Kristin Harila asombró a la comunidad de escaladores en 2023 al proponerse convertirse en la persona más rápida en coronar las 14 cumbres más altas del mundo. Junto a su compañero de escalada, Tenjen Lama Sherpa, logró lo que muchos creían imposible: coronar las 14 en tan solo 92 días, reduciendo a la mitad el récord de Nims Purja. Sin embargo, lo que debería haber sido su mayor triunfo se convirtió en una polémica. Durante el ascenso final, Harila fue acusada de pasar por encima de un porteador moribundo, lo que desencadenó una reacción global y un intenso debate sobre la ambición, la ética y quién controla la narrativa. Con imágenes inéditas del K2, Savage Mountain desvela la historia detrás de la controversia.&lt;/p&gt;</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/3FSuZw2UzJ25uyBTnDi0lZmwGUT.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>A Season of Promises (2026)</title>
-      <link>https://www.themoviedb.org/movie/1773353</link>
-      <guid isPermaLink="false">tmdb-movie-1773353</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Dos hermanas distanciadas se unen para conseguirle una cita a su padre antes de Navidad y así cumplir el último deseo de su difunta madre.&lt;/p&gt;</description>
-      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/f3AvCv0AioQmDVWynZfVT3Sc2Ln.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>El Huésped Oculto (2026)</title>
-      <link>https://www.themoviedb.org/movie/1058588</link>
-      <guid isPermaLink="false">tmdb-movie-1058588</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Una empresaria acusada de asesinato contrata a un abogado invicto para preparar su defensa en solo tres horas. Pero las inconsistencias en su relato amenazan con impedir que se conozca la verdad.&lt;/p&gt;</description>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/thKVLeS5rgEJzT40FiYFBRl0r3t.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>La historia de Derry (2026)</title>
-      <link>https://www.themoviedb.org/movie/1813355</link>
-      <guid isPermaLink="false">tmdb-movie-1813355</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Siglos antes de Pennywise, tres jóvenes se adentran en el Bosque del Oeste, donde se topan con un aterrador espíritu ancestral.&lt;/p&gt;</description>
-      <pubDate>Sat, 31 Oct 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/z26LxXDMmAIzKr06FPDudCJyvsM.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Un testigo retractado (2026)</title>
-      <link>https://www.themoviedb.org/movie/1596270</link>
-      <guid isPermaLink="false">tmdb-movie-1596270</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;En 1983, un asesinato en un colegio de Baltimore llevó a tres adolescentes a prisión injustamente durante 36 años. Ta-Nehisi Coates investiga cómo este caso afectó a los acusados, a los testigos y a su comunidad.&lt;/p&gt;</description>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/zQO6OyZRA4cXWEU48eAKLs9rbjs.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Breeder (2026)</title>
-      <link>https://www.themoviedb.org/movie/1496696</link>
-      <guid isPermaLink="false">tmdb-movie-1496696</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Un excéntrica criadora de caniches atrae a un estudiante universitario en quiebra a su remoto rancho con la promesa de fondos para la investigación. Pero pronto se da cuenta de que hay una trampa.&lt;/p&gt;</description>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/jUZPTTNTlom7VaSesvAZpnL4IGe.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Kordell Stewart / Slash &amp; Burn (2026)</title>
-      <link>https://www.themoviedb.org/movie/1797392</link>
-      <guid isPermaLink="false">tmdb-movie-1797392</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/oTMqOh1FPl7bdlrlp4YUHfGz6TR.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Amarte (2026)</title>
-      <link>https://www.themoviedb.org/movie/1751598</link>
-      <guid isPermaLink="false">tmdb-movie-1751598</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Vive en su propio universo. Es una famosa estrella de telenovelas que necesita desaparecer de la suya. Cuando se conocen por casualidad, lo que parecía una mala idea se convierte en una escapada tan absurda como irresistible. Mientras huyen de la prensa, entre situaciones cada vez más fuera de lugar, momentos delirantes y una conexión que nadie vio venir, ambos descubren que escapar de la realidad puede ser mucho más divertido... y peligrosamente irresistible para el corazón. Pero cuando el mundo real los alcance nuevamente, tendrán que decidir si ese encuentro fue solo una fantasía perfecta o si vale la pena correr el riesgo de experimentar algo real.&lt;/p&gt;</description>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/s1Uoi2ges2bwflWlHzX5DubGgfx.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Kaszpirowski (2026)</title>
-      <link>https://www.themoviedb.org/movie/1772673</link>
-      <guid isPermaLink="false">tmdb-movie-1772673</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/wCflOMmkSd8MKJbga8ZpfoEOAWw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Kate Berlant: Parmesan (2026)</title>
-      <link>https://www.themoviedb.org/movie/1771844</link>
-      <guid isPermaLink="false">tmdb-movie-1771844</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/7C22EDwURBWO1fuLuNBkGLzZVoN.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

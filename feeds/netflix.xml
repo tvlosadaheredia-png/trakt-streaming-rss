@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/netflix.xml</link>
     <description>Películas y series estrenadas disponibles en Netflix. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Wed, 30 Dec 2026 22:52:15 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:48:16 +0000</lastBuildDate>
     <item>
       <title>WWE NXT</title>
       <link>https://trakt.tv/shows/wwe-nxt</link>
@@ -47,30 +47,6 @@
       <enclosure url="https://image.tmdb.org/t/p/w1280/z67lpMtm8YGykJO4p89meuNMvj8.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>The King's Trust (2026)</title>
-      <link>https://www.themoviedb.org/movie/1843733</link>
-      <guid isPermaLink="false">tmdb-movie-1843733</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;El actor Idris Elba se reúne con el rey Carlos III para reflexionar sobre cómo The King's Trust, una organización benéfica británica, cambia la vida de jóvenes en Reino Unido y más allá, igual que cambió la suya.&lt;/p&gt;</description>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/eQpylC8lxR9SRUcW053DrS42T3X.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>NFL Netflix Gameday: Christmas, Bills vs. Broncos (2026)</title>
-      <link>https://www.themoviedb.org/movie/1890343</link>
-      <guid isPermaLink="false">tmdb-movie-1890343</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/37o6nhrTarmeATmYyBYy3ds4uhh.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Misiones cruzadas 2 (2026)</title>
-      <link>https://www.themoviedb.org/movie/1579433</link>
-      <guid isPermaLink="false">tmdb-movie-1579433</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Justo cuando la vida vuelve a la normalidad, una misión secreta irrumpe en la vida de un ex agente y su esposa, una detective: recuperar un tesoro real perdido de la dinastía Joseon.&lt;/p&gt;</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/2L9USMyzeNsSNY3wjyBhrpYZOPS.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
       <title>A paso lento e intenso</title>
       <link>https://trakt.tv/shows/tantara</link>
       <guid isPermaLink="false">trakt-show-256726</guid>
@@ -95,44 +71,12 @@
       <enclosure url="https://image.tmdb.org/t/p/w1280/xkKIruOg4NoADdPjJJrvfiJHRdZ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Gabriel Iglesias: Lone Star Fluffy (2026)</title>
-      <link>https://www.themoviedb.org/movie/1837248</link>
-      <guid isPermaLink="false">tmdb-movie-1837248</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/ao3ZbLVoLQ5phPeQpgJNrVYBMQv.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Un partido aparte (2026)</title>
-      <link>https://www.themoviedb.org/movie/1395907</link>
-      <guid isPermaLink="false">tmdb-movie-1395907</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Raghav, un antiguo jugador de críquet que se separa de su esposa Ria, se convierte en el entrenador de Armaan, una estrella del críquet en ascenso. Las complicaciones surgen cuando Ria siente algo por Armaan, creando un triángulo amoroso.&lt;/p&gt;</description>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/rfe521QoAHqZteElMuI0PSOQEIb.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>La venganza (2026)</title>
-      <link>https://www.themoviedb.org/movie/1620334</link>
-      <guid isPermaLink="false">tmdb-movie-1620334</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Una esposa une fuerzas con la examante de su marido, y la venganza de ambas se convierte en un viaje caótico pero entrañable hacia la amistad y la aceptación de una misma.&lt;/p&gt;</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/cKXBKO9H18tOB7L4WBnj29gH0tO.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
       <title>Los diarios de la boticaria</title>
       <link>https://trakt.tv/shows/the-apothecary-diaries</link>
       <guid isPermaLink="false">trakt-show-220542</guid>
       <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Último episodio: T00E63 — The Maomao Diaries: Screeches&lt;/p&gt;&lt;p&gt;Emitido: 21/12/2026&lt;/p&gt;&lt;p&gt;Maomao llevaba una vida tranquila ayudando a su padre, un boticario. Todo cambia el día que la venden como sirvienta al palacio del emperador, pero la vida entre nobles y realeza no es para ella. Cuando la familia imperial enferma, ella decide intervenir para encontrar una cura, lo que llama la atención de Jinshi, un guapo oficial de palacio que decide ascenderla como dama de compañía de una de las concubinas del emperador. ¡Su habilidad con la medicina la hará conocida en el palacio por ayudar a resolver muchos misterios!&lt;/p&gt;</description>
       <pubDate>Mon, 21 Dec 2026 14:40:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Al descubierto: La victoria inesperada de los Giants (2026)</title>
-      <link>https://www.themoviedb.org/movie/1827575</link>
-      <guid isPermaLink="false">tmdb-movie-1827575</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Jugadores y entrenadores de los New York Giants recuerdan su complicada temporada 2007 y el camino hacia uno de los Super Bowls más icónicos&lt;/p&gt;</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/eEHzyly6Vzl82KOWr0IMK96QvvQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Fire Country</title>
@@ -169,62 +113,6 @@ La tensión aumenta cuando Bode es asignado al programa en su pequeño pueblo na
       <enclosure url="https://image.tmdb.org/t/p/w1280/hvFCS0dMeC3ffiF4uYTKzUAkvYL.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Love Scam Aur Dhokha: The Sukesh Chandrashekhar Story (2026)</title>
-      <link>https://www.themoviedb.org/movie/1852796</link>
-      <guid isPermaLink="false">tmdb-movie-1852796</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/8zJ7pMb4puV9ocJlrG0Y1yBD4y4.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Felicidades (2026)</title>
-      <link>https://www.themoviedb.org/movie/1619544</link>
-      <guid isPermaLink="false">tmdb-movie-1619544</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Un marido intenta salvar su matrimonio con una celebración especial de cumpleaños para su esposa. Sin embargo, lo que comienza como una velada perfecta pronto se convierte en un caos cuando la llegada de una vidente rompe el ambiente festivo y los invitados se ven envueltos en sus mentiras más profundas en una casa que parece tener vida propia.&lt;/p&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>A Deadly Affair: The Pamela Smart Story (2026)</title>
-      <link>https://www.themoviedb.org/movie/1831555</link>
-      <guid isPermaLink="false">tmdb-movie-1831555</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Cuando el esposo de Pamela Smart es asesinado, su relación con una estudiante adolescente se vuelve central en un caso que se apodera de la nación.&lt;/p&gt;</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/b8m1SMVRT6GgKwXfmPQ8i2Cm9xN.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Os Crentes (2026)</title>
-      <link>https://www.themoviedb.org/movie/1760714</link>
-      <guid isPermaLink="false">tmdb-movie-1760714</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/gRpWVmb5biD2nkBLy9rxnhSvupk.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Dulce Destino (2026)</title>
-      <link>https://www.themoviedb.org/movie/1559982</link>
-      <guid isPermaLink="false">tmdb-movie-1559982</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Lenore es una mujer felizmente casada que ha encontrado seguridad en su trabajo como contable en una gran empresa. Pero cuando a los 55 años no consigue el ascenso que esperaba, decide que es hora de hacer algo que siempre ha querido hacer: abrir su propia panadería, donde encuentra la verdadera felicidad.&lt;/p&gt;</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>El crucero de los ladrones (2026)</title>
-      <link>https://www.themoviedb.org/movie/1417487</link>
-      <guid isPermaLink="false">tmdb-movie-1417487</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;En un crucero, una corona de valor incalculable se convierte en el eje central de un peligroso juego de engaños, trasfondo del mayor atraco jamás visto en el mar.&lt;/p&gt;</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/hflmFzOxsxxBrHifrGfMiohqJEw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Un equipo de campeones (2026)</title>
-      <link>https://www.themoviedb.org/movie/1620662</link>
-      <guid isPermaLink="false">tmdb-movie-1620662</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Marco es un entrenador de baloncesto caído en desgracia. Tras un arrebato de ira, se ve obligado a entrenar a los Squinternati, un equipo formado por jugadores neurodivergentes con discapacidad cognitiva, con sede en una parroquia de la provincia de Bolonia. Lo que en un principio parecía un castigo acabará siendo su oportunidad de redimirse.&lt;/p&gt;</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/7wxoJmFd8NCkE3cgpuXpO9XQtT0.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
       <title>The Chosen (Los elegidos)</title>
       <link>https://trakt.tv/shows/the-chosen</link>
       <guid isPermaLink="false">trakt-show-85077</guid>
@@ -241,12 +129,52 @@ La tensión aumenta cuando Bode es asignado al programa en su pequeño pueblo na
       <enclosure url="https://image.tmdb.org/t/p/w1280/tNi2aJPdCKfielGYzIi3IKxStz9.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>The Chosen - Los tres Reyes (2026)</title>
-      <link>https://www.themoviedb.org/movie/1822888</link>
-      <guid isPermaLink="false">tmdb-movie-1822888</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Sigue el viaje de los Tres Reyes a Belén siguiendo una señal profética que les lleva al descubrimiento del Rey recién nacido.&lt;/p&gt;</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/g1usV1NkXUuq6gasZkxn0RzAFTx.jpg" type="image/jpeg" length="0"/>
+      <title>Percy Jackson y los dioses del Olimpo</title>
+      <link>https://trakt.tv/shows/percy-jackson-and-the-olympians</link>
+      <guid isPermaLink="false">trakt-show-103540</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Último episodio: T03E07 — I Put on a Few Million Extra Pounds&lt;/p&gt;&lt;p&gt;Emitido: 11/12/2026&lt;/p&gt;&lt;p&gt;Percy Jackson emprende una peligrosa misión. Dejando atrás a los monstruos y burlando a los dioses, recorrerá Estados Unidos para devolver el Rayo Maestro de Zeus y evitar la guerra. Con ayuda de sus compañeros de misión, Annabeth y Grover, el viaje de Percy lo acercará más a las respuestas que busca: cómo encajar en un mundo que le es ajeno y si logrará entender su destino.&lt;/p&gt;</description>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Fantasmas (US)</title>
+      <link>https://trakt.tv/shows/ghosts-2021</link>
+      <guid isPermaLink="false">trakt-show-126027</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Último episodio: T06E03 — Died Hard: A Ghosts Christmas (1)&lt;/p&gt;&lt;p&gt;Emitido: 10/12/2026&lt;/p&gt;&lt;p&gt;Samantha y Jay se olvidan de la precaución cuando convierten su finca recién heredada en un alojamiento y desayuno. Llámalo planes extraviados. El lugar no solo se está desmoronando, sino que también está habitado por espíritus de residentes anteriores, a quienes solo Samantha puede ver y escuchar.&lt;/p&gt;</description>
+      <pubDate>Fri, 11 Dec 2026 01:30:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/iF84KplrqtgTkx4fFYTA2JXiXIq.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Heartland</title>
+      <link>https://trakt.tv/shows/heartland-2007</link>
+      <guid isPermaLink="false">trakt-show-14929</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Último episodio: T20E10 — Defy the Odds&lt;/p&gt;&lt;p&gt;Emitido: 06/12/2026&lt;/p&gt;&lt;p&gt;Amy (Amber Marshall) y Lou (Michelle Morgan) son dos hermanas que se mudan desde Nueva York a Heartland (en Alberta, Canadá), el viejo rancho con caballos de su abuelo Jack (Shaun Johnston), después de la inesperada muerte de su madre.&lt;/p&gt;</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/11nGiX6hLdexBD4TVUAAVzSIAQy.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Miraculous: Las aventuras de Ladybug</title>
+      <link>https://trakt.tv/shows/miraculous-tales-of-ladybug-cat-noir</link>
+      <guid isPermaLink="false">trakt-show-65334</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Último episodio: T07E07 — Camilo&lt;/p&gt;&lt;p&gt;Emitido: 06/12/2026&lt;/p&gt;&lt;p&gt;Cuando París corre peligro, Marinette se convierte en Ladybug. Lo que no sabe, es que su apuesto amigo Adrien es Cat Noir, otro superhéroe al servicio de la ciudad.&lt;/p&gt;</description>
+      <pubDate>Sun, 06 Dec 2026 09:15:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/lH22EnM0ofC7GsVGU8dAA2RXV1c.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>JoJo's Bizarre Adventure</title>
+      <link>https://trakt.tv/shows/jojo-s-bizarre-adventure</link>
+      <guid isPermaLink="false">trakt-show-45790</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Último episodio: T06E12 — Third Stage Finish Line: Cañon City&lt;/p&gt;&lt;p&gt;Emitido: 04/12/2026&lt;/p&gt;&lt;p&gt;La trama se desarrolla en torno a la historia del linaje Joestar, una poderosa familia de origen británico destinada a combatir fuerzas sobrenaturales malvadas usando poderes adquiridos; la obra abarca varias generaciones de dicho linaje, las cuales son adaptadas en cada parte poniendo un descendiente como protagonista, empezando con Jonathan en el año 1880.  El nombre «JoJo», presente en el título de la obra, consiste en un juego de palabras compuesto por el nombre de los protagonistas de cada parte, los cuales pueden abreviarse como «Jojo» y usarse a forma de apodo; sin embargo, en las últimas partes de la obra se hacen juegos de palabras más complejos: por ejemplo, Josuke es un juego de palabras en japonés en que la sílaba «suke» (助) se puede leer también como «jo», y el diminutivo de Giorno Giovana (Gio. Gio.) tiene una pronunciación bastante similar a «Jojo». Todos los Joestar se identifican porque tienen una marca de nacimiento en forma de estrella de cinco puntas.&lt;/p&gt;</description>
+      <pubDate>Fri, 04 Dec 2026 07:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/l2gc2dPRUPe3bAfYCRTjc6uAMmB.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Ley y orden: Unidad de Víctimas Especiales</title>
+      <link>https://trakt.tv/shows/law-order-special-victims-unit</link>
+      <guid isPermaLink="false">trakt-show-2734</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Último episodio: T28E07 — Untouchable&lt;/p&gt;&lt;p&gt;Emitido: 03/12/2026&lt;/p&gt;&lt;p&gt;Una unidad especial de la policía de Nueva York se dedica a investigar delitos de carácter sexual: violaciones, pedofilia y malos tratos infantiles.&lt;/p&gt;</description>
+      <pubDate>Fri, 04 Dec 2026 02:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
