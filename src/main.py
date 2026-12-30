@@ -229,17 +229,17 @@ def collect_trending():
     return items
 
 def collect_personal_list():
-    """Obtiene la lista pública 'Continua viendo' del perfil del usuario."""
+    """Obtiene la lista pública 'Seguir viendo' del perfil del usuario."""
     username = "losada-heredia-5969bd"
     lists = trakt_get(f"/users/{username}/lists")
     target = next(
-        (entry for entry in lists if normalize(entry.get("name")) == normalize("Continua viendo")),
+        (entry for entry in lists if normalize(entry.get("name")) == normalize("Seguir viendo")),
         None,
     )
     if not target:
         available = ", ".join(entry.get("name", "(sin nombre)") for entry in lists)
         raise APIError(
-            "No se encontró la lista pública 'Continua viendo'. "
+            "No se encontró la lista pública 'Seguir viendo'. "
             f"Listas visibles: {available or 'ninguna'}"
         )
 
@@ -297,7 +297,7 @@ def collect_personal_list():
             "date": row.get("listed_at") or target.get("updated_at") or "",
             "image": image,
             "description": (
-                f"<p><b>{'Película' if media_type == 'movie' else 'Serie'}</b> · Lista Continua viendo</p>"
+                f"<p><b>{'Película' if media_type == 'movie' else 'Serie'}</b> · Lista Seguir viendo</p>"
                 f"<p>{overview or 'Sin sinopsis disponible.'}</p>"
             ),
         })
@@ -371,8 +371,8 @@ def main():
     print(f"OK trending: {len(trending_items)} películas y series en tendencia")
 
     personal_items = collect_personal_list()
-    build_feed("continua-viendo", "Continua viendo", personal_items, feed_type="personal")
-    print(f"OK continua-viendo: {len(personal_items)} elementos de la lista personal")
+    build_feed("continua-viendo", "Seguir viendo", personal_items, feed_type="personal")
+    print(f"OK seguir-viendo: {len(personal_items)} elementos de la lista personal")
 
     Path("index.html").write_text(make_index(), encoding="utf-8")
 
