@@ -55,9 +55,16 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Preserve generated output, then base the commit on the newest main.
+          mkdir -p /tmp/rss-generated
+          cp -a feeds /tmp/rss-generated/feeds
+          cp index.html /tmp/rss-generated/index.html
+          git fetch origin main
+          git reset --hard origin/main
+          cp -a /tmp/rss-generated/feeds/. feeds/
+          cp /tmp/rss-generated/index.html index.html
           git add feeds index.html
           if ! git diff --cached --quiet; then
             git commit -m "Update streaming RSS feeds"
-            git pull --rebase origin main
-            git push
+            git push origin HEAD:main
           fi
