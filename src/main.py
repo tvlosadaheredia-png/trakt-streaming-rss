@@ -102,15 +102,20 @@ def get_calendar_episodes():
         })
     return episodes
 
-def latest_episode_per_show(episodes):
-    """Conserva solo el episodio más reciente de cada serie."""
+def latest_episode_per_show(episodes, show_catalog=None):
+    """Conserva un único episodio por serie, incluso si Trakt devuelve IDs distintos."""
     latest = {}
     for record in episodes:
         show_id = record["show_tmdb_id"]
-        previous = latest.get(show_id)
+        details = (show_catalog or {}).get(show_id, {})
+        title = details.get("name") or (record.get("show") or {}).get("title") or (record.get("show") or {}).get("name")
+        # El título normalizado permite fusionar duplicados que llegan con IDs distintos.
+        key = normalize(title) or f"tmdb{show_id}"
+        previous = latest.get(key)
         if previous is None or record["aired"] > previous["aired"]:
-            latest[show_id] = record
-    return latest
+            latest[key] = record
+    # Mantiene como clave el TMDB ID del registro ganador para recuperar sus detalles.
+    return {record["show_tmdb_id"]: record for record in latest.values()}
 
 def episode_item(record, platform, show_details):
     episode = record["episode"]
@@ -165,7 +170,7 @@ def collect_platform(platform, movie_provider_id, tv_provider_id, movies, tv_cat
             record for record in episodes
             if record["show_tmdb_id"] in available_shows
         ]
-        for show_id, record in latest_episode_per_show(eligible).items():
+        for show_id, record in latest_episode_per_show(eligible, available_shows).items():
             items.append(episode_item(record, platform, available_shows[show_id]))
 
     # Un mismo episodio/estreno puede aparecer en más de una entrada del calendario.
