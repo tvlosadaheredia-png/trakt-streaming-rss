@@ -45,23 +45,24 @@ def get_provider_catalog(media_type):
     })
     return data.get("results", [])
 
-def discover_movies(provider_id):
+def discover_catalog(media_type, provider_id):
     """Recorre varias páginas del catálogo colombiano para no limitarse al top 20."""
     found = {}
+    sort = "primary_release_date.desc" if media_type == "movie" else "first_air_date.desc"
     for page in range(1, DISCOVER_MAX_PAGES + 1):
-        data = tmdb_get("/discover/movie", {
+        data = tmdb_get(f"/discover/{media_type}", {
             "watch_region": COUNTRY,
             "with_watch_providers": str(provider_id),
             "with_watch_monetization_types": "flatrate",
-            "sort_by": "release_date.desc",
+            "sort_by": sort,
             "include_adult": "false",
             "language": LANGUAGE,
             "page": page,
         })
         for item in data.get("results", []):
-            released = release_date(item, "movie")
+            released = release_date(item, media_type)
             if item.get("id") and released and released <= local_today().isoformat():
-                found[int(item["id"])] = (item, released)
+                found[int(item["id"])] = (item, released) if media_type == "movie" else item
         if page >= data.get("total_pages", 1):
             break
     return found
@@ -101,22 +102,6 @@ def get_calendar_episodes():
         })
     return episodes
 
-def get_show_provider_ids(tmdb_id, cache):
-    if tmdb_id not in cache:
-        data = tmdb_get(f"/tv/{tmdb_id}/watch/providers")
-        country_data = (data.get("results") or {}).get(COUNTRY) or {}
-        cache[tmdb_id] = {
-            int(provider["provider_id"])
-            for provider in country_data.get("flatrate", [])
-            if provider.get("provider_id") is not None
-        }
-    return cache[tmdb_id]
-
-def get_show_details(tmdb_id, cache):
-    if tmdb_id not in cache:
-        cache[tmdb_id] = tmdb_get(f"/tv/{tmdb_id}", {"language": LANGUAGE})
-    return cache[tmdb_id]
-
 def episode_item(record, platform, show_details):
     episode = record["episode"]
     show = record["show"]
@@ -139,8 +124,7 @@ def episode_item(record, platform, show_details):
         ),
     }
 
-def collect_platform(platform, movie_provider_id, tv_provider_id, movies, episodes,
-                     provider_cache, show_cache):
+def collect_platform(platform, movie_provider_id, tv_provider_id, movies, tv_catalogs, episodes):
     items = []
     movie_map = movies.get(movie_provider_id, {})
     for tmdb_id, (movie, released) in movie_map.items():
@@ -160,12 +144,11 @@ def collect_platform(platform, movie_provider_id, tv_provider_id, movies, episod
         })
 
     if tv_provider_id:
+        available_shows = tv_catalogs.get(tv_provider_id, {})
         for record in episodes:
-            show_id = record["show_tmdb_id"]
-            if tv_provider_id not in get_show_provider_ids(show_id, provider_cache):
-                continue
-            details = get_show_details(show_id, show_cache)
-            items.append(episode_item(record, platform, details))
+            details = available_shows.get(record["show_tmdb_id"])
+            if details:
+                items.append(episode_item(record, platform, details))
 
     # Un mismo episodio/estreno puede aparecer en más de una entrada del calendario.
     unique = {}
@@ -209,17 +192,19 @@ def main():
         if not provider_ids[slug]["movie"] and not provider_ids[slug]["tv"]:
             print(f"AVISO: {platform['name']} no aparece en el catálogo colombiano de TMDB.")
 
-    # Las películas se consultan directamente en el catálogo colombiano de cada proveedor.
+    # Catálogos de películas y series disponibles por suscripción en Colombia.
     movie_cache = {}
+    tv_cache = {}
     for ids in provider_ids.values():
-        provider_id = ids["movie"]
-        if provider_id and provider_id not in movie_cache:
-            movie_cache[provider_id] = discover_movies(provider_id)
+        movie_provider = ids["movie"]
+        tv_provider = ids["tv"]
+        if movie_provider and movie_provider not in movie_cache:
+            movie_cache[movie_provider] = discover_catalog("movie", movie_provider)
+        if tv_provider and tv_provider not in tv_cache:
+            tv_cache[tv_provider] = discover_catalog("tv", tv_provider)
 
     # Trakt aporta fechas de emisión por episodio; TMDB confirma disponibilidad en Colombia.
     episodes = get_calendar_episodes()
-    provider_cache = {}
-    show_cache = {}
     print(f"Episodios recientes de Trakt (ya emitidos): {len(episodes)}")
 
     Path("feeds").mkdir(exist_ok=True)
@@ -230,9 +215,8 @@ def main():
             ids["movie"],
             ids["tv"],
             movie_cache,
+            tv_cache,
             episodes,
-            provider_cache,
-            show_cache,
         )
         build_feed(slug, platform["name"], items)
         print(f"OK {slug}: {len(items)} títulos/episodios colombianos únicos")
