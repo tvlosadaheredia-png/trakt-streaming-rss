@@ -11,7 +11,7 @@ BASE_URL = "https://tvlosadaheredia-png.github.io/trakt-streaming-rss"
 def build_feed(slug, platform, items, feed_type="releases"):
     rss = Element("rss", {"version": "2.0"})
     channel = SubElement(rss, "channel")
-    suffix = "– Tendencias globales" if feed_type == "trending" else "– Estrenos en streaming"
+    suffix = "– Tendencias globales" if feed_type == "trending" else "– Lista personal" if feed_type == "personal" else "– Estrenos en streaming"
     SubElement(channel, "title").text = f"{platform} {suffix}"
     SubElement(channel, "link").text = f"{BASE_URL}/feeds/{slug}.xml"
     description = (
