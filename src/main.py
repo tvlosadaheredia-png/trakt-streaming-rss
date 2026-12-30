@@ -119,7 +119,6 @@ def collect_platform(platform, regions, catalogs, trends):
         image = f"https://image.tmdb.org/t/p/w1280{backdrop}" if backdrop else ""
         label = "Película" if kind == "movie" else "Serie"
         overview = item.get("overview") or "Sin sinopsis disponible."
-        regions_text = ", ".join(sorted(entry["regions"]))
         result.append({
             "title": f"{title} ({year})",
             "url": f"https://www.themoviedb.org/{kind}/{item['id']}",
@@ -129,8 +128,6 @@ def collect_platform(platform, regions, catalogs, trends):
             "description": (
                 f"<p><b>{label}</b> · {platform['name']}</p>"
                 f"<p>{overview}</p>"
-                f"<p>Disponible según TMDB en: {regions_text}</p>"
-                "<p>Datos de disponibilidad: TMDB / JustWatch.</p>"
             ),
         })
     return result
