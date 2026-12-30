@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/crunchyroll.xml</link>
     <description>Películas y series estrenadas disponibles en Crunchyroll. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Wed, 30 Dec 2026 19:58:40 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 20:54:56 +0000</lastBuildDate>
     <item>
       <title>Tun Shi Xing Kong</title>
       <link>https://trakt.tv/shows/swallowed-star</link>
@@ -53,6 +53,14 @@
       <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Crunchyroll&lt;/p&gt;&lt;p&gt;Último episodio: T01E1225 — The Murder of Thirty-One Island (Part Three - Resolution)&lt;/p&gt;&lt;p&gt;Emitido: 26/12/2026&lt;/p&gt;&lt;p&gt;Shinichi Kudo es un joven detective que consigue esclarecer cualquier misterio, por difícil que sea. Un día, nuestro protagonista descubre los maléficos planes de una peligrosa organización criminal y es envenenado. Sin embargo, el veneno no lo mata, sino que por accidente, lo encoge y lo convierte en un niño de apenas 6 años. Atrapado en este cuerpo, Shinichi, bajo el seudónimo de Conan Edogawa, deberá resolver los casos más difíciles mientras intenta encontrar un antídoto que lo devuelva a la normalidad y hacer lo posible para que su amiga, Ran Mouri, no sospeche quién es realmente el sabiondo Conan...&lt;/p&gt;</description>
       <pubDate>Sat, 26 Dec 2026 09:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/z67lpMtm8YGykJO4p89meuNMvj8.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Tokyo Revengers</title>
+      <link>https://trakt.tv/shows/tokyo-revengers</link>
+      <guid isPermaLink="false">trakt-show-105009</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Crunchyroll&lt;/p&gt;&lt;p&gt;Último episodio: T01E63 — The Picaresque / Let You Down / One Foot in the Grave&lt;/p&gt;&lt;p&gt;Emitido: 25/12/2026&lt;/p&gt;&lt;p&gt;Takemichi Hanagaki es un trabajador que ha tocado fondo en la vida. Entonces descubre que la única novia que tuvo jamás, en sus años de secundaria, la joven Hinata Tachibana, ha muerto a manos de la pandilla Tokyo Manji. El día que descubre la noticia de su muerte, está en la estación de tren cuando alguien lo empuja a las vías. Cierra los ojos pensando que está a punto de morir, pero cuando los abre, sin saber cómo, ha retrocedido 12 años en el tiempo. Ahora podrá revivir aquellos días que él consideraba los mejores de su vida y Takemichi intentará vengarse de su vida.&lt;/p&gt;</description>
+      <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/zYIFOocMfsKAEysBjhZ8akfXFdB.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Los diarios de la boticaria</title>
@@ -237,14 +245,6 @@
       <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Crunchyroll&lt;/p&gt;&lt;p&gt;En una ciudad minera atestada de pequeños mineros, conocida como &quot;Hakoniwa&quot;, viven una chica llamada Kagari, que administra una tienda de mapas, y su amigo de la infancia Yuya, que sueña con liberarse del &quot;Hakoniwa&quot; y del siempre cambiante camino en forma de laberinto. Últimamente, los sospechosos &quot;accidentes de socavón&quot; que ocurren con frecuencia en la ciudad empiezan a invadir sus vidas cotidianas. ¿Será capaz Kagari de superar esta situación y determinar el destino del pueblo? Más allá de los desafíos, la niña crecerá un poco hoy.&lt;/p&gt;</description>
       <pubDate>Fri, 12 Apr 2024 00:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/fsgGP4ZzPAUSFGu9No3upiw9FLh.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>BLOODY ESCAPE -地獄の逃走劇- (2024)</title>
-      <link>https://www.themoviedb.org/movie/1103432</link>
-      <guid isPermaLink="false">tmdb-movie-1103432</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Crunchyroll&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Fri, 05 Jan 2024 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/l6pbaLXYzfOwpaCn3Eo3GybiLHE.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
