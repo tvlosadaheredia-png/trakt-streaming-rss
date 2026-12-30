@@ -32,6 +32,11 @@ def find_provider(providers, aliases):
             return provider.get("provider_id")
     return None
 
+def tmdb_image(item):
+    """Prioriza el backdrop horizontal; usa el póster vertical solo si no existe."""
+    image_path = item.get("backdrop_path") or item.get("poster_path")
+    return f"https://image.tmdb.org/t/p/w1280{image_path}" if image_path else ""
+
 def local_now():
     return datetime.now(ZoneInfo("America/Bogota"))
 
@@ -128,8 +133,7 @@ def episode_item(record, platform, show_details):
     show_title = show_details.get("name") or show.get("title") or show.get("name") or "Serie"
     episode_title = episode.get("title") or "Nuevo episodio"
     aired = record["aired"]
-    backdrop = show_details.get("backdrop_path")
-    image = f"https://image.tmdb.org/t/p/w1280{backdrop}" if backdrop else ""
+    image = tmdb_image(show_details)
     slug = (show.get("ids") or {}).get("slug")
     return {
         # Un solo elemento por serie; la fecha corresponde al último episodio emitido.
@@ -151,8 +155,7 @@ def collect_platform(platform, movie_provider_id, tv_provider_id, movies, tv_cat
     movie_map = movies.get(movie_provider_id, {})
     for tmdb_id, (movie, released) in movie_map.items():
         title = movie.get("title") or "Sin título"
-        backdrop = movie.get("backdrop_path")
-        image = f"https://image.tmdb.org/t/p/w1280{backdrop}" if backdrop else ""
+        image = tmdb_image(movie)
         items.append({
             "title": f"{title} ({released[:4]})",
             "url": f"https://www.themoviedb.org/movie/{tmdb_id}",
