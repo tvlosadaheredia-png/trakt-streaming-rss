@@ -12,7 +12,7 @@ from src.rss import build_feed
 COUNTRY = "CO"
 CALENDAR_LOOKBACK_DAYS = 30
 CALENDAR_DAYS = 33  # Trakt permite como máximo 33 días por consulta.
-DISCOVER_MAX_PAGES = 5
+DISCOVER_MAX_PAGES = 10
 
 def normalize(value):
     return re.sub(r"[^a-z0-9]+", "", (value or "").casefold())
@@ -48,7 +48,7 @@ def get_provider_catalog(media_type):
 def discover_catalog(media_type, provider_id):
     """Recorre varias páginas del catálogo colombiano para no limitarse al top 20."""
     found = {}
-    sort = "primary_release_date.desc" if media_type == "movie" else "first_air_date.desc"
+    sort = "primary_release_date.desc" if media_type == "movie" else "popularity.desc"
     for page in range(1, DISCOVER_MAX_PAGES + 1):
         data = tmdb_get(f"/discover/{media_type}", {
             "watch_region": COUNTRY,
@@ -114,7 +114,7 @@ def episode_item(record, platform, show_details):
     image = f"https://image.tmdb.org/t/p/w1280{backdrop}" if backdrop else ""
     return {
         "title": f"{show_title} — T{int(season):02d}E{int(number):02d}: {episode_title}",
-        "url": f"https://trakt.tv/shows/{show.get('ids', {}).get('slug') or record['show_tmdb_id']}/seasons/{season}/episodes/{number}",
+        "url": f"https://trakt.tv/shows/{(show.get('ids') or {}).get('slug') or record['show_tmdb_id']}/seasons/{season}/episodes/{number}",
         "guid": f"trakt-episode-{record['episode_id']}",
         "date": aired.isoformat(),
         "image": image,
