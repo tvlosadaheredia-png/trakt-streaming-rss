@@ -58,5 +58,6 @@ jobs:
           git add feeds index.html
           if ! git diff --cached --quiet; then
             git commit -m "Update streaming RSS feeds"
+            git pull --rebase origin main
             git push
           fi
