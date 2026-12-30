@@ -5,15 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/prime-video.xml</link>
     <description>Películas y series estrenadas disponibles en Prime Video. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Wed, 30 Dec 2026 01:54:14 +0000</lastBuildDate>
-    <item>
-      <title>Las tres mellizas (2026)</title>
-      <link>https://www.themoviedb.org/tv/283502</link>
-      <guid isPermaLink="false">tmdb-tv-283502</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Ellas son Teresa, Ana y Helena, tres hermanas curiosas, imaginativas y un poco traviesas. Pero vosotros probablemente las conocéis como… ¡Las Tres Mellizas!  Las niñas viven incontables aventuras visitando a los personajes más interesantes de la Historia y la literatura universal, como Mary Shelley, Hedy Lamarr o Sherlock Holmes. De hecho, ¡tienen un don especial para descubrir los aspectos más divertidos y peculiares de estos personajes!&lt;/p&gt;&lt;p&gt;Disponible según TMDB en: AT, DE&lt;/p&gt;&lt;p&gt;Datos de disponibilidad: TMDB / JustWatch.&lt;/p&gt;</description>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/sLTVf8YvinLpyHBHeoGO5UGFhmB.jpg" type="image/jpeg" length="0"/>
-    </item>
+    <lastBuildDate>Wed, 30 Dec 2026 01:59:12 +0000</lastBuildDate>
     <item>
       <title>5 Points (2026)</title>
       <link>https://www.themoviedb.org/tv/344155</link>
@@ -241,6 +233,14 @@
       <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;&lt;p&gt;Disponible según TMDB en: GB&lt;/p&gt;&lt;p&gt;Datos de disponibilidad: TMDB / JustWatch.&lt;/p&gt;</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/oQ8w4LyjP9UUT9yK9KJ5vE3pa7p.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>El chico que robó miles de millones (2026)</title>
+      <link>https://www.themoviedb.org/tv/337600</link>
+      <guid isPermaLink="false">tmdb-tv-337600</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;A los 30 años, Sam Bankman-Fried dirigía un imperio de criptomonedas valorado en 32 000 millones de dólares hasta que fue condenado por sustraer 8000 millones de dólares de los fondos de sus clientes, convirtiéndose en uno de los mayores fraudes de la historia de EE. UU. Por primera vez, cuenta su historia desde la cárcel. ¿Fue un fraude o un riesgo que se le fue de las manos?&lt;/p&gt;&lt;p&gt;Disponible según TMDB en: AT, DE, GB, JP, US&lt;/p&gt;&lt;p&gt;Datos de disponibilidad: TMDB / JustWatch.&lt;/p&gt;</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/8GqWyegGMrMfno6uX4puAJGfzBO.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
