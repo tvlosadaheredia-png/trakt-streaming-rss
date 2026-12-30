@@ -5,174 +5,54 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/apple-tv.xml</link>
     <description>Películas y series estrenadas disponibles en Apple TV+. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Wed, 30 Dec 2026 02:27:35 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 02:34:08 +0000</lastBuildDate>
     <item>
-      <title>Sticks: Cracks del golf — T02E10: Like Nobody's Watching</title>
-      <link>https://trakt.tv/shows/stick/seasons/2/episodes/10</link>
-      <guid isPermaLink="false">trakt-episode-14389426</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Pryce Cahill estaba destinado al olimpo del golf, pero una crisis en pleno partido acabó con su carrera. Ahora sobrevive como puede y se entrega en cuerpo y alma para entrenar a Santi, un genio adolescente con un potencial inmenso... y quizá salvarse a sí mismo.&lt;/p&gt;</description>
+      <title>Sticks: Cracks del golf</title>
+      <link>https://trakt.tv/shows/stick</link>
+      <guid isPermaLink="false">trakt-show-248830</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Último episodio: T02E10 — Like Nobody's Watching&lt;/p&gt;&lt;p&gt;Emitido: 29/12/2026&lt;/p&gt;&lt;p&gt;Pryce Cahill estaba destinado al olimpo del golf, pero una crisis en pleno partido acabó con su carrera. Ahora sobrevive como puede y se entrega en cuerpo y alma para entrenar a Santi, un genio adolescente con un potencial inmenso... y quizá salvarse a sí mismo.&lt;/p&gt;</description>
       <pubDate>Wed, 30 Dec 2026 02:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Mono malo — T02E05: Get Yancy</title>
-      <link>https://trakt.tv/shows/bad-monkey/seasons/2/episodes/5</link>
-      <guid isPermaLink="false">trakt-episode-14387027</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Un detective convertido en inspector de restaurantes en el sur de Florida se ve arrastrado a un mundo de codicia y corrupción cuando un turista encuentra un brazo amputado mientras pescaba. Y sí, hay un mono.&lt;/p&gt;</description>
+      <title>Mono malo</title>
+      <link>https://trakt.tv/shows/bad-monkey</link>
+      <guid isPermaLink="false">trakt-show-130853</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Último episodio: T02E05 — Get Yancy&lt;/p&gt;&lt;p&gt;Emitido: 29/12/2026&lt;/p&gt;&lt;p&gt;Un detective convertido en inspector de restaurantes en el sur de Florida se ve arrastrado a un mundo de codicia y corrupción cuando un turista encuentra un brazo amputado mientras pescaba. Y sí, hay un mono.&lt;/p&gt;</description>
       <pubDate>Wed, 30 Dec 2026 02:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/bJWp7qjkzXEicqZl09N4BdFQhNt.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>12 12 12 — T01E08: The Banks Must Pay</title>
-      <link>https://trakt.tv/shows/12-12-12/seasons/1/episodes/8</link>
-      <guid isPermaLink="false">trakt-episode-14413077</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Un robo lleva 12 meses de planificación y 12 horas de ejecución. Y, si no se atrapa al ladrón al cabo de 12 días, ya no se lo atrapa. A través de tres frenéticas líneas temporales, un agente del FBI y un delincuente habitual juegan al gato y el ratón por toda Europa con resultados fatales.&lt;/p&gt;</description>
-      <pubDate>Wed, 23 Dec 2026 02:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Sticks: Cracks del golf — T02E09: Let 'er Rip</title>
-      <link>https://trakt.tv/shows/stick/seasons/2/episodes/9</link>
-      <guid isPermaLink="false">trakt-episode-14389425</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Pryce Cahill estaba destinado al olimpo del golf, pero una crisis en pleno partido acabó con su carrera. Ahora sobrevive como puede y se entrega en cuerpo y alma para entrenar a Santi, un genio adolescente con un potencial inmenso... y quizá salvarse a sí mismo.&lt;/p&gt;</description>
-      <pubDate>Wed, 23 Dec 2026 02:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Mono malo — T02E04: Wolves Are Pack Animals</title>
-      <link>https://trakt.tv/shows/bad-monkey/seasons/2/episodes/4</link>
-      <guid isPermaLink="false">trakt-episode-14387026</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Un detective convertido en inspector de restaurantes en el sur de Florida se ve arrastrado a un mundo de codicia y corrupción cuando un turista encuentra un brazo amputado mientras pescaba. Y sí, hay un mono.&lt;/p&gt;</description>
-      <pubDate>Wed, 23 Dec 2026 02:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/bJWp7qjkzXEicqZl09N4BdFQhNt.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Nocturno — T01E10: No Good Deed</title>
-      <link>https://trakt.tv/shows/nocturne/seasons/1/episodes/10</link>
-      <guid isPermaLink="false">trakt-episode-14292514</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Cuando una víctima del famoso asesino en serie Jurek Walter reaparece viva de manera inesperada, el inspector Jonah Lynn inicia una carrera contrarreloj para encontrar a la única persona que sigue desaparecida, mientras que su protegida, Saga Bauer, se infiltra para obtener respuestas directamente del asesino.&lt;/p&gt;</description>
+      <title>Nocturno</title>
+      <link>https://trakt.tv/shows/nocturne</link>
+      <guid isPermaLink="false">trakt-show-292741</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Último episodio: T01E10 — No Good Deed&lt;/p&gt;&lt;p&gt;Emitido: 22/12/2026&lt;/p&gt;&lt;p&gt;Cuando una víctima del famoso asesino en serie Jurek Walter reaparece viva de manera inesperada, el inspector Jonah Lynn inicia una carrera contrarreloj para encontrar a la única persona que sigue desaparecida, mientras que su protegida, Saga Bauer, se infiltra para obtener respuestas directamente del asesino.&lt;/p&gt;</description>
       <pubDate>Wed, 23 Dec 2026 02:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/sWahRDCekZhfmLfO6N9CAgRHuWz.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>TIMBERLAKE — T01E04: Under the Influence</title>
-      <link>https://trakt.tv/shows/timberlake/seasons/1/episodes/4</link>
-      <guid isPermaLink="false">trakt-episode-14699022</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Tras 30 años de éxito sin parangón sometido al escrutinio público, Justin Timberlake habla de su vida actual y recuerda los dramas, los titulares y el precio de no parar nunca.&lt;/p&gt;</description>
+      <title>12 12 12</title>
+      <link>https://trakt.tv/shows/12-12-12</link>
+      <guid isPermaLink="false">trakt-show-254630</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Último episodio: T01E08 — The Banks Must Pay&lt;/p&gt;&lt;p&gt;Emitido: 22/12/2026&lt;/p&gt;&lt;p&gt;Un robo lleva 12 meses de planificación y 12 horas de ejecución. Y, si no se atrapa al ladrón al cabo de 12 días, ya no se lo atrapa. A través de tres frenéticas líneas temporales, un agente del FBI y un delincuente habitual juegan al gato y el ratón por toda Europa con resultados fatales.&lt;/p&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 02:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>TIMBERLAKE</title>
+      <link>https://trakt.tv/shows/timberlake</link>
+      <guid isPermaLink="false">trakt-show-343253</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Último episodio: T01E04 — Under the Influence&lt;/p&gt;&lt;p&gt;Emitido: 22/12/2026&lt;/p&gt;&lt;p&gt;Tras 30 años de éxito sin parangón sometido al escrutinio público, Justin Timberlake habla de su vida actual y recuerda los dramas, los titulares y el precio de no parar nunca.&lt;/p&gt;</description>
       <pubDate>Tue, 22 Dec 2026 05:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/S4KxeAJ91j3PFZCQ2RYEs8BVQJ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>12 12 12 — T01E07: You're One of Us, Maybe You Always Were</title>
-      <link>https://trakt.tv/shows/12-12-12/seasons/1/episodes/7</link>
-      <guid isPermaLink="false">trakt-episode-14413076</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Un robo lleva 12 meses de planificación y 12 horas de ejecución. Y, si no se atrapa al ladrón al cabo de 12 días, ya no se lo atrapa. A través de tres frenéticas líneas temporales, un agente del FBI y un delincuente habitual juegan al gato y el ratón por toda Europa con resultados fatales.&lt;/p&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 02:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Nocturno — T01E09: Reunion</title>
-      <link>https://trakt.tv/shows/nocturne/seasons/1/episodes/9</link>
-      <guid isPermaLink="false">trakt-episode-14292513</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Cuando una víctima del famoso asesino en serie Jurek Walter reaparece viva de manera inesperada, el inspector Jonah Lynn inicia una carrera contrarreloj para encontrar a la única persona que sigue desaparecida, mientras que su protegida, Saga Bauer, se infiltra para obtener respuestas directamente del asesino.&lt;/p&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 02:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/sWahRDCekZhfmLfO6N9CAgRHuWz.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>TIMBERLAKE — T01E03: King of the Jungle</title>
-      <link>https://trakt.tv/shows/timberlake/seasons/1/episodes/3</link>
-      <guid isPermaLink="false">trakt-episode-14699021</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Tras 30 años de éxito sin parangón sometido al escrutinio público, Justin Timberlake habla de su vida actual y recuerda los dramas, los titulares y el precio de no parar nunca.&lt;/p&gt;</description>
-      <pubDate>Thu, 17 Dec 2026 05:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/S4KxeAJ91j3PFZCQ2RYEs8BVQJ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Sticks: Cracks del golf — T02E08: Fast Greens Do Not Hold</title>
-      <link>https://trakt.tv/shows/stick/seasons/2/episodes/8</link>
-      <guid isPermaLink="false">trakt-episode-14389423</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Pryce Cahill estaba destinado al olimpo del golf, pero una crisis en pleno partido acabó con su carrera. Ahora sobrevive como puede y se entrega en cuerpo y alma para entrenar a Santi, un genio adolescente con un potencial inmenso... y quizá salvarse a sí mismo.&lt;/p&gt;</description>
-      <pubDate>Wed, 16 Dec 2026 02:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Mono malo — T02E03: Like a Surgeon, but Better</title>
-      <link>https://trakt.tv/shows/bad-monkey/seasons/2/episodes/3</link>
-      <guid isPermaLink="false">trakt-episode-14387025</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Un detective convertido en inspector de restaurantes en el sur de Florida se ve arrastrado a un mundo de codicia y corrupción cuando un turista encuentra un brazo amputado mientras pescaba. Y sí, hay un mono.&lt;/p&gt;</description>
-      <pubDate>Wed, 16 Dec 2026 02:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/bJWp7qjkzXEicqZl09N4BdFQhNt.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>12 12 12 — T01E06: I Know Who You Are</title>
-      <link>https://trakt.tv/shows/12-12-12/seasons/1/episodes/6</link>
-      <guid isPermaLink="false">trakt-episode-14413075</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Un robo lleva 12 meses de planificación y 12 horas de ejecución. Y, si no se atrapa al ladrón al cabo de 12 días, ya no se lo atrapa. A través de tres frenéticas líneas temporales, un agente del FBI y un delincuente habitual juegan al gato y el ratón por toda Europa con resultados fatales.&lt;/p&gt;</description>
-      <pubDate>Fri, 11 Dec 2026 02:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Nocturno — T01E08: Under and Alone</title>
-      <link>https://trakt.tv/shows/nocturne/seasons/1/episodes/8</link>
-      <guid isPermaLink="false">trakt-episode-14292512</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Cuando una víctima del famoso asesino en serie Jurek Walter reaparece viva de manera inesperada, el inspector Jonah Lynn inicia una carrera contrarreloj para encontrar a la única persona que sigue desaparecida, mientras que su protegida, Saga Bauer, se infiltra para obtener respuestas directamente del asesino.&lt;/p&gt;</description>
-      <pubDate>Fri, 11 Dec 2026 02:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/sWahRDCekZhfmLfO6N9CAgRHuWz.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>TIMBERLAKE — T01E02: Justified</title>
-      <link>https://trakt.tv/shows/timberlake/seasons/1/episodes/2</link>
-      <guid isPermaLink="false">trakt-episode-14699020</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Tras 30 años de éxito sin parangón sometido al escrutinio público, Justin Timberlake habla de su vida actual y recuerda los dramas, los titulares y el precio de no parar nunca.&lt;/p&gt;</description>
-      <pubDate>Thu, 10 Dec 2026 05:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/S4KxeAJ91j3PFZCQ2RYEs8BVQJ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>TIMBERLAKE — T01E01: Big Justin, Little Justin</title>
-      <link>https://trakt.tv/shows/timberlake/seasons/1/episodes/1</link>
-      <guid isPermaLink="false">trakt-episode-14699019</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Tras 30 años de éxito sin parangón sometido al escrutinio público, Justin Timberlake habla de su vida actual y recuerda los dramas, los titulares y el precio de no parar nunca.&lt;/p&gt;</description>
-      <pubDate>Thu, 10 Dec 2026 05:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/S4KxeAJ91j3PFZCQ2RYEs8BVQJ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Sticks: Cracks del golf — T02E07: Bogey Nights</title>
-      <link>https://trakt.tv/shows/stick/seasons/2/episodes/7</link>
-      <guid isPermaLink="false">trakt-episode-14389421</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Pryce Cahill estaba destinado al olimpo del golf, pero una crisis en pleno partido acabó con su carrera. Ahora sobrevive como puede y se entrega en cuerpo y alma para entrenar a Santi, un genio adolescente con un potencial inmenso... y quizá salvarse a sí mismo.&lt;/p&gt;</description>
-      <pubDate>Wed, 09 Dec 2026 02:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Mono malo — T02E02: Andrew Yancy, Animal Vigilante</title>
-      <link>https://trakt.tv/shows/bad-monkey/seasons/2/episodes/2</link>
-      <guid isPermaLink="false">trakt-episode-14387024</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Un detective convertido en inspector de restaurantes en el sur de Florida se ve arrastrado a un mundo de codicia y corrupción cuando un turista encuentra un brazo amputado mientras pescaba. Y sí, hay un mono.&lt;/p&gt;</description>
-      <pubDate>Wed, 09 Dec 2026 02:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/bJWp7qjkzXEicqZl09N4BdFQhNt.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Buscando a Wanda — T02E08: Sunday</title>
-      <link>https://trakt.tv/shows/where-s-wanda/seasons/2/episodes/8</link>
-      <guid isPermaLink="false">trakt-episode-12860222</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Cuando desaparece su hija, los Klatt deciden tomar cartas en el asunto y urden un plan disparatado: espiar al vecindario. A medida que avanzan en esta operación de espionaje de poca monta, van desvelando asombrosos secretos.&lt;/p&gt;</description>
+      <title>Buscando a Wanda</title>
+      <link>https://trakt.tv/shows/where-s-wanda</link>
+      <guid isPermaLink="false">trakt-show-234310</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Último episodio: T02E08 — Sunday&lt;/p&gt;&lt;p&gt;Emitido: 08/12/2026&lt;/p&gt;&lt;p&gt;Cuando desaparece su hija, los Klatt deciden tomar cartas en el asunto y urden un plan disparatado: espiar al vecindario. A medida que avanzan en esta operación de espionaje de poca monta, van desvelando asombrosos secretos.&lt;/p&gt;</description>
       <pubDate>Tue, 08 Dec 2026 23:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/oWHbBNiTU2vhRSXh0iZ8E7YBUsj.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>12 12 12 — T01E05: One for the Money, Two for the Show</title>
-      <link>https://trakt.tv/shows/12-12-12/seasons/1/episodes/5</link>
-      <guid isPermaLink="false">trakt-episode-14413074</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Un robo lleva 12 meses de planificación y 12 horas de ejecución. Y, si no se atrapa al ladrón al cabo de 12 días, ya no se lo atrapa. A través de tres frenéticas líneas temporales, un agente del FBI y un delincuente habitual juegan al gato y el ratón por toda Europa con resultados fatales.&lt;/p&gt;</description>
-      <pubDate>Fri, 04 Dec 2026 02:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Nocturno — T01E07: Grey Skies</title>
-      <link>https://trakt.tv/shows/nocturne/seasons/1/episodes/7</link>
-      <guid isPermaLink="false">trakt-episode-14292511</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Cuando una víctima del famoso asesino en serie Jurek Walter reaparece viva de manera inesperada, el inspector Jonah Lynn inicia una carrera contrarreloj para encontrar a la única persona que sigue desaparecida, mientras que su protegida, Saga Bauer, se infiltra para obtener respuestas directamente del asesino.&lt;/p&gt;</description>
-      <pubDate>Fri, 04 Dec 2026 02:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/sWahRDCekZhfmLfO6N9CAgRHuWz.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Los Fraguel: Un regalo navideño (2026)</title>
@@ -181,30 +61,6 @@
       <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Es la época navideña en Fraggle Rock y Dudo intenta contagiar su alegría, pero cuando el espíritu festivo decae, Dudo se propone descubrir qué hace que esas fechas sean especiales.&lt;/p&gt;</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/72GEYmf40psyPIQIRkjQKkv3900.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Sticks: Cracks del golf — T02E06: Jung and the Restless</title>
-      <link>https://trakt.tv/shows/stick/seasons/2/episodes/6</link>
-      <guid isPermaLink="false">trakt-episode-14389420</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Pryce Cahill estaba destinado al olimpo del golf, pero una crisis en pleno partido acabó con su carrera. Ahora sobrevive como puede y se entrega en cuerpo y alma para entrenar a Santi, un genio adolescente con un potencial inmenso... y quizá salvarse a sí mismo.&lt;/p&gt;</description>
-      <pubDate>Wed, 02 Dec 2026 02:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Mono malo — T02E01: You Can't Save All the Turtles</title>
-      <link>https://trakt.tv/shows/bad-monkey/seasons/2/episodes/1</link>
-      <guid isPermaLink="false">trakt-episode-14387023</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Un detective convertido en inspector de restaurantes en el sur de Florida se ve arrastrado a un mundo de codicia y corrupción cuando un turista encuentra un brazo amputado mientras pescaba. Y sí, hay un mono.&lt;/p&gt;</description>
-      <pubDate>Wed, 02 Dec 2026 02:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/bJWp7qjkzXEicqZl09N4BdFQhNt.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Buscando a Wanda — T02E07: Saturday</title>
-      <link>https://trakt.tv/shows/where-s-wanda/seasons/2/episodes/7</link>
-      <guid isPermaLink="false">trakt-episode-12860221</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Cuando desaparece su hija, los Klatt deciden tomar cartas en el asunto y urden un plan disparatado: espiar al vecindario. A medida que avanzan en esta operación de espionaje de poca monta, van desvelando asombrosos secretos.&lt;/p&gt;</description>
-      <pubDate>Tue, 01 Dec 2026 23:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/oWHbBNiTU2vhRSXh0iZ8E7YBUsj.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>El camino del pequeño guerrero (2026)</title>
@@ -245,6 +101,150 @@
       <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Varios amigos de la infancia se reúnen y el reencuentro se sale de madre cuando acaban metidos en un peligroso complot internacional y se ven obligados a salvar el mundo.&lt;/p&gt;</description>
       <pubDate>Mon, 05 Oct 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/jdJsnhHfkIi3J7jwfiCFT4gXNx5.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>La última gran escalada: El K2 en invierno (2026)</title>
+      <link>https://www.themoviedb.org/movie/1596303</link>
+      <guid isPermaLink="false">tmdb-movie-1596303</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Una carrera histórica para ser el primero en coronar el K2 en invierno acaba en tragedia y demuestra que la ambición, el ego y la gloria son tan peligrosos como la propia montaña.&lt;/p&gt;</description>
+      <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/bZDG7ypci7shzYp7jCOW4d1UC8w.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Mayday (2026)</title>
+      <link>https://www.themoviedb.org/movie/1137844</link>
+      <guid isPermaLink="false">tmdb-movie-1137844</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Cuando un piloto de la Marina estadounidense en misión ultrasecreta durante la Guerra Fría queda atrapado tras las líneas enemigas, su única oportunidad de sobrevivir es aliarse con un excéntrico exagente del KGB.&lt;/p&gt;</description>
+      <pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/g7Ccid5kuD7A8hXWlsQiNfwOxaD.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Snoopy presenta: Hogar, dulce hogar (2026)</title>
+      <link>https://www.themoviedb.org/movie/1698575</link>
+      <guid isPermaLink="false">tmdb-movie-1698575</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Cuando la querida caseta de Snoopy desaparece, intenta encontrarla y descubre qué hace que una casa sea un hogar.&lt;/p&gt;</description>
+      <pubDate>Thu, 30 Jul 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/kpq5o3WbnTos5fQwtyfyOHwSMdm.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Dink (2026)</title>
+      <link>https://www.themoviedb.org/movie/1361774</link>
+      <guid isPermaLink="false">tmdb-movie-1361774</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;A Dusty “Martillo” Boyd, un tenista profesional en declive, le vendría muy bien una victoria. En su lucha por salvar un club de campo con problemas y ganarse el respeto de su padre, Dusty rompe un voto sagrado y hace lo impensable: jugar al pickleball.&lt;/p&gt;</description>
+      <pubDate>Thu, 23 Jul 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/xS9GNpeKexnJkqpf7bgA8Cf9Wzq.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Ven a volar conmigo (2026)</title>
+      <link>https://www.themoviedb.org/movie/1662414</link>
+      <guid isPermaLink="false">tmdb-movie-1662414</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Durante la edad de oro de la aviación, un joven entusiasta de los aviones y su madre emprenden un viaje cruzando todo el país hasta Hollywood – y un simple vuelo se transforma en la travesía de su vida.&lt;/p&gt;</description>
+      <pubDate>Fri, 15 May 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/ldUVeDfA5ID2vchHGejrEltoBSN.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Outcome (2026)</title>
+      <link>https://www.themoviedb.org/movie/1049471</link>
+      <guid isPermaLink="false">tmdb-movie-1049471</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Reef Hawk, emblema de Hollywood desde los seis años, está en crisis. Ante un chantaje relacionado con un misterioso vídeo, Reef decide emprender una gira de redención para enmendar sus errores, enfrentarse a sus demonios y evitar ser cancelado.&lt;/p&gt;</description>
+      <pubDate>Mon, 06 Apr 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/avwIERZtWiWa34qShf5biDzAVaF.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Ha llegado la nieve a Fraggle Rock (2025)</title>
+      <link>https://www.themoviedb.org/movie/1566269</link>
+      <guid isPermaLink="false">tmdb-movie-1566269</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Cuando las fiestas se llenan de aventuras y retos inesperados, los Fraggle aprenden a valorar cada día por ser único y especial, como un copo de nieve.&lt;/p&gt;</description>
+      <pubDate>Thu, 04 Dec 2025 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/h5hCdU9KvcCbBihSNfn3vtML7tV.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Come See Me in the Good Light (2025)</title>
+      <link>https://www.themoviedb.org/movie/1400780</link>
+      <guid isPermaLink="false">tmdb-movie-1400780</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Una historia íntima y alegre que habla del amor frente a la pérdida, en la que les célebres poetas Andrea Gibson y Megan Falley encuentran la fuerza, y también el sentido del humor, en el que podría ser su último año juntes.&lt;/p&gt;</description>
+      <pubDate>Fri, 14 Nov 2025 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/x0FZZWBE7Sp5Vz5ncn4wb8JyG5c.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Plan en familia 2 (2025)</title>
+      <link>https://www.themoviedb.org/movie/1363123</link>
+      <guid isPermaLink="false">tmdb-movie-1363123</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Dan ha dejado atrás su pasado como asesino y lo único que quiere esta Navidad es pasar tiempo de calidad con sus hijos. Pero, al ver que su hija tiene otros planes, organiza un viaje familiar a Londres... y los pone a todos en la mira de un enemigo inesperado.&lt;/p&gt;</description>
+      <pubDate>Tue, 11 Nov 2025 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/hXc9jZuIfJ3lCrKJsZVwJM4anRf.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Eternity (2025)</title>
+      <link>https://www.themoviedb.org/movie/1259102</link>
+      <guid isPermaLink="false">tmdb-movie-1259102</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;En un más allá donde las almas tienen una semana para decidir dónde pasarán la eternidad, Joan (Elizabeth Olsen) se enfrenta a la diabólica disyuntiva de elegir entre el hombre con el que ha compartido su vida (Miles Teller) y su primer amor (Callum Turner), que murió joven y ha estado décadas esperando a que ella llegara.&lt;/p&gt;</description>
+      <pubDate>Mon, 10 Nov 2025 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/fuacZLpnohQtLD0AhtCErcPVL98.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Stiller y Meara: Nada está perdido (2025)</title>
+      <link>https://www.themoviedb.org/movie/1517758</link>
+      <guid isPermaLink="false">tmdb-movie-1517758</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Ben Stiller cuenta la historia de sus padres, los iconos de la comedia Jerry Stiller y Anne Meara, y explora el impacto que tuvieron en la cultura popular y en su vida familiar, donde la creatividad, la familia, la vida y el arte se entremezclaban.&lt;/p&gt;</description>
+      <pubDate>Fri, 17 Oct 2025 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/dvdZItPwnRukloJYOK9HQBPNYq9.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Contigo, todo (2025)</title>
+      <link>https://www.themoviedb.org/movie/1319965</link>
+      <guid isPermaLink="false">tmdb-movie-1319965</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Laura y Simon son amigos desde la universidad. Con los años, comprenden que lo suyo es más que amistad. ¿Pueden arriesgarlo todo por un amor que siempre ha estado ahí?&lt;/p&gt;</description>
+      <pubDate>Fri, 26 Sep 2025 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/yGsEsHlc81Q1i9Z3yoVv394PrlG.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Laberinto en llamas (2025)</title>
+      <link>https://www.themoviedb.org/movie/1236470</link>
+      <guid isPermaLink="false">tmdb-movie-1236470</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;En uno de los incendios forestales más mortíferos de la historia de Estados Unidos que amenaza la ciudad de Paradise, Kevin McKay, un conductor de autobús escolar, y Mary Ludwig, una maestra infantil, luchan para salvar a 22 niños del aterrador infierno.&lt;/p&gt;</description>
+      <pubDate>Fri, 19 Sep 2025 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/wofTDrrNvySkjrv2v34jqpPZAP6.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Snoopy presenta: Un musical veraniego (2025)</title>
+      <link>https://www.themoviedb.org/movie/1484453</link>
+      <guid isPermaLink="false">tmdb-movie-1484453</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;La música y la alegría reinan cuando Carlitos y la pandilla se van de campamento de verano. Sally es primeriza y no entiende a qué viene tanto alboroto. Pero cuando el campamento se ve obligado a cerrar, se unen para salvarlo y que más niños puedan tener recuerdos especiales en él.&lt;/p&gt;</description>
+      <pubDate>Thu, 14 Aug 2025 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/1Bavnm3tr5zJMAhBKKmGHVjbPZN.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Del cielo al infierno (2025)</title>
+      <link>https://www.themoviedb.org/movie/1242434</link>
+      <guid isPermaLink="false">tmdb-movie-1242434</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Cuando un poderoso empresario musical es víctima de una extorsión, se ve obligado a luchar por su familia y su legado mientras afronta un dilema ético vital.&lt;/p&gt;</description>
+      <pubDate>Thu, 14 Aug 2025 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/saErQCTkKbqiggCJbSltBMDD4oy.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>F1 la película (2025)</title>
+      <link>https://www.themoviedb.org/movie/911430</link>
+      <guid isPermaLink="false">tmdb-movie-911430</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;El mítico piloto Sonny Hayes vuelve de su retiro, persuadido para liderar un equipo de Fórmula 1 en apuros y guiar a su joven promesa, en busca de una nueva oportunidad de éxito.&lt;/p&gt;</description>
+      <pubDate>Wed, 25 Jun 2025 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/lkDYN0whyE82mcM20rwtwjbniKF.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Echo Valley (2025)</title>
+      <link>https://www.themoviedb.org/movie/1097311</link>
+      <guid isPermaLink="false">tmdb-movie-1097311</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;Kate es una madre que trata de reconducir su relación con su problemática hija Claire. La situación se vuelve crítica cuando Claire aparece sin avisar en casa de Kate, histérica y cubierta de la sangre de otra persona. A medida que Kate trata de desvelar la terrible verdad de lo sucedido, descubrirá hasta qué punto puede llegar una madre para tratar de salvar a su hija.&lt;/p&gt;</description>
+      <pubDate>Fri, 13 Jun 2025 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/aQ5nvQGT6mM6TliOM5iSgrKVF4C.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>La rinoceronte Lulu (2025)</title>
+      <link>https://www.themoviedb.org/movie/1465476</link>
+      <guid isPermaLink="false">tmdb-movie-1465476</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Apple TV+&lt;/p&gt;&lt;p&gt;En una misión para compartir la amabilidad, Lulu, una amante de la diversión, se embarca en la aventura de su vida, impulsada por sus nuevos amigos, la valentía y canciones pegadizas.&lt;/p&gt;</description>
+      <pubDate>Thu, 29 May 2025 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/ak7IHiAEJIuiEsklXNd05cCbAr3.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

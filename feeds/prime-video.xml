@@ -5,12 +5,12 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/prime-video.xml</link>
     <description>Películas y series estrenadas disponibles en Prime Video. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Wed, 30 Dec 2026 02:27:35 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 02:34:08 +0000</lastBuildDate>
     <item>
-      <title>Super Jett — T24E04: Episode 4</title>
-      <link>https://trakt.tv/shows/super-wings/seasons/24/episodes/4</link>
-      <guid isPermaLink="false">trakt-episode-14688952</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;SUPER WINGS™
+      <title>Super Jett</title>
+      <link>https://trakt.tv/shows/super-wings</link>
+      <guid isPermaLink="false">trakt-show-71026</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T24E03 — Episode 3&lt;/p&gt;&lt;p&gt;Emitido: 28/12/2026&lt;/p&gt;&lt;p&gt;SUPER WINGS™
 
 ¿A dónde volamos hoy?  Haz las maletas y prepárate para viajar por el mundo con Super Wings™, los nuevos héroes del transporte. Acompaña a Jett y sus compañeros en sus envíos alrededor del mundo y vive unas increíbles aventuras descubriendo nuevos lugares y aprende nuevas palabras de diferentes idiomas.
 
@@ -21,356 +21,234 @@ SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 
       <enclosure url="https://image.tmdb.org/t/p/w1280/vwgC68MFTgrLaTBaXFnsVAb6y1W.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Super Jett — T24E03: Episode 3</title>
-      <link>https://trakt.tv/shows/super-wings/seasons/24/episodes/3</link>
-      <guid isPermaLink="false">trakt-episode-14688951</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;SUPER WINGS™
-
-¿A dónde volamos hoy?  Haz las maletas y prepárate para viajar por el mundo con Super Wings™, los nuevos héroes del transporte. Acompaña a Jett y sus compañeros en sus envíos alrededor del mundo y vive unas increíbles aventuras descubriendo nuevos lugares y aprende nuevas palabras de diferentes idiomas.
-
-¿Estás preparado para volar?
-
-SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 y co-producida por FunnyFlux Entertainment en Corea del Sur, Qianqi Animation en China, y Little Airplane Productions en los Estados Unidos, con ayudas en la producción de Educational Broadcasting System y CJ E&amp;M en South Korea, ademas de KOCCA.&lt;/p&gt;</description>
-      <pubDate>Tue, 29 Dec 2026 04:30:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/vwgC68MFTgrLaTBaXFnsVAb6y1W.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Señal — T02E08: Finale</title>
-      <link>https://trakt.tv/shows/signal/seasons/2/episodes/8</link>
-      <guid isPermaLink="false">trakt-episode-14355488</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Signal: El pasado y el presente se fusionan a través de un potente walkie-talkie. Park Hae Young (Lee Je Hoon) es un teniente de policía experto en perfiles criminales. Hae Young entró a trabajar como policía a pesar de de desconfiar profundamente de ellos luego de un evento traumático en su niñez. Cuando él era niño, su amiga Yoon Jung fue secuestrada y posteriormente la encontraron muerta. Hae Young miró a una mujer recoger a Yoon Jung en la escuela el día en que ella desapareció, pero los policías no le creyeron y determinaron que un hombre se la había llevado. El caso sigue sin ser resuelto hasta el día de hoy. Ahora, Hae Young trabaja en la misma estación de policía donde él trató de que los investigadores le creyeran cuando era niño, entonces un día sale de la estación y escucha que alguien le habla, mira a su alrededor y encuentra un walkie-talkie donde se escucha la voz del detective Lee Jae Han (Cho Jin Woong) que lo llama. Pero Jae Han pertenece a varias décadas atrás y está investigando la muerte de Yoon Jung, la amiga de Young. Cha Soo Hyun (Kim Hye Soo) era un novato en la época de Jae Han y ahora es un experimentado detective. ¿Podrá este inesperado trío trabajar conjuntamente para solucionar antiguos casos sin resolver comunicándose a través del walkie-talkie?&lt;/p&gt;</description>
+      <title>Señal</title>
+      <link>https://trakt.tv/shows/signal</link>
+      <guid isPermaLink="false">trakt-show-64840</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T02E08 — Finale&lt;/p&gt;&lt;p&gt;Emitido: 28/12/2026&lt;/p&gt;&lt;p&gt;Signal: El pasado y el presente se fusionan a través de un potente walkie-talkie. Park Hae Young (Lee Je Hoon) es un teniente de policía experto en perfiles criminales. Hae Young entró a trabajar como policía a pesar de de desconfiar profundamente de ellos luego de un evento traumático en su niñez. Cuando él era niño, su amiga Yoon Jung fue secuestrada y posteriormente la encontraron muerta. Hae Young miró a una mujer recoger a Yoon Jung en la escuela el día en que ella desapareció, pero los policías no le creyeron y determinaron que un hombre se la había llevado. El caso sigue sin ser resuelto hasta el día de hoy. Ahora, Hae Young trabaja en la misma estación de policía donde él trató de que los investigadores le creyeran cuando era niño, entonces un día sale de la estación y escucha que alguien le habla, mira a su alrededor y encuentra un walkie-talkie donde se escucha la voz del detective Lee Jae Han (Cho Jin Woong) que lo llama. Pero Jae Han pertenece a varias décadas atrás y está investigando la muerte de Yoon Jung, la amiga de Young. Cha Soo Hyun (Kim Hye Soo) era un novato en la época de Jae Han y ahora es un experimentado detective. ¿Podrá este inesperado trío trabajar conjuntamente para solucionar antiguos casos sin resolver comunicándose a través del walkie-talkie?&lt;/p&gt;</description>
       <pubDate>Mon, 28 Dec 2026 11:30:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Super Jett — T24E02: Episode 2</title>
-      <link>https://trakt.tv/shows/super-wings/seasons/24/episodes/2</link>
-      <guid isPermaLink="false">trakt-episode-14688950</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;SUPER WINGS™
-
-¿A dónde volamos hoy?  Haz las maletas y prepárate para viajar por el mundo con Super Wings™, los nuevos héroes del transporte. Acompaña a Jett y sus compañeros en sus envíos alrededor del mundo y vive unas increíbles aventuras descubriendo nuevos lugares y aprende nuevas palabras de diferentes idiomas.
-
-¿Estás preparado para volar?
-
-SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 y co-producida por FunnyFlux Entertainment en Corea del Sur, Qianqi Animation en China, y Little Airplane Productions en los Estados Unidos, con ayudas en la producción de Educational Broadcasting System y CJ E&amp;M en South Korea, ademas de KOCCA.&lt;/p&gt;</description>
-      <pubDate>Mon, 28 Dec 2026 04:30:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/vwgC68MFTgrLaTBaXFnsVAb6y1W.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Super Jett — T24E01: Episode 1</title>
-      <link>https://trakt.tv/shows/super-wings/seasons/24/episodes/1</link>
-      <guid isPermaLink="false">trakt-episode-14688949</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;SUPER WINGS™
-
-¿A dónde volamos hoy?  Haz las maletas y prepárate para viajar por el mundo con Super Wings™, los nuevos héroes del transporte. Acompaña a Jett y sus compañeros en sus envíos alrededor del mundo y vive unas increíbles aventuras descubriendo nuevos lugares y aprende nuevas palabras de diferentes idiomas.
-
-¿Estás preparado para volar?
-
-SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 y co-producida por FunnyFlux Entertainment en Corea del Sur, Qianqi Animation en China, y Little Airplane Productions en los Estados Unidos, con ayudas en la producción de Educational Broadcasting System y CJ E&amp;M en South Korea, ademas de KOCCA.&lt;/p&gt;</description>
-      <pubDate>Mon, 28 Dec 2026 04:30:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/vwgC68MFTgrLaTBaXFnsVAb6y1W.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Super Jett — T23E20: Episode 20</title>
-      <link>https://trakt.tv/shows/super-wings/seasons/23/episodes/20</link>
-      <guid isPermaLink="false">trakt-episode-14688948</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;SUPER WINGS™
-
-¿A dónde volamos hoy?  Haz las maletas y prepárate para viajar por el mundo con Super Wings™, los nuevos héroes del transporte. Acompaña a Jett y sus compañeros en sus envíos alrededor del mundo y vive unas increíbles aventuras descubriendo nuevos lugares y aprende nuevas palabras de diferentes idiomas.
-
-¿Estás preparado para volar?
-
-SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 y co-producida por FunnyFlux Entertainment en Corea del Sur, Qianqi Animation en China, y Little Airplane Productions en los Estados Unidos, con ayudas en la producción de Educational Broadcasting System y CJ E&amp;M en South Korea, ademas de KOCCA.&lt;/p&gt;</description>
-      <pubDate>Sun, 27 Dec 2026 04:30:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/vwgC68MFTgrLaTBaXFnsVAb6y1W.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Super Jett — T23E19: Episode 19</title>
-      <link>https://trakt.tv/shows/super-wings/seasons/23/episodes/19</link>
-      <guid isPermaLink="false">trakt-episode-14688947</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;SUPER WINGS™
-
-¿A dónde volamos hoy?  Haz las maletas y prepárate para viajar por el mundo con Super Wings™, los nuevos héroes del transporte. Acompaña a Jett y sus compañeros en sus envíos alrededor del mundo y vive unas increíbles aventuras descubriendo nuevos lugares y aprende nuevas palabras de diferentes idiomas.
-
-¿Estás preparado para volar?
-
-SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 y co-producida por FunnyFlux Entertainment en Corea del Sur, Qianqi Animation en China, y Little Airplane Productions en los Estados Unidos, con ayudas en la producción de Educational Broadcasting System y CJ E&amp;M en South Korea, ademas de KOCCA.&lt;/p&gt;</description>
-      <pubDate>Sun, 27 Dec 2026 04:30:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/vwgC68MFTgrLaTBaXFnsVAb6y1W.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Super Jett — T23E18: Episode 18</title>
-      <link>https://trakt.tv/shows/super-wings/seasons/23/episodes/18</link>
-      <guid isPermaLink="false">trakt-episode-14688946</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;SUPER WINGS™
-
-¿A dónde volamos hoy?  Haz las maletas y prepárate para viajar por el mundo con Super Wings™, los nuevos héroes del transporte. Acompaña a Jett y sus compañeros en sus envíos alrededor del mundo y vive unas increíbles aventuras descubriendo nuevos lugares y aprende nuevas palabras de diferentes idiomas.
-
-¿Estás preparado para volar?
-
-SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 y co-producida por FunnyFlux Entertainment en Corea del Sur, Qianqi Animation en China, y Little Airplane Productions en los Estados Unidos, con ayudas en la producción de Educational Broadcasting System y CJ E&amp;M en South Korea, ademas de KOCCA.&lt;/p&gt;</description>
-      <pubDate>Sat, 26 Dec 2026 04:30:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/vwgC68MFTgrLaTBaXFnsVAb6y1W.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Super Jett — T23E17: Episode 17</title>
-      <link>https://trakt.tv/shows/super-wings/seasons/23/episodes/17</link>
-      <guid isPermaLink="false">trakt-episode-14688945</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;SUPER WINGS™
-
-¿A dónde volamos hoy?  Haz las maletas y prepárate para viajar por el mundo con Super Wings™, los nuevos héroes del transporte. Acompaña a Jett y sus compañeros en sus envíos alrededor del mundo y vive unas increíbles aventuras descubriendo nuevos lugares y aprende nuevas palabras de diferentes idiomas.
-
-¿Estás preparado para volar?
-
-SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 y co-producida por FunnyFlux Entertainment en Corea del Sur, Qianqi Animation en China, y Little Airplane Productions en los Estados Unidos, con ayudas en la producción de Educational Broadcasting System y CJ E&amp;M en South Korea, ademas de KOCCA.&lt;/p&gt;</description>
-      <pubDate>Sat, 26 Dec 2026 04:30:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/vwgC68MFTgrLaTBaXFnsVAb6y1W.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Super Jett — T23E16: Episode 16</title>
-      <link>https://trakt.tv/shows/super-wings/seasons/23/episodes/16</link>
-      <guid isPermaLink="false">trakt-episode-14688944</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;SUPER WINGS™
-
-¿A dónde volamos hoy?  Haz las maletas y prepárate para viajar por el mundo con Super Wings™, los nuevos héroes del transporte. Acompaña a Jett y sus compañeros en sus envíos alrededor del mundo y vive unas increíbles aventuras descubriendo nuevos lugares y aprende nuevas palabras de diferentes idiomas.
-
-¿Estás preparado para volar?
-
-SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 y co-producida por FunnyFlux Entertainment en Corea del Sur, Qianqi Animation en China, y Little Airplane Productions en los Estados Unidos, con ayudas en la producción de Educational Broadcasting System y CJ E&amp;M en South Korea, ademas de KOCCA.&lt;/p&gt;</description>
-      <pubDate>Fri, 25 Dec 2026 04:30:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/vwgC68MFTgrLaTBaXFnsVAb6y1W.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Super Jett — T23E15: Episode 15</title>
-      <link>https://trakt.tv/shows/super-wings/seasons/23/episodes/15</link>
-      <guid isPermaLink="false">trakt-episode-14688943</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;SUPER WINGS™
-
-¿A dónde volamos hoy?  Haz las maletas y prepárate para viajar por el mundo con Super Wings™, los nuevos héroes del transporte. Acompaña a Jett y sus compañeros en sus envíos alrededor del mundo y vive unas increíbles aventuras descubriendo nuevos lugares y aprende nuevas palabras de diferentes idiomas.
-
-¿Estás preparado para volar?
-
-SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 y co-producida por FunnyFlux Entertainment en Corea del Sur, Qianqi Animation en China, y Little Airplane Productions en los Estados Unidos, con ayudas en la producción de Educational Broadcasting System y CJ E&amp;M en South Korea, ademas de KOCCA.&lt;/p&gt;</description>
-      <pubDate>Fri, 25 Dec 2026 04:30:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/vwgC68MFTgrLaTBaXFnsVAb6y1W.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Sweetpea — T02E05: Are You Up to Anything Dodgy?</title>
-      <link>https://trakt.tv/shows/sweetpea/seasons/2/episodes/5</link>
-      <guid isPermaLink="false">trakt-episode-14598740</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Rhiannon Lewis no causa mucha impresión,la gente se cruza con ella y no la mira dos veces hasta que es llevada al extremo y pierde el control. La vida de Rhiannon se transforma, pero ¿puede guardar su secreto mortal?&lt;/p&gt;</description>
+      <title>Sweetpea</title>
+      <link>https://trakt.tv/shows/sweetpea</link>
+      <guid isPermaLink="false">trakt-show-218347</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T02E05 — Are You Up to Anything Dodgy?&lt;/p&gt;&lt;p&gt;Emitido: 24/12/2026&lt;/p&gt;&lt;p&gt;Rhiannon Lewis no causa mucha impresión,la gente se cruza con ella y no la mira dos veces hasta que es llevada al extremo y pierde el control. La vida de Rhiannon se transforma, pero ¿puede guardar su secreto mortal?&lt;/p&gt;</description>
       <pubDate>Thu, 24 Dec 2026 21:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/xE8SLBIwNQ1kkCz45XDaPYzv0wz.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Super Jett — T23E14: Episode 14</title>
-      <link>https://trakt.tv/shows/super-wings/seasons/23/episodes/14</link>
-      <guid isPermaLink="false">trakt-episode-14688942</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;SUPER WINGS™
-
-¿A dónde volamos hoy?  Haz las maletas y prepárate para viajar por el mundo con Super Wings™, los nuevos héroes del transporte. Acompaña a Jett y sus compañeros en sus envíos alrededor del mundo y vive unas increíbles aventuras descubriendo nuevos lugares y aprende nuevas palabras de diferentes idiomas.
-
-¿Estás preparado para volar?
-
-SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 y co-producida por FunnyFlux Entertainment en Corea del Sur, Qianqi Animation en China, y Little Airplane Productions en los Estados Unidos, con ayudas en la producción de Educational Broadcasting System y CJ E&amp;M en South Korea, ademas de KOCCA.&lt;/p&gt;</description>
-      <pubDate>Thu, 24 Dec 2026 04:30:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/vwgC68MFTgrLaTBaXFnsVAb6y1W.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Super Jett — T23E13: Episode 13</title>
-      <link>https://trakt.tv/shows/super-wings/seasons/23/episodes/13</link>
-      <guid isPermaLink="false">trakt-episode-14688941</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;SUPER WINGS™
-
-¿A dónde volamos hoy?  Haz las maletas y prepárate para viajar por el mundo con Super Wings™, los nuevos héroes del transporte. Acompaña a Jett y sus compañeros en sus envíos alrededor del mundo y vive unas increíbles aventuras descubriendo nuevos lugares y aprende nuevas palabras de diferentes idiomas.
-
-¿Estás preparado para volar?
-
-SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 y co-producida por FunnyFlux Entertainment en Corea del Sur, Qianqi Animation en China, y Little Airplane Productions en los Estados Unidos, con ayudas en la producción de Educational Broadcasting System y CJ E&amp;M en South Korea, ademas de KOCCA.&lt;/p&gt;</description>
-      <pubDate>Thu, 24 Dec 2026 04:30:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/vwgC68MFTgrLaTBaXFnsVAb6y1W.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Beast Games — T03E05: Worlds Collide</title>
-      <link>https://trakt.tv/shows/beast-games/seasons/3/episodes/5</link>
-      <guid isPermaLink="false">trakt-episode-14679606</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Unos increíbles 1000 concursantes compiten en desafíos físicos y mentales por una oportunidad de ganar un enorme premio en efectivo de 5 millones de dólares. Semana a semana, los concursantes utilizarán su fuerza e ingenio para permanecer en el juego, ¡con la esperanza de ser el ganador multimillonario!&lt;/p&gt;</description>
+      <title>Beast Games</title>
+      <link>https://trakt.tv/shows/beast-games</link>
+      <guid isPermaLink="false">trakt-show-249522</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T03E04 — The Golden Games&lt;/p&gt;&lt;p&gt;Emitido: 23/12/2026&lt;/p&gt;&lt;p&gt;Unos increíbles 1000 concursantes compiten en desafíos físicos y mentales por una oportunidad de ganar un enorme premio en efectivo de 5 millones de dólares. Semana a semana, los concursantes utilizarán su fuerza e ingenio para permanecer en el juego, ¡con la esperanza de ser el ganador multimillonario!&lt;/p&gt;</description>
       <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/vK4dOhUKeBvroylOwFaNISLbJdg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Beast Games — T03E04: The Golden Games</title>
-      <link>https://trakt.tv/shows/beast-games/seasons/3/episodes/4</link>
-      <guid isPermaLink="false">trakt-episode-14679605</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Unos increíbles 1000 concursantes compiten en desafíos físicos y mentales por una oportunidad de ganar un enorme premio en efectivo de 5 millones de dólares. Semana a semana, los concursantes utilizarán su fuerza e ingenio para permanecer en el juego, ¡con la esperanza de ser el ganador multimillonario!&lt;/p&gt;</description>
-      <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/vK4dOhUKeBvroylOwFaNISLbJdg.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Totally Spies ! — T08E18: Episode 18</title>
-      <link>https://trakt.tv/shows/totally-spies/seasons/8/episodes/18</link>
-      <guid isPermaLink="false">trakt-episode-14372756</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Clover, Alex y Sam tres chicas adolescentes de Beverly Hills que se convierten en agentes secretas internacionales para la Organización Mundial de Protección Humana.&lt;/p&gt;</description>
+      <title>Totally Spies !</title>
+      <link>https://trakt.tv/shows/totally-spies</link>
+      <guid isPermaLink="false">trakt-show-2808</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T08E18 — Episode 18&lt;/p&gt;&lt;p&gt;Emitido: 23/12/2026&lt;/p&gt;&lt;p&gt;Clover, Alex y Sam tres chicas adolescentes de Beverly Hills que se convierten en agentes secretas internacionales para la Organización Mundial de Protección Humana.&lt;/p&gt;</description>
       <pubDate>Wed, 23 Dec 2026 07:45:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/gbmN2y9Dqm6XKEev1kd8GkGLLn.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Super Jett — T23E12: Episode 12</title>
-      <link>https://trakt.tv/shows/super-wings/seasons/23/episodes/12</link>
-      <guid isPermaLink="false">trakt-episode-14688940</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;SUPER WINGS™
-
-¿A dónde volamos hoy?  Haz las maletas y prepárate para viajar por el mundo con Super Wings™, los nuevos héroes del transporte. Acompaña a Jett y sus compañeros en sus envíos alrededor del mundo y vive unas increíbles aventuras descubriendo nuevos lugares y aprende nuevas palabras de diferentes idiomas.
-
-¿Estás preparado para volar?
-
-SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 y co-producida por FunnyFlux Entertainment en Corea del Sur, Qianqi Animation en China, y Little Airplane Productions en los Estados Unidos, con ayudas en la producción de Educational Broadcasting System y CJ E&amp;M en South Korea, ademas de KOCCA.&lt;/p&gt;</description>
-      <pubDate>Wed, 23 Dec 2026 04:30:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/vwgC68MFTgrLaTBaXFnsVAb6y1W.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Super Jett — T23E11: Episode 11</title>
-      <link>https://trakt.tv/shows/super-wings/seasons/23/episodes/11</link>
-      <guid isPermaLink="false">trakt-episode-14688939</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;SUPER WINGS™
-
-¿A dónde volamos hoy?  Haz las maletas y prepárate para viajar por el mundo con Super Wings™, los nuevos héroes del transporte. Acompaña a Jett y sus compañeros en sus envíos alrededor del mundo y vive unas increíbles aventuras descubriendo nuevos lugares y aprende nuevas palabras de diferentes idiomas.
-
-¿Estás preparado para volar?
-
-SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 y co-producida por FunnyFlux Entertainment en Corea del Sur, Qianqi Animation en China, y Little Airplane Productions en los Estados Unidos, con ayudas en la producción de Educational Broadcasting System y CJ E&amp;M en South Korea, ademas de KOCCA.&lt;/p&gt;</description>
-      <pubDate>Wed, 23 Dec 2026 04:30:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/vwgC68MFTgrLaTBaXFnsVAb6y1W.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Maxton Hall: Un mundo entre nosotros — T03E06: Checkmate</title>
-      <link>https://trakt.tv/shows/maxton-hall-the-world-between-us/seasons/3/episodes/6</link>
-      <guid isPermaLink="false">trakt-episode-14636934</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Ruby Bell, una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort, un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos.&lt;/p&gt;</description>
+      <title>Maxton Hall: Un mundo entre nosotros</title>
+      <link>https://trakt.tv/shows/maxton-hall-the-world-between-us</link>
+      <guid isPermaLink="false">trakt-show-250670</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T03E05 — A Village for Lydia&lt;/p&gt;&lt;p&gt;Emitido: 22/12/2026&lt;/p&gt;&lt;p&gt;Ruby Bell, una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort, un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos.&lt;/p&gt;</description>
       <pubDate>Wed, 23 Dec 2026 03:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Maxton Hall: Un mundo entre nosotros — T03E05: A Village for Lydia</title>
-      <link>https://trakt.tv/shows/maxton-hall-the-world-between-us/seasons/3/episodes/5</link>
-      <guid isPermaLink="false">trakt-episode-14636933</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Ruby Bell, una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort, un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos.&lt;/p&gt;</description>
-      <pubDate>Wed, 23 Dec 2026 03:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg" type="image/jpeg" length="0"/>
+      <title>Tougen Anki</title>
+      <link>https://trakt.tv/shows/tougen-anki</link>
+      <guid isPermaLink="false">trakt-show-253811</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T02E12 — The Warm-Up Is Over&lt;/p&gt;&lt;p&gt;Emitido: 18/12/2026&lt;/p&gt;&lt;p&gt;Los descendientes de Momotarou y Oni han tenido una rivalidad de siglos. Shiki Ichinose, un adolescente rebelde, descubre que su padre adoptivo, Tsuyoshi, ha estado ocultando su origen Oni. Cuando un Momotarou llega buscando a Shiki, Tsuyoshi muere protegiéndolo, revelando la verdad y despertando el poder Oni de Shiki, quien se transforma en un monstruo lleno de furia.  Atraído por este estallido, Naito Mudano, un profesor Oni, lo lleva a la Academia Rakshasa, donde Shiki debe aprender a controlar su naturaleza impulsiva y luchar contra su sangre demoníaca antes de buscar venganza.&lt;/p&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 14:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/k7h9p81H6X6TGV70TgOp4TmjXco.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Señal — T02E07: Episode 7</title>
-      <link>https://trakt.tv/shows/signal/seasons/2/episodes/7</link>
-      <guid isPermaLink="false">trakt-episode-14355487</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Signal: El pasado y el presente se fusionan a través de un potente walkie-talkie. Park Hae Young (Lee Je Hoon) es un teniente de policía experto en perfiles criminales. Hae Young entró a trabajar como policía a pesar de de desconfiar profundamente de ellos luego de un evento traumático en su niñez. Cuando él era niño, su amiga Yoon Jung fue secuestrada y posteriormente la encontraron muerta. Hae Young miró a una mujer recoger a Yoon Jung en la escuela el día en que ella desapareció, pero los policías no le creyeron y determinaron que un hombre se la había llevado. El caso sigue sin ser resuelto hasta el día de hoy. Ahora, Hae Young trabaja en la misma estación de policía donde él trató de que los investigadores le creyeran cuando era niño, entonces un día sale de la estación y escucha que alguien le habla, mira a su alrededor y encuentra un walkie-talkie donde se escucha la voz del detective Lee Jae Han (Cho Jin Woong) que lo llama. Pero Jae Han pertenece a varias décadas atrás y está investigando la muerte de Yoon Jung, la amiga de Young. Cha Soo Hyun (Kim Hye Soo) era un novato en la época de Jae Han y ahora es un experimentado detective. ¿Podrá este inesperado trío trabajar conjuntamente para solucionar antiguos casos sin resolver comunicándose a través del walkie-talkie?&lt;/p&gt;</description>
-      <pubDate>Tue, 22 Dec 2026 11:30:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg" type="image/jpeg" length="0"/>
+      <title>Il ministero dell’amore (2026)</title>
+      <link>https://www.themoviedb.org/movie/1092934</link>
+      <guid isPermaLink="false">tmdb-movie-1092934</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/AgoQV31gcHH7GSzCag8OHU6arP4.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Super Jett — T23E10: Episode 10</title>
-      <link>https://trakt.tv/shows/super-wings/seasons/23/episodes/10</link>
-      <guid isPermaLink="false">trakt-episode-14688938</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;SUPER WINGS™
-
-¿A dónde volamos hoy?  Haz las maletas y prepárate para viajar por el mundo con Super Wings™, los nuevos héroes del transporte. Acompaña a Jett y sus compañeros en sus envíos alrededor del mundo y vive unas increíbles aventuras descubriendo nuevos lugares y aprende nuevas palabras de diferentes idiomas.
-
-¿Estás preparado para volar?
-
-SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 y co-producida por FunnyFlux Entertainment en Corea del Sur, Qianqi Animation en China, y Little Airplane Productions en los Estados Unidos, con ayudas en la producción de Educational Broadcasting System y CJ E&amp;M en South Korea, ademas de KOCCA.&lt;/p&gt;</description>
-      <pubDate>Tue, 22 Dec 2026 04:30:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/vwgC68MFTgrLaTBaXFnsVAb6y1W.jpg" type="image/jpeg" length="0"/>
+      <title>Harry Potter and the Philosopher's Stone Yule Log (2026)</title>
+      <link>https://www.themoviedb.org/movie/1883281</link>
+      <guid isPermaLink="false">tmdb-movie-1883281</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/yYzqOMrkCj3vqtPiPavmUldt5Sn.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Super Jett — T23E09: Episode 9</title>
-      <link>https://trakt.tv/shows/super-wings/seasons/23/episodes/9</link>
-      <guid isPermaLink="false">trakt-episode-14688937</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;SUPER WINGS™
-
-¿A dónde volamos hoy?  Haz las maletas y prepárate para viajar por el mundo con Super Wings™, los nuevos héroes del transporte. Acompaña a Jett y sus compañeros en sus envíos alrededor del mundo y vive unas increíbles aventuras descubriendo nuevos lugares y aprende nuevas palabras de diferentes idiomas.
-
-¿Estás preparado para volar?
-
-SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 y co-producida por FunnyFlux Entertainment en Corea del Sur, Qianqi Animation en China, y Little Airplane Productions en los Estados Unidos, con ayudas en la producción de Educational Broadcasting System y CJ E&amp;M en South Korea, ademas de KOCCA.&lt;/p&gt;</description>
-      <pubDate>Tue, 22 Dec 2026 04:30:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/vwgC68MFTgrLaTBaXFnsVAb6y1W.jpg" type="image/jpeg" length="0"/>
+      <title>5 -嵐という時間- (2026)</title>
+      <link>https://www.themoviedb.org/movie/1761050</link>
+      <guid isPermaLink="false">tmdb-movie-1761050</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/hXXZCC2tdjmf6ikrmoBaj0cIdJ8.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Señal — T02E06: Episode 6</title>
-      <link>https://trakt.tv/shows/signal/seasons/2/episodes/6</link>
-      <guid isPermaLink="false">trakt-episode-14355486</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Signal: El pasado y el presente se fusionan a través de un potente walkie-talkie. Park Hae Young (Lee Je Hoon) es un teniente de policía experto en perfiles criminales. Hae Young entró a trabajar como policía a pesar de de desconfiar profundamente de ellos luego de un evento traumático en su niñez. Cuando él era niño, su amiga Yoon Jung fue secuestrada y posteriormente la encontraron muerta. Hae Young miró a una mujer recoger a Yoon Jung en la escuela el día en que ella desapareció, pero los policías no le creyeron y determinaron que un hombre se la había llevado. El caso sigue sin ser resuelto hasta el día de hoy. Ahora, Hae Young trabaja en la misma estación de policía donde él trató de que los investigadores le creyeran cuando era niño, entonces un día sale de la estación y escucha que alguien le habla, mira a su alrededor y encuentra un walkie-talkie donde se escucha la voz del detective Lee Jae Han (Cho Jin Woong) que lo llama. Pero Jae Han pertenece a varias décadas atrás y está investigando la muerte de Yoon Jung, la amiga de Young. Cha Soo Hyun (Kim Hye Soo) era un novato en la época de Jae Han y ahora es un experimentado detective. ¿Podrá este inesperado trío trabajar conjuntamente para solucionar antiguos casos sin resolver comunicándose a través del walkie-talkie?&lt;/p&gt;</description>
-      <pubDate>Mon, 21 Dec 2026 11:30:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg" type="image/jpeg" length="0"/>
+      <title>The Chosen (Los elegidos)</title>
+      <link>https://trakt.tv/shows/the-chosen</link>
+      <guid isPermaLink="false">trakt-show-85077</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T00E332 — The Three Kings&lt;/p&gt;&lt;p&gt;Emitido: 14/12/2026&lt;/p&gt;&lt;p&gt;Por primera vez, la historia más grande jamás contada se presenta en una serie de varias temporadas. Enfocada en los personajes y el contexto histórico de los Evangelios, la primera temporada del mayor proyecto audiovisual producido mediante crowdfunding nos muestra a personas como Pedro, Nicodemo, María Magdalena, Mateo y, por supuesto, Jesús, de una manera nunca vista antes en pantalla. La serie muestra la parte más auténtica e íntima de la vida y el ministerio de una de las figuras más importantes e influyentes de la Historia de la humanidad.&lt;/p&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/2YQFwn9aF7huTFHxn9lFTAn14F.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Super Jett — T23E08: Episode 8</title>
-      <link>https://trakt.tv/shows/super-wings/seasons/23/episodes/8</link>
-      <guid isPermaLink="false">trakt-episode-14688936</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;SUPER WINGS™
-
-¿A dónde volamos hoy?  Haz las maletas y prepárate para viajar por el mundo con Super Wings™, los nuevos héroes del transporte. Acompaña a Jett y sus compañeros en sus envíos alrededor del mundo y vive unas increíbles aventuras descubriendo nuevos lugares y aprende nuevas palabras de diferentes idiomas.
-
-¿Estás preparado para volar?
-
-SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 y co-producida por FunnyFlux Entertainment en Corea del Sur, Qianqi Animation en China, y Little Airplane Productions en los Estados Unidos, con ayudas en la producción de Educational Broadcasting System y CJ E&amp;M en South Korea, ademas de KOCCA.&lt;/p&gt;</description>
-      <pubDate>Mon, 21 Dec 2026 04:30:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/vwgC68MFTgrLaTBaXFnsVAb6y1W.jpg" type="image/jpeg" length="0"/>
+      <title>Chicago P.D.</title>
+      <link>https://trakt.tv/shows/chicago-p-d</link>
+      <guid isPermaLink="false">trakt-show-58841</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T14E08 — Winter Son&lt;/p&gt;&lt;p&gt;Emitido: 09/12/2026&lt;/p&gt;&lt;p&gt;Narra las historias del Distrito 21 del Departamento de Policía de Chicago, hombres y mujeres que lo dan todo para proteger su comunidad El distrito 21 está compuesto por dos grupos, los uniformados que patrullan la ciudad y se enfrentan a los delitos callejeros, y la unidad de inteligencia, que combate los grandes delitos - crimen organizado, tráfico de drogas, asesinatos y más.&lt;/p&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 03:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/18KSsDgcGQds7yOMC6MVRTbVJwt.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Super Jett — T23E07: Episode 7</title>
-      <link>https://trakt.tv/shows/super-wings/seasons/23/episodes/7</link>
-      <guid isPermaLink="false">trakt-episode-14688935</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;SUPER WINGS™
-
-¿A dónde volamos hoy?  Haz las maletas y prepárate para viajar por el mundo con Super Wings™, los nuevos héroes del transporte. Acompaña a Jett y sus compañeros en sus envíos alrededor del mundo y vive unas increíbles aventuras descubriendo nuevos lugares y aprende nuevas palabras de diferentes idiomas.
-
-¿Estás preparado para volar?
-
-SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 y co-producida por FunnyFlux Entertainment en Corea del Sur, Qianqi Animation en China, y Little Airplane Productions en los Estados Unidos, con ayudas en la producción de Educational Broadcasting System y CJ E&amp;M en South Korea, ademas de KOCCA.&lt;/p&gt;</description>
-      <pubDate>Mon, 21 Dec 2026 04:30:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/vwgC68MFTgrLaTBaXFnsVAb6y1W.jpg" type="image/jpeg" length="0"/>
+      <title>Chicago Fire</title>
+      <link>https://trakt.tv/shows/chicago-fire</link>
+      <guid isPermaLink="false">trakt-show-44006</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T15E08 — Sanctuary&lt;/p&gt;&lt;p&gt;Emitido: 09/12/2026&lt;/p&gt;&lt;p&gt;El espectáculo sigue las vidas de los bomberos y paramédicos que trabajan en el Departamento de Bomberos de la ciudad de Chicago en la estación de bomberos 51, formada por el Camión 81, la Brigada 3, la Ambulancia 61 y la Patrulla 25.&lt;/p&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 02:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/otaBZzLIqrKdXcovbAvVONJCnb4.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Super Jett — T23E06: Episode 6</title>
-      <link>https://trakt.tv/shows/super-wings/seasons/23/episodes/6</link>
-      <guid isPermaLink="false">trakt-episode-14688934</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;SUPER WINGS™
-
-¿A dónde volamos hoy?  Haz las maletas y prepárate para viajar por el mundo con Super Wings™, los nuevos héroes del transporte. Acompaña a Jett y sus compañeros en sus envíos alrededor del mundo y vive unas increíbles aventuras descubriendo nuevos lugares y aprende nuevas palabras de diferentes idiomas.
-
-¿Estás preparado para volar?
-
-SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 y co-producida por FunnyFlux Entertainment en Corea del Sur, Qianqi Animation en China, y Little Airplane Productions en los Estados Unidos, con ayudas en la producción de Educational Broadcasting System y CJ E&amp;M en South Korea, ademas de KOCCA.&lt;/p&gt;</description>
-      <pubDate>Sun, 20 Dec 2026 04:30:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/vwgC68MFTgrLaTBaXFnsVAb6y1W.jpg" type="image/jpeg" length="0"/>
+      <title>Chicago Med</title>
+      <link>https://trakt.tv/shows/chicago-med</link>
+      <guid isPermaLink="false">trakt-show-62650</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T12E08 — Last Christmas I Gave You My Heart...&lt;/p&gt;&lt;p&gt;Emitido: 09/12/2026&lt;/p&gt;&lt;p&gt;Chicago Med se describe como &quot;un viaje emocional a través del caos del día a día del hospital más explosivo de la ciudad y el equipo de valientes médicos que lo mantiene unido.&quot; La serie hace frente a casos inspirados por acontecimientos de la actualidad, además de entrelazar con los personajes de Chicago Fire y Chicago P.D.&lt;/p&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 01:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/fFgVoJuSBewZWlzgaoUWGm8MvD4.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Super Jett — T23E05: Episode 5</title>
-      <link>https://trakt.tv/shows/super-wings/seasons/23/episodes/5</link>
-      <guid isPermaLink="false">trakt-episode-14672357</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;SUPER WINGS™
-
-¿A dónde volamos hoy?  Haz las maletas y prepárate para viajar por el mundo con Super Wings™, los nuevos héroes del transporte. Acompaña a Jett y sus compañeros en sus envíos alrededor del mundo y vive unas increíbles aventuras descubriendo nuevos lugares y aprende nuevas palabras de diferentes idiomas.
-
-¿Estás preparado para volar?
-
-SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 y co-producida por FunnyFlux Entertainment en Corea del Sur, Qianqi Animation en China, y Little Airplane Productions en los Estados Unidos, con ayudas en la producción de Educational Broadcasting System y CJ E&amp;M en South Korea, ademas de KOCCA.&lt;/p&gt;</description>
-      <pubDate>Sun, 20 Dec 2026 04:30:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/vwgC68MFTgrLaTBaXFnsVAb6y1W.jpg" type="image/jpeg" length="0"/>
+      <title>Navy: Investigación criminal</title>
+      <link>https://trakt.tv/shows/ncis</link>
+      <guid isPermaLink="false">trakt-show-4614</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T24E08 — The Chair&lt;/p&gt;&lt;p&gt;Emitido: 08/12/2026&lt;/p&gt;&lt;p&gt;Gibbs, agente especial del servicio de investigación criminal de la armada, dirige un equipo extravagante para resolver crímenes que van desde el terrorismo y el espionaje.&lt;/p&gt;</description>
+      <pubDate>Wed, 09 Dec 2026 01:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/c1aBrG5s5xFa6Tbnihu2Hhj4t2q.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Super Jett — T23E04: Episode 4</title>
-      <link>https://trakt.tv/shows/super-wings/seasons/23/episodes/4</link>
-      <guid isPermaLink="false">trakt-episode-14672356</guid>
-      <description>&lt;p&gt;&lt;b&gt;Nuevo episodio&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;SUPER WINGS™
-
-¿A dónde volamos hoy?  Haz las maletas y prepárate para viajar por el mundo con Super Wings™, los nuevos héroes del transporte. Acompaña a Jett y sus compañeros en sus envíos alrededor del mundo y vive unas increíbles aventuras descubriendo nuevos lugares y aprende nuevas palabras de diferentes idiomas.
-
-¿Estás preparado para volar?
-
-SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 y co-producida por FunnyFlux Entertainment en Corea del Sur, Qianqi Animation en China, y Little Airplane Productions en los Estados Unidos, con ayudas en la producción de Educational Broadcasting System y CJ E&amp;M en South Korea, ademas de KOCCA.&lt;/p&gt;</description>
-      <pubDate>Sat, 19 Dec 2026 04:30:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/vwgC68MFTgrLaTBaXFnsVAb6y1W.jpg" type="image/jpeg" length="0"/>
+      <title>El Señor de los Anillos: Los Anillos de Poder</title>
+      <link>https://trakt.tv/shows/the-lord-of-the-rings-the-rings-of-power</link>
+      <guid isPermaLink="false">trakt-show-84773</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T00E50 — The Rings of Power - Season 1: Building Middle-Earth: A Story in a Song&lt;/p&gt;&lt;p&gt;Emitido: 08/12/2026&lt;/p&gt;&lt;p&gt;Un reparto coral de personajes —unos conocidos y otros nuevos— debe afrontar la reaparición del mal en la Tierra Media. Desde las profundidades más oscuras de las Montañas Nubladas hasta los majestuosos bosques de Lindon, desde el reino insular de Númenor hasta los extremos más remotos del mapa, estos parajes y personajes forjarán los legados que perdurarán más allá de su desaparición.&lt;/p&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Heartland</title>
+      <link>https://trakt.tv/shows/heartland-2007</link>
+      <guid isPermaLink="false">trakt-show-14929</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T20E10 — Defy the Odds&lt;/p&gt;&lt;p&gt;Emitido: 06/12/2026&lt;/p&gt;&lt;p&gt;Amy (Amber Marshall) y Lou (Michelle Morgan) son dos hermanas que se mudan desde Nueva York a Heartland (en Alberta, Canadá), el viejo rancho con caballos de su abuelo Jack (Shaun Johnston), después de la inesperada muerte de su madre.&lt;/p&gt;</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/11nGiX6hLdexBD4TVUAAVzSIAQy.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Ley y orden</title>
+      <link>https://trakt.tv/shows/law-order</link>
+      <guid isPermaLink="false">trakt-show-549</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T26E07 — Class War&lt;/p&gt;&lt;p&gt;Emitido: 03/12/2026&lt;/p&gt;&lt;p&gt;Serie sobre la investigación de crímenes en la ciudad de Nueva York. Policías y jueces son los principales protagonistas.&lt;/p&gt;</description>
+      <pubDate>Fri, 04 Dec 2026 03:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/hrfP9BQ4mOMZOa8nHbFJLSDHBLz.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Ley y orden: Unidad de Víctimas Especiales</title>
+      <link>https://trakt.tv/shows/law-order-special-victims-unit</link>
+      <guid isPermaLink="false">trakt-show-2734</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T28E07 — Untouchable&lt;/p&gt;&lt;p&gt;Emitido: 03/12/2026&lt;/p&gt;&lt;p&gt;Una unidad especial de la policía de Nueva York se dedica a investigar delitos de carácter sexual: violaciones, pedofilia y malos tratos infantiles.&lt;/p&gt;</description>
+      <pubDate>Fri, 04 Dec 2026 02:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>पंचायत</title>
+      <link>https://trakt.tv/shows/panchayat</link>
+      <guid isPermaLink="false">trakt-show-101352</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T05E01 — Ghaayal Sher&lt;/p&gt;&lt;p&gt;Emitido: 02/12/2026&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
+      <pubDate>Wed, 02 Dec 2026 18:30:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/iZ8EtGAqKWZdRJPzWfFseNfVxjh.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>En busca del saco mágico (2026)</title>
+      <link>https://www.themoviedb.org/movie/1137888</link>
+      <guid isPermaLink="false">tmdb-movie-1137888</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Cuando una elfa rebelde y con sed de venganza roba el icónico saco rojo de Papá Noel, la Navidad se ve amenazada. Con la noche más importante del año a la vuelta de la esquina, Papá Noel recluta a un ladrón de su &quot;lista de los malos&quot;, quien rápidamente reúne a un equipo de inadaptados con habilidades delictivas que, con un poco de ayuda de elfos y renos, darán el golpe más insólito de sus vidas.&lt;/p&gt;</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Time+ (2026)</title>
+      <link>https://www.themoviedb.org/movie/1853999</link>
+      <guid isPermaLink="false">tmdb-movie-1853999</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/uxdXPW4ZNWXDxwFxkvnXsguRPty.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Perfectos mentirosos (2026)</title>
+      <link>https://www.themoviedb.org/movie/1568060</link>
+      <guid isPermaLink="false">tmdb-movie-1568060</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Bienvenidos a Tagus, donde el poder, el privilegio y los secretos mortales se esconden tras fachadas perfectas. Jude Derry llega a esta exclusiva universidad con una misión oculta: infiltrarse en el círculo de los hermanos Cash para descubrir la verdad sobre la muerte de su hermano. Los tres herederos del imperio familiar, Aegan, el carismático y calculador primogénito, Adrik, el enigmático y misterioso hermano mediano, y Alex, el rebelde e impredecible hermano pequeño, dominan Tagus con un magnetismo al que nadie puede resistirse. Lo que comienza como una venganza personal se transforma en un peligroso triángulo de seducción, atracción prohibida y mentiras cuando Jude queda envuelta en la compleja dinámica familiar de los Cash. Con cada pista que descubre, se acerca más a una verdad que podría no solo destruir a la poderosa familia… sino también desvelar secretos que quizás ella misma no está preparada para enfrentar.&lt;/p&gt;</description>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/qKFLZz7rnZAJuyZ9HVEhwIINftz.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>El Asesino de Gatos (2026)</title>
+      <link>https://www.themoviedb.org/movie/1851712</link>
+      <guid isPermaLink="false">tmdb-movie-1851712</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/rGrF1AL327NHsCfKX0VGyrgNDzJ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>La última cena (2026)</title>
+      <link>https://www.themoviedb.org/movie/1561834</link>
+      <guid isPermaLink="false">tmdb-movie-1561834</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Bekir está en una misión encubierta, y en su ruta de escape se cruza con una joven pianista, Sebahat. Este es el inicio de los sucesos que unirán sus destinos. Sebahat, años después, invita a sus cuatro vecinas a cenar. Ahí, las invitadas comienzan a escuchar la épica historia de amor de Sebahat, y el doloroso pasado de ella y Bekir resurge. Una relación amorosa que desafía al destino.&lt;/p&gt;</description>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/u3riq0UYL2aowB6u1xScMfDUFmr.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Madden (2026)</title>
+      <link>https://www.themoviedb.org/movie/1131943</link>
+      <guid isPermaLink="false">tmdb-movie-1131943</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Narra la increíble trayectoria de John Madden junto a su mejor amigo y figura verdaderamente singular, Al Davis: desde su colaboración con los Raiders —con quienes ganaron un Super Bowl— hasta convertirse en la voz más reconocible del fútbol americano y crear la serie de videojuegos Madden NFL, conocida a nivel mundial.&lt;/p&gt;</description>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/lRsapglJZIyMfGl8oQyNASlZqDC.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Dead of Night (2026)</title>
+      <link>https://www.themoviedb.org/movie/1505424</link>
+      <guid isPermaLink="false">tmdb-movie-1505424</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Zeta (2026)</title>
+      <link>https://www.themoviedb.org/movie/1314786</link>
+      <guid isPermaLink="false">tmdb-movie-1314786</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Cuatro ex-oficiales de inteligencia españoles son asesinados al mismo tiempo en distintas embajadas del mundo. El CNI descubre que todos participaron hace 35 años en la oculta “Operación Ciénaga”, que ocurrió en Colombia y donde un quinto oficial de inteligencia –el único que ha escapado de los asesinos– estuvo implicado. Encontrarle será el primer objetivo para el CNI, que pone al frente de la misión a su mejor miembro: Zeta.&lt;/p&gt;</description>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/cmP55W8EqqIE41Ck9D7uWRpzLwS.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>El último rescate en la Patagonia (2026)</title>
+      <link>https://www.themoviedb.org/movie/1822838</link>
+      <guid isPermaLink="false">tmdb-movie-1822838</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Bronca Navidad (2026)</title>
+      <link>https://www.themoviedb.org/movie/1611767</link>
+      <guid isPermaLink="false">tmdb-movie-1611767</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Dos editores rivales, Ryan Michell y Hannah Hendricks, se quedan tirados por una nevada navideña y se ven obligados a alquilar un coche para viajar a Nueva York, donde podrán salvar su carrera. Conforme se acumulan los percances en carretera y los desvíos hacia pueblecitos, el espíritu navideño consigue que su gran rivalidad se convierta en algo inesperado.&lt;/p&gt;</description>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/ouvyKKbxVOQZLKDufQH5nF8ajh1.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
