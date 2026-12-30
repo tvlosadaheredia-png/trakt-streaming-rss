@@ -20,7 +20,7 @@ Cuando se ejecute el workflow, los feeds se publicarán en `feeds/` y el índice
 - Las películas se obtienen del catálogo colombiano de cada proveedor, recorriendo varias páginas de resultados.
 - Las series se representan mediante episodios ya emitidos obtenidos del calendario global de Trakt; cada serie/episodio se incluye únicamente si TMDB confirma que la serie está disponible por suscripción (`flatrate`) en Colombia para esa plataforma.
 - Se incluyen hasta 30 elementos por plataforma, ordenados por fecha de emisión/estreno y sin GUID duplicados.
-- La actualización automática se ejecuta cada 12 horas.
+- La actualización automática se ejecuta cada hora, al minuto 17.
 
 La disponibilidad depende de la cobertura y actualización de datos de TMDB/JustWatch. La fecha de emisión del episodio procede de Trakt y puede estar expresada originalmente en UTC.
 
