@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/continua-viendo.xml</link>
     <description>Películas y series estrenadas disponibles en Seguir viendo. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Wed, 30 Dec 2026 04:55:23 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:04:28 +0000</lastBuildDate>
     <item>
       <title>Way of the Warrior Kid (2026)</title>
       <link>https://trakt.tv/movies/way-of-the-warrior-kid-2026</link>
@@ -29,6 +29,38 @@
       <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Lista Seguir viendo&lt;/p&gt;&lt;p&gt;The series revolves around Miriam, who is 16 years old and wants to get rid of her virginity. Preferably with someone she doesn't need to start a love relationship with. However, it doesn't turn out the way she imagined. The second season of the series revolves around Fabian and Adam, who a year after the music camp will celebrate Midsummer in Fabian's summer cottage in Blekinge&lt;/p&gt;</description>
       <pubDate>Wed, 30 Dec 2026 04:54:22 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/hYH1zIvBII7AwOipVrlTrNze9lg.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Moana (2026)</title>
+      <link>https://trakt.tv/movies/moana-2026</link>
+      <guid isPermaLink="false">trakt-personal-movie-891793</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Lista Seguir viendo&lt;/p&gt;&lt;p&gt;Vaiana (Catherine Lagaʻaia) responde a la llamada del océano y, por primera vez, viaja más allá del arrecife de su isla de Motunui con el semidiós Maui (Dwayne Johnson) en un viaje inolvidable para devolver la prosperidad a su pueblo.&lt;/p&gt;</description>
+      <pubDate>Wed, 30 Dec 2026 05:00:29 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/c6BPbkO5Npt1OdwttAxCFo06wtH.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Modern Family (2009)</title>
+      <link>https://trakt.tv/shows/modern-family</link>
+      <guid isPermaLink="false">trakt-personal-show-1412</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Lista Seguir viendo&lt;/p&gt;&lt;p&gt;Narrada desde la perspectiva de un documental, la serie ofrece un panorama honesto y divertido sobre la vida de varias familias, en donde se presentan la relación entre padres e hijos, diferencias generacionales y culturales.&lt;/p&gt;</description>
+      <pubDate>Wed, 30 Dec 2026 05:01:29 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/nO7EzksrBzlNpAg5rgv8HzaBIkx.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>The Simpsons (1989)</title>
+      <link>https://trakt.tv/shows/the-simpsons</link>
+      <guid isPermaLink="false">trakt-personal-show-455</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Lista Seguir viendo&lt;/p&gt;&lt;p&gt;El día a día de una peculiar familia formada por Homer, Marge, Bart, Maggie y Lisa Simpson y otros divertidos personajes de la localidad norteamericana de Springfield. Homer, el padre, es un desastroso inspector de seguridad de una central nuclear. Marge, la madre, es un ama de casa acostumbrada a soportar a su peculiar familia. Bart, de diez años, intenta divertirse con travesuras de todo tipo. Lisa es la más inteligente de la familia, y Maggie, la más pequeña, es un bebé que todavía no habla, pero que juega un importante papel.&lt;/p&gt;</description>
+      <pubDate>Wed, 30 Dec 2026 05:01:40 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/8HHJUncPJ30rmYAuSRYjHpz2B3R.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Phineas and Ferb (2007)</title>
+      <link>https://trakt.tv/shows/phineas-and-ferb</link>
+      <guid isPermaLink="false">trakt-personal-show-1865</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Lista Seguir viendo&lt;/p&gt;&lt;p&gt;Phineas y Ferb son dos hermanastros que viven en compañía de su hermana y hermanastra Candace y sus padres Lynda y Lawrence en el pequeño pueblo de Danville. Ambos están insatisfechos con estar todo el verano sin hacer nada, por lo que se dedican a buscar una idea novedosa y excitante para disfrutar más las vacaciones. Candace sabe de sus inusuales actividades y constantemente está tratando de llamar la atención de su madre al respecto, para que esta castigue a los niños.  Su ornitorrinco mascota llamado Perry resulta ser en realidad un agente secreto encubierto conocido simplemente como &quot;Agente P&quot;. En su constante lucha por detener los malévolos planes del malvado Doctor Doofenshmirtz, toda traza de actividad inusual de los chicos es eliminada por mera coincidencia, antes de que Candace pueda mostrársela a su madre, por lo que siempre queda como un tonta ante ella..&lt;/p&gt;</description>
+      <pubDate>Wed, 30 Dec 2026 05:02:02 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/5MWFjQ3NuNtNeOE9FdrVLeNMNPs.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
