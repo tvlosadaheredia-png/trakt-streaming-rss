@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/continua-viendo.xml</link>
     <description>Películas y series estrenadas disponibles en Seguir viendo. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Thu, 31 Dec 2026 21:50:38 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 22:50:31 +0000</lastBuildDate>
     <item>
       <title>Grey's Anatomy (2005)</title>
       <link>https://trakt.tv/shows/grey-s-anatomy</link>
@@ -133,6 +133,14 @@
       <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Lista Seguir viendo&lt;/p&gt;&lt;p&gt;Tras la desaparición de un niño, cuatro familias desesperadas tratan de entender lo ocurrido a medida que van desvelando un retorcido misterio que abarca tres décadas.&lt;/p&gt;</description>
       <pubDate>Thu, 31 Dec 2026 18:16:09 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/3jDXL4Xvj3AzDOF6UH1xeyHW8MH.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Harry Potter (2026)</title>
+      <link>https://trakt.tv/shows/harry-potter</link>
+      <guid isPermaLink="false">trakt-personal-show-204167</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Lista Seguir viendo&lt;/p&gt;&lt;p&gt;Harry Potter no tiene nada de especial, o al menos eso es lo que le dice su tía Petunia. Pero cuando llega una misteriosa carta de admisión en el Colegio Hogwarts de Magia y Hechicería se abre la puerta a un mundo oculto de magia, amistad y aventura. Sin embargo, tras los muros encantados de Hogwarts se esconden oscuros secretos. Harry debe encontrar el coraje para demostrar su valía frente al mago más oscuro de todos.&lt;/p&gt;</description>
+      <pubDate>Thu, 31 Dec 2026 21:56:53 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
