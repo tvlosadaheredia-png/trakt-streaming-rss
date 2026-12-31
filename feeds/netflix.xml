@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/netflix.xml</link>
     <description>Películas y series estrenadas disponibles en Netflix. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Thu, 31 Dec 2026 03:02:01 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 04:05:08 +0000</lastBuildDate>
     <item>
       <title>WWE NXT</title>
       <link>https://trakt.tv/shows/wwe-nxt</link>
@@ -105,6 +105,14 @@ La tensión aumenta cuando Bode es asignado al programa en su pequeño pueblo na
       <enclosure url="https://image.tmdb.org/t/p/w1280/hvFCS0dMeC3ffiF4uYTKzUAkvYL.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
+      <title>Masha y el Oso</title>
+      <link>https://trakt.tv/shows/masha-and-the-bear</link>
+      <guid isPermaLink="false">trakt-show-46080</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Último episodio: T09E04 — Как снег на голову&lt;/p&gt;&lt;p&gt;Emitido: 16/12/2026&lt;/p&gt;&lt;p&gt;Masha vive en el bosque con sus mascotas: un perro, una cabra y un cerdo. Ella obliga a los animales del bosque a que jueguen con ella, por lo que ellos le temen. Masha vive cerca del transiberiano y una mañana, Masha mira a una mariposa y la sigue cuando viene a darse cuenta entra a la casa de un oso que había salido a purgar. Mientras juega allí, Masha termina haciendo un gran desorden en la casa. El oso regresa a su hogar y ve el desastre causado por Masha. El oso intenta sin éxito deshacerse de ella. Al final, Masha y el oso se vuelven amigos.&lt;/p&gt;</description>
+      <pubDate>Wed, 16 Dec 2026 22:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/mZmxNM7XMMT1QroznAQWmRf7duP.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>The Chosen (Los elegidos)</title>
       <link>https://trakt.tv/shows/the-chosen</link>
       <guid isPermaLink="false">trakt-show-85077</guid>
@@ -137,12 +145,12 @@ La tensión aumenta cuando Bode es asignado al programa en su pequeño pueblo na
       <enclosure url="https://image.tmdb.org/t/p/w1280/iF84KplrqtgTkx4fFYTA2JXiXIq.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Heartland</title>
-      <link>https://trakt.tv/shows/heartland-2007</link>
-      <guid isPermaLink="false">trakt-show-14929</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Último episodio: T20E10 — Defy the Odds&lt;/p&gt;&lt;p&gt;Emitido: 06/12/2026&lt;/p&gt;&lt;p&gt;Amy (Amber Marshall) y Lou (Michelle Morgan) son dos hermanas que se mudan desde Nueva York a Heartland (en Alberta, Canadá), el viejo rancho con caballos de su abuelo Jack (Shaun Johnston), después de la inesperada muerte de su madre.&lt;/p&gt;</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/11nGiX6hLdexBD4TVUAAVzSIAQy.jpg" type="image/jpeg" length="0"/>
+      <title>Chicago P.D.</title>
+      <link>https://trakt.tv/shows/chicago-p-d</link>
+      <guid isPermaLink="false">trakt-show-58841</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Último episodio: T14E08 — Winter Son&lt;/p&gt;&lt;p&gt;Emitido: 09/12/2026&lt;/p&gt;&lt;p&gt;Narra las historias del Distrito 21 del Departamento de Policía de Chicago, hombres y mujeres que lo dan todo para proteger su comunidad El distrito 21 está compuesto por dos grupos, los uniformados que patrullan la ciudad y se enfrentan a los delitos callejeros, y la unidad de inteligencia, que combate los grandes delitos - crimen organizado, tráfico de drogas, asesinatos y más.&lt;/p&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 03:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/18KSsDgcGQds7yOMC6MVRTbVJwt.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Miraculous: Las aventuras de Ladybug</title>
