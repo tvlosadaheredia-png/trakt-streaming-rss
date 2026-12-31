@@ -5,7 +5,15 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/crunchyroll.xml</link>
     <description>Películas y series estrenadas disponibles en Crunchyroll. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Thu, 31 Dec 2026 09:59:24 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 10:58:09 +0000</lastBuildDate>
+    <item>
+      <title>La detective está muerta (Tantei wa Mou, Shindeiru)</title>
+      <link>https://trakt.tv/shows/the-detective-is-already-dead</link>
+      <guid isPermaLink="false">trakt-show-117061</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Crunchyroll&lt;/p&gt;&lt;p&gt;Último episodio: T02E13 — This Is My &quot;To Live&quot;&lt;/p&gt;&lt;p&gt;Emitido: 30/12/2026&lt;/p&gt;&lt;p&gt;Kimizuka pasa 3 años como asistente de la misteriosa detective Siesta. Cuando ella muere, él debe regresar a una vida típica de la escuela secundaria. Pero ¿está realmente muerta?&lt;/p&gt;</description>
+      <pubDate>Wed, 30 Dec 2026 12:30:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/aqETSDXdeYqcD1PPd2WBfeWtoct.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>Tun Shi Xing Kong</title>
       <link>https://trakt.tv/shows/swallowed-star</link>
@@ -237,14 +245,6 @@
       <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Crunchyroll&lt;/p&gt;&lt;p&gt;En una ciudad minera atestada de pequeños mineros, conocida como &quot;Hakoniwa&quot;, viven una chica llamada Kagari, que administra una tienda de mapas, y su amigo de la infancia Yuya, que sueña con liberarse del &quot;Hakoniwa&quot; y del siempre cambiante camino en forma de laberinto. Últimamente, los sospechosos &quot;accidentes de socavón&quot; que ocurren con frecuencia en la ciudad empiezan a invadir sus vidas cotidianas. ¿Será capaz Kagari de superar esta situación y determinar el destino del pueblo? Más allá de los desafíos, la niña crecerá un poco hoy.&lt;/p&gt;</description>
       <pubDate>Fri, 12 Apr 2024 00:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/fsgGP4ZzPAUSFGu9No3upiw9FLh.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>BLOODY ESCAPE -地獄の逃走劇- (2024)</title>
-      <link>https://www.themoviedb.org/movie/1103432</link>
-      <guid isPermaLink="false">tmdb-movie-1103432</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Crunchyroll&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Fri, 05 Jan 2024 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/l6pbaLXYzfOwpaCn3Eo3GybiLHE.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
