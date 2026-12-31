@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/crunchyroll.xml</link>
     <description>Películas y series estrenadas disponibles en Crunchyroll. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:10:45 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:02:30 +0000</lastBuildDate>
     <item>
       <title>Monogatari</title>
       <link>https://trakt.tv/shows/monogatari</link>
@@ -45,6 +45,14 @@
       <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Crunchyroll&lt;/p&gt;&lt;p&gt;Último episodio: T01E173 — Episode 173&lt;/p&gt;&lt;p&gt;Emitido: 27/12/2026&lt;/p&gt;&lt;p&gt;La historia tiene lugar en el mismo universo que Yi Nian Yong Heng (I Will Eternal). Wang Lin es un chico inteligente con padres amorosos. Sin embargo, él y sus padres son rechazados por el resto de la familia. A pesar de su bajo potencial de cultivo, Wang Lin intentará convertirse en un inmortal para enorgullecer a sus padres.&lt;/p&gt;</description>
       <pubDate>Sun, 27 Dec 2026 10:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/crn53sSGWRZ8wAtEGso52nepEkz.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Ace of the Diamond</title>
+      <link>https://trakt.tv/shows/ace-of-diamond</link>
+      <guid isPermaLink="false">trakt-show-60761</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Crunchyroll&lt;/p&gt;&lt;p&gt;Último episodio: T04E25 — Ace of the Diamond&lt;/p&gt;&lt;p&gt;Emitido: 27/12/2026&lt;/p&gt;&lt;p&gt;Eijun es un lanzador zurdo cuyos lanzamientos suelen ser erráticos. Su cuerpo tiene una enorme capacidad de flexibilidad, lo que le permite cambiar la trayectoria de su lanzamiento en el momento preciso que va al bateador. A raíz de que su estilo de juego carece de control, sus lanzamientos cambian de dirección súbitamente antes de que el bateador pueda impactar la bola. Sin embargo, esta condición hace que sus lanzamientos sean muy difíciles para sus rivales, la mayoría de los receptores no saben predecir la dirección que tomará la bola. Inicialmente ha sido muy inconsistente en sus lanzamientos. Su conocimiento sobre béisbol raya en lo mediocre, pero se esfuerza por mejorar y quiere ser el lanzador número 1 de la preparatoria Seidou.&lt;/p&gt;</description>
+      <pubDate>Sun, 27 Dec 2026 08:30:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/wq5ZykCAFrboIpz36O8pbrJG2dF.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Ao Ashi</title>
@@ -237,14 +245,6 @@
       <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Crunchyroll&lt;/p&gt;&lt;p&gt;El estudiante de secundaria Yu Azuma hará lo que sea necesario para convertirse en un ídolo. Listo para hacer realidad su sueño, recluta a tres chicas de los cuatro rincones de su prefectura. Pero el camino hacia el estrellato esconde pruebas inesperadas.&lt;/p&gt;</description>
       <pubDate>Fri, 10 May 2024 00:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/rauU6qnYlfYgJzIL1a4P2urLJeK.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Kurayukaba (2024)</title>
-      <link>https://www.themoviedb.org/movie/698835</link>
-      <guid isPermaLink="false">tmdb-movie-698835</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Crunchyroll&lt;/p&gt;&lt;p&gt;En el humo púrpura yace un débil sueño, y en la ciudad, los rumores se arremolinan como el humo. Ahora, ante la extrañeza de la &quot;desaparición masiva&quot; que desconcierta a la sociedad, ¡el detective Soutarou se enfrenta a ella! Sin testigos y con intenciones poco claras, la identidad de las &quot;ominosas huellas&quot; que siempre aparecen tras sus pasos... En busca de pistas, el detective se adentra en el reino subterráneo de la ciudad llamada &quot;Kuragari&quot;. Allí, el encuentro con el tren blindado de hierro negro y su comandante, Tanne, ¡sacudirá significativamente el destino del detective!&lt;/p&gt;</description>
-      <pubDate>Fri, 12 Apr 2024 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/kGcaOzVyfa71TAp2Ac1nGCj26Ij.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

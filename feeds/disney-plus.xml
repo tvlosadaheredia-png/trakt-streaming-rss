@@ -5,7 +5,15 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/disney-plus.xml</link>
     <description>Películas y series estrenadas disponibles en Disney+. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:10:45 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:02:30 +0000</lastBuildDate>
+    <item>
+      <title>Disney Twisted-Wonderland: La serie</title>
+      <link>https://trakt.tv/shows/disney-twisted-wonderland-the-animation</link>
+      <guid isPermaLink="false">trakt-show-136342</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Disney+&lt;/p&gt;&lt;p&gt;Último episodio: T01E10 — Episode 10&lt;/p&gt;&lt;p&gt;Emitido: 31/12/2026&lt;/p&gt;&lt;p&gt;Yuken, un alumno de instituto, se ve transportado a Twisted Wonderland, un mundo de magia y maravillas. Habrá de enfrentarse a monstruos, caprichosos aprendices de magos y misteriosos acontecimientos, todo ello sin ninguna habilidad mágica. Yu deberá encontrar el camino de vuelta a su mundo.&lt;/p&gt;</description>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/27ntwTTA3ygsktcwiJYcximegwb.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>Solo asesinatos en el edificio</title>
       <link>https://trakt.tv/shows/only-murders-in-the-building</link>
@@ -237,14 +245,6 @@
       <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Disney+&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/z9xWewzdJmH2ewuFcBkLywzAGyL.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Ceniella, el reno que cambió la Navidad (2026)</title>
-      <link>https://www.themoviedb.org/movie/1817736</link>
-      <guid isPermaLink="false">tmdb-movie-1817736</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Disney+&lt;/p&gt;&lt;p&gt;Dasher es la reno más rápida del mundo, pero vive bajo el sol de un circo ambulante y sueña con la nieve del Polo Norte. Una noche de tormenta, escapa en busca del hogar que imagina y se embarca en una aventura que cambiará la Navidad para siempre. Por el camino, descubrirá qué significa sentirse en casa.&lt;/p&gt;</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/sqkwlQgZnrCI99I4wFFphhI0CY4.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
