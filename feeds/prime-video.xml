@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/prime-video.xml</link>
     <description>Películas y series estrenadas disponibles en Prime Video. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Thu, 31 Dec 2026 15:02:30 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:58:18 +0000</lastBuildDate>
     <item>
       <title>Super Jett</title>
       <link>https://trakt.tv/shows/super-wings</link>
@@ -133,14 +133,6 @@ SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 
       <enclosure url="https://image.tmdb.org/t/p/w1280/otaBZzLIqrKdXcovbAvVONJCnb4.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Chicago Med</title>
-      <link>https://trakt.tv/shows/chicago-med</link>
-      <guid isPermaLink="false">trakt-show-62650</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T12E08 — Last Christmas I Gave You My Heart...&lt;/p&gt;&lt;p&gt;Emitido: 09/12/2026&lt;/p&gt;&lt;p&gt;Chicago Med se describe como &quot;un viaje emocional a través del caos del día a día del hospital más explosivo de la ciudad y el equipo de valientes médicos que lo mantiene unido.&quot; La serie hace frente a casos inspirados por acontecimientos de la actualidad, además de entrelazar con los personajes de Chicago Fire y Chicago P.D.&lt;/p&gt;</description>
-      <pubDate>Thu, 10 Dec 2026 01:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/fFgVoJuSBewZWlzgaoUWGm8MvD4.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
       <title>Navy: Investigación criminal</title>
       <link>https://trakt.tv/shows/ncis</link>
       <guid isPermaLink="false">trakt-show-4614</guid>
@@ -179,6 +171,14 @@ SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 
       <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T28E07 — Untouchable&lt;/p&gt;&lt;p&gt;Emitido: 03/12/2026&lt;/p&gt;&lt;p&gt;Una unidad especial de la policía de Nueva York se dedica a investigar delitos de carácter sexual: violaciones, pedofilia y malos tratos infantiles.&lt;/p&gt;</description>
       <pubDate>Fri, 04 Dec 2026 02:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>La hora del diablo</title>
+      <link>https://trakt.tv/shows/the-devil-s-hour</link>
+      <guid isPermaLink="false">trakt-show-157061</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T03E01 — What Would Be&lt;/p&gt;&lt;p&gt;Emitido: 03/12/2026&lt;/p&gt;&lt;p&gt;Lucy se despierta todas las noches con visiones aterradoras exactamente a las 3:33 am: la hora del diablo. Cuando el nombre de Lucy se relaciona inexplicablemente con una serie de brutales asesinatos en el área, las respuestas que la han eludido todos estos años finalmente se enfocarán.&lt;/p&gt;</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/8rBrzG1JbZPmuolA26Og3k8pPQA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Verão da Lata (2026)</title>

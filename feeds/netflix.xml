@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/netflix.xml</link>
     <description>Películas y series estrenadas disponibles en Netflix. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Thu, 31 Dec 2026 15:02:30 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:58:18 +0000</lastBuildDate>
     <item>
       <title>WWE NXT</title>
       <link>https://trakt.tv/shows/wwe-nxt</link>
@@ -37,6 +37,14 @@
       <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Último episodio: T01E37 — My Boyfriend Is...&lt;/p&gt;&lt;p&gt;Emitido: 27/12/2026&lt;/p&gt;&lt;p&gt;Taiki, que juega a bádminton, siempre ha admirado a la estrella del baloncesto Chinatsu desde la distancia. Pero un día de primavera, un giro inesperado une sus caminos.&lt;/p&gt;</description>
       <pubDate>Sun, 27 Dec 2026 14:55:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/8p39Ud6ZKMixBQ7R4frg2o3idzc.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Dragon Ball Super: Beerus</title>
+      <link>https://trakt.tv/shows/dragon-ball-super-beerus</link>
+      <guid isPermaLink="false">trakt-show-312359</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Último episodio: T01E12 — Universe 6's God of Destruction&lt;/p&gt;&lt;p&gt;Emitido: 27/12/2026&lt;/p&gt;&lt;p&gt;Años después de la derrota de Majin Buu, la Tierra ha recuperado la paz. Sin embargo, cuando Beerus, el Dios de la Destrucción, despierta, dicha paz se ve truncada. Atraído a la Tierra por los rumores sobre el Saiyan que derrotó a Freezer, Beerus busca desafiar a Goku con un poder capaz de destruir planetas enteros. Ahora, Goku y sus aliados deben enfrentarse a Beerus en una batalla que sacudirá el universo.&lt;/p&gt;</description>
+      <pubDate>Sun, 27 Dec 2026 14:15:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/kIDWT8gOEu6AufLKvT3Zq0gRodh.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Detective Conan</title>
@@ -77,14 +85,6 @@
       <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Último episodio: T01E16 — When Good Isn't Enough (1)&lt;/p&gt;&lt;p&gt;Emitido: 24/12/2026&lt;/p&gt;&lt;p&gt;El mundo de la farándula en Corea se mantuvo a flote durante años de represiones y miedo, con la esperanza de alcanzar la gloria en su lucha por salvar su profesión.&lt;/p&gt;</description>
       <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/dyTzrmDkl2lcV7vd9YvP2CKvwKX.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Rompiendo el hielo</title>
-      <link>https://trakt.tv/shows/the-ramparts-of-ice</link>
-      <guid isPermaLink="false">trakt-show-283428</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Último episodio: T01E27 — The Thaw&lt;/p&gt;&lt;p&gt;Emitido: 24/12/2026&lt;/p&gt;&lt;p&gt;A Koyuki le cuesta relacionarse y le parece bien pasar sus años de instituto sola... hasta que aparece Minato, que se empeña en derretir su muro de hielo.&lt;/p&gt;</description>
-      <pubDate>Thu, 24 Dec 2026 14:55:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Emily en París</title>

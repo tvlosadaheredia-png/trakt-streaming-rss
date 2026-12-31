@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/hbo-max.xml</link>
     <description>Películas y series estrenadas disponibles en Max. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Thu, 31 Dec 2026 15:02:30 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:58:18 +0000</lastBuildDate>
     <item>
       <title>En Tierra Lejana</title>
       <link>https://trakt.tv/shows/far-away</link>
@@ -53,14 +53,6 @@
       <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Último episodio: T04E08 — Break the Glass&lt;/p&gt;&lt;p&gt;Emitido: 20/12/2026&lt;/p&gt;&lt;p&gt;La Edad Dorada comienza en 1882 con la mudanza de la joven Marian Brook de la zona rural de Pensilvania a la ciudad de Nueva York después de la muerte de su padre para vivir con sus tías adineradas Agnes van Rhijn y Ada Brook. Acompañada por Peggy Scott, una aspirante a escritora que busca un nuevo comienzo, Marian se ve envuelta de forma inesperada en una guerra social entre una de sus tías, hija de la vieja riqueza, y sus vecinos tremendamente ricos, un magnate ferroviario despiadado y su ambiciosa esposa, George y Bertha Russell. Expuesta a un mundo al borde de la Edad moderna, ¿Marian seguirá las reglas ya establecidas por la sociedad o forjará su propio camino?&lt;/p&gt;</description>
       <pubDate>Mon, 21 Dec 2026 02:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/afUVsProh46h31w2EvL7qyHXrqj.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Diners, Drive-Ins and Dives</title>
-      <link>https://trakt.tv/shows/diners-drive-ins-and-dives</link>
-      <guid isPermaLink="false">trakt-show-4086</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Último episodio: T57E09 — Butcher, Baker and Pizza Maker&lt;/p&gt;&lt;p&gt;Emitido: 18/12/2026&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Sat, 19 Dec 2026 02:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/tKtxE1KzqKDg3HIXNnlr7VpuWzd.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>La fiebre del oro</title>
@@ -245,6 +237,14 @@
       <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Las hermanas Owens deben enfrentarse a la oscura maldición que amenaza con desintegrar a su familia de una vez por todas.&lt;/p&gt;</description>
       <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/nUcauJ000dFBYkgGpxyxJ5aWEH2.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Insidious: Fuera del más allá (2026)</title>
+      <link>https://www.themoviedb.org/movie/1291595</link>
+      <guid isPermaLink="false">tmdb-movie-1291595</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;La saga de terror vuelve a sus raíces sobrenaturales. Una nueva protagonista se enfrenta a misteriosas apariciones que van mucho más allá de los fenómenos de embrujamiento clásicos. El mal encuentra nuevos caminos en la realidad. Un trío de acechadores se infiltra en un tranquilo suburbio obligando a una nueva familia a entrar en el plano astral, donde descubren una aterradora verdad: el Más Allá está sangrando en el mundo real&lt;/p&gt;</description>
+      <pubDate>Wed, 19 Aug 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/w2xDGa1252imRPgCbiY48AbkRBn.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
