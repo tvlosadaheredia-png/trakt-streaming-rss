@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/hbo-max.xml</link>
     <description>Películas y series estrenadas disponibles en Max. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Thu, 31 Dec 2026 13:10:05 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:10:45 +0000</lastBuildDate>
     <item>
       <title>Totally Spies !</title>
       <link>https://trakt.tv/shows/totally-spies</link>
@@ -77,6 +77,14 @@
       <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Último episodio: T57E09 — Butcher, Baker and Pizza Maker&lt;/p&gt;&lt;p&gt;Emitido: 18/12/2026&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
       <pubDate>Sat, 19 Dec 2026 02:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/tKtxE1KzqKDg3HIXNnlr7VpuWzd.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>La fiebre del oro</title>
+      <link>https://trakt.tv/shows/gold-rush</link>
+      <guid isPermaLink="false">trakt-show-34634</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Último episodio: T17E12 — Catch Tony if You Can&lt;/p&gt;&lt;p&gt;Emitido: 18/12/2026&lt;/p&gt;&lt;p&gt;El oro es sinónimo de riqueza y lujo pero, como bien saben los espectadores de DMAX, detrás de la extracción del metal más preciado del mundo se esconden historias dramáticas y terribles, protagonizas por hombres que ponen sus cuerpos y sus mentes al límite para superar a los elementos y conseguir, finalmente, el preciado tesoro.&lt;/p&gt;</description>
+      <pubDate>Sat, 19 Dec 2026 01:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/7phPrvswZeLQDc0n381q6xmgJGw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Bob Esponja</title>
@@ -237,14 +245,6 @@
       <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
       <pubDate>Tue, 29 Sep 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/vfy8yTitn0EBMWDJlZ1rB4fd7vX.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>The Whistler (2026)</title>
-      <link>https://www.themoviedb.org/movie/1280300</link>
-      <guid isPermaLink="false">tmdb-movie-1280300</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/qz8m7DGpuhc4RJmCbHsdueQKkTg.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
