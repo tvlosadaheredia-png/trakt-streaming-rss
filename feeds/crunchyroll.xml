@@ -5,7 +5,15 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/crunchyroll.xml</link>
     <description>Películas y series estrenadas disponibles en Crunchyroll. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Thu, 31 Dec 2026 11:54:07 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:10:05 +0000</lastBuildDate>
+    <item>
+      <title>Monogatari</title>
+      <link>https://trakt.tv/shows/monogatari</link>
+      <guid isPermaLink="false">trakt-show-46195</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Crunchyroll&lt;/p&gt;&lt;p&gt;Último episodio: T05E15 — WAZAMONOGATARI: Karen Ogre&lt;/p&gt;&lt;p&gt;Emitido: 31/12/2026&lt;/p&gt;&lt;p&gt;Monogatari se centra en Koyomi Araragi, un estudiante de tercer año de instituto que es ahora casi humano después de haber sido vampiro por un tiempo. Un día, una compañera de clase llamada Hitagi Senjōgahara, quien nunca habla con nadie, cae desde una alta escalera en los brazos de Koyomi. Él descubre que Hitagi no pesa casi nada, una contradicción física. A pesar de ser amenazado por ella, Araragi le ofrece su ayuda, y la presenta a Meme Oshino, un hombre excéntrico de mediana edad viviendo en un edificio abandonado que le ayudó a dejar de ser un vampiro.&lt;/p&gt;</description>
+      <pubDate>Thu, 31 Dec 2026 13:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/4GHrNIqfM12P7YeIrsUqYbv3dy9.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>La detective está muerta (Tantei wa Mou, Shindeiru)</title>
       <link>https://trakt.tv/shows/the-detective-is-already-dead</link>
@@ -237,14 +245,6 @@
       <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Crunchyroll&lt;/p&gt;&lt;p&gt;En el humo púrpura yace un débil sueño, y en la ciudad, los rumores se arremolinan como el humo. Ahora, ante la extrañeza de la &quot;desaparición masiva&quot; que desconcierta a la sociedad, ¡el detective Soutarou se enfrenta a ella! Sin testigos y con intenciones poco claras, la identidad de las &quot;ominosas huellas&quot; que siempre aparecen tras sus pasos... En busca de pistas, el detective se adentra en el reino subterráneo de la ciudad llamada &quot;Kuragari&quot;. Allí, el encuentro con el tren blindado de hierro negro y su comandante, Tanne, ¡sacudirá significativamente el destino del detective!&lt;/p&gt;</description>
       <pubDate>Fri, 12 Apr 2024 00:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/kGcaOzVyfa71TAp2Ac1nGCj26Ij.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Kuramerukagari (2024)</title>
-      <link>https://www.themoviedb.org/movie/1250784</link>
-      <guid isPermaLink="false">tmdb-movie-1250784</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Crunchyroll&lt;/p&gt;&lt;p&gt;En una ciudad minera atestada de pequeños mineros, conocida como &quot;Hakoniwa&quot;, viven una chica llamada Kagari, que administra una tienda de mapas, y su amigo de la infancia Yuya, que sueña con liberarse del &quot;Hakoniwa&quot; y del siempre cambiante camino en forma de laberinto. Últimamente, los sospechosos &quot;accidentes de socavón&quot; que ocurren con frecuencia en la ciudad empiezan a invadir sus vidas cotidianas. ¿Será capaz Kagari de superar esta situación y determinar el destino del pueblo? Más allá de los desafíos, la niña crecerá un poco hoy.&lt;/p&gt;</description>
-      <pubDate>Fri, 12 Apr 2024 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/fsgGP4ZzPAUSFGu9No3upiw9FLh.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

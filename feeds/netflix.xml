@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/netflix.xml</link>
     <description>Películas y series estrenadas disponibles en Netflix. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Thu, 31 Dec 2026 11:54:07 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:10:05 +0000</lastBuildDate>
     <item>
       <title>WWE NXT</title>
       <link>https://trakt.tv/shows/wwe-nxt</link>
@@ -29,14 +29,6 @@
       <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Último episodio: T02E08 — Finale&lt;/p&gt;&lt;p&gt;Emitido: 28/12/2026&lt;/p&gt;&lt;p&gt;Signal: El pasado y el presente se fusionan a través de un potente walkie-talkie. Park Hae Young (Lee Je Hoon) es un teniente de policía experto en perfiles criminales. Hae Young entró a trabajar como policía a pesar de de desconfiar profundamente de ellos luego de un evento traumático en su niñez. Cuando él era niño, su amiga Yoon Jung fue secuestrada y posteriormente la encontraron muerta. Hae Young miró a una mujer recoger a Yoon Jung en la escuela el día en que ella desapareció, pero los policías no le creyeron y determinaron que un hombre se la había llevado. El caso sigue sin ser resuelto hasta el día de hoy. Ahora, Hae Young trabaja en la misma estación de policía donde él trató de que los investigadores le creyeran cuando era niño, entonces un día sale de la estación y escucha que alguien le habla, mira a su alrededor y encuentra un walkie-talkie donde se escucha la voz del detective Lee Jae Han (Cho Jin Woong) que lo llama. Pero Jae Han pertenece a varias décadas atrás y está investigando la muerte de Yoon Jung, la amiga de Young. Cha Soo Hyun (Kim Hye Soo) era un novato en la época de Jae Han y ahora es un experimentado detective. ¿Podrá este inesperado trío trabajar conjuntamente para solucionar antiguos casos sin resolver comunicándose a través del walkie-talkie?&lt;/p&gt;</description>
       <pubDate>Mon, 28 Dec 2026 11:30:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>La caja azul</title>
-      <link>https://trakt.tv/shows/blue-box</link>
-      <guid isPermaLink="false">trakt-show-207347</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Último episodio: T01E37 — My Boyfriend Is...&lt;/p&gt;&lt;p&gt;Emitido: 27/12/2026&lt;/p&gt;&lt;p&gt;Taiki, que juega a bádminton, siempre ha admirado a la estrella del baloncesto Chinatsu desde la distancia. Pero un día de primavera, un giro inesperado une sus caminos.&lt;/p&gt;</description>
-      <pubDate>Sun, 27 Dec 2026 14:55:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/8p39Ud6ZKMixBQ7R4frg2o3idzc.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Detective Conan</title>
@@ -247,6 +239,14 @@ La tensión aumenta cuando Bode es asignado al programa en su pequeño pueblo na
       <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Último episodio: T56E17 — Elmo's Game Night&lt;/p&gt;&lt;p&gt;Emitido: 14/12/2026&lt;/p&gt;&lt;p&gt;Barrio Sésamo fue una serie de programas infantiles emitidos por la primera cadena de TVE, entre 1979 y 2000. Aunque todos tuvieron el mismo esquema de tele-teatro infantil, con actores (en el caso de los protagonistas, disfrazados) acompañados de tiras de guiñol, sólo las dos primeras entregas eran productos de la familia Henson. El Barrio Sésamo español incluía los sketches del programa en el que se había basado, el Sesame Street (1969) del creador estadounidense de marionetas Jim Henson, en el que diversos personajes de guiñol acabarían por convertirse en auténticas estrellas del mundo del espectáculo y el show-bussiness.&lt;/p&gt;</description>
       <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/tNi2aJPdCKfielGYzIi3IKxStz9.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>The Chosen - Los tres Reyes (2026)</title>
+      <link>https://www.themoviedb.org/movie/1822888</link>
+      <guid isPermaLink="false">tmdb-movie-1822888</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Sigue el viaje de los Tres Reyes a Belén siguiendo una señal profética que les lleva al descubrimiento del Rey recién nacido.&lt;/p&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/g1usV1NkXUuq6gasZkxn0RzAFTx.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

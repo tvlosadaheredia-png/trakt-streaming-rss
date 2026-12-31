@@ -5,7 +5,15 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/disney-plus.xml</link>
     <description>Películas y series estrenadas disponibles en Disney+. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Thu, 31 Dec 2026 11:54:07 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:10:05 +0000</lastBuildDate>
+    <item>
+      <title>Disney Twisted-Wonderland: La serie</title>
+      <link>https://trakt.tv/shows/disney-twisted-wonderland-the-animation</link>
+      <guid isPermaLink="false">trakt-show-136342</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Disney+&lt;/p&gt;&lt;p&gt;Último episodio: T01E10 — Episode 10&lt;/p&gt;&lt;p&gt;Emitido: 31/12/2026&lt;/p&gt;&lt;p&gt;Yuken, un alumno de instituto, se ve transportado a Twisted Wonderland, un mundo de magia y maravillas. Habrá de enfrentarse a monstruos, caprichosos aprendices de magos y misteriosos acontecimientos, todo ello sin ninguna habilidad mágica. Yu deberá encontrar el camino de vuelta a su mundo.&lt;/p&gt;</description>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/27ntwTTA3ygsktcwiJYcximegwb.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>Solo asesinatos en el edificio</title>
       <link>https://trakt.tv/shows/only-murders-in-the-building</link>
@@ -181,14 +189,6 @@
       <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Disney+&lt;/p&gt;&lt;p&gt;Último episodio: T03E09 — When It Rains...&lt;/p&gt;&lt;p&gt;Emitido: 01/12/2026&lt;/p&gt;&lt;p&gt;La doctora Amy Elias, que pierde la memoria durante un accidente de coche. Debe volver a ser interna y reconstruir de algún modo su vida a partir de los pedazos que le quedan.&lt;/p&gt;</description>
       <pubDate>Wed, 02 Dec 2026 02:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/iTt37Rl8AidvU5aQf5M4odroCuF.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Phineas y Ferb</title>
-      <link>https://trakt.tv/shows/phineas-and-ferb</link>
-      <guid isPermaLink="false">trakt-show-1877</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Disney+&lt;/p&gt;&lt;p&gt;Último episodio: T06E03 — Doofenclaus and the Curse of Pirate Santa&lt;/p&gt;&lt;p&gt;Emitido: 01/12/2026&lt;/p&gt;&lt;p&gt;Phineas y Ferb son dos hermanastros que viven en compañía de su hermana y hermanastra Candace y sus padres Lynda y Lawrence en el pequeño pueblo de Danville. Ambos están insatisfechos con estar todo el verano sin hacer nada, por lo que se dedican a buscar una idea novedosa y excitante para disfrutar más las vacaciones. Candace sabe de sus inusuales actividades y constantemente está tratando de llamar la atención de su madre al respecto, para que esta castigue a los niños.  Su ornitorrinco mascota llamado Perry resulta ser en realidad un agente secreto encubierto conocido simplemente como &quot;Agente P&quot;. En su constante lucha por detener los malévolos planes del malvado Doctor Doofenshmirtz, toda traza de actividad inusual de los chicos es eliminada por mera coincidencia, antes de que Candace pueda mostrársela a su madre, por lo que siempre queda como un tonta ante ella..&lt;/p&gt;</description>
-      <pubDate>Tue, 01 Dec 2026 14:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/5MWFjQ3NuNtNeOE9FdrVLeNMNPs.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>The Wonderful World of Disney: Holiday Spectacular (2026)</title>
