@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/disney-plus.xml</link>
     <description>Películas y series estrenadas disponibles en Disney+. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Thu, 31 Dec 2026 15:58:18 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 16:59:53 +0000</lastBuildDate>
     <item>
       <title>Disney Twisted-Wonderland: La serie</title>
       <link>https://trakt.tv/shows/disney-twisted-wonderland-the-animation</link>
@@ -167,6 +167,14 @@
       <enclosure url="https://image.tmdb.org/t/p/w1280/fe0ZtJD6DdT776olIMbHKpDSW5y.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
+      <title>Spidey y su Superequipo</title>
+      <link>https://trakt.tv/shows/marvel-s-spidey-and-his-amazing-friends</link>
+      <guid isPermaLink="false">trakt-show-127635</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Disney+&lt;/p&gt;&lt;p&gt;Último episodio: T05E21 — A Very Symbie Christmas&lt;/p&gt;&lt;p&gt;Emitido: 02/12/2026&lt;/p&gt;&lt;p&gt;Sigue a Peter Parker, Gwen Stacy y Miles Morales y sus aventuras mientras los jóvenes héroes se unen a Hulk, Ms. Marvel y Black Panther para derrotar a enemigos como Rhino, Doc Ock y Green Goblin y aprender..&lt;/p&gt;</description>
+      <pubDate>Wed, 02 Dec 2026 14:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/7CvmnHAVxhDbYE7jPp0PbKunqqs.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>Rivales</title>
       <link>https://trakt.tv/shows/rivals-2024</link>
       <guid isPermaLink="false">trakt-show-208921</guid>
@@ -237,14 +245,6 @@
       <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Disney+&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/z9xWewzdJmH2ewuFcBkLywzAGyL.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Ceniella, el reno que cambió la Navidad (2026)</title>
-      <link>https://www.themoviedb.org/movie/1817736</link>
-      <guid isPermaLink="false">tmdb-movie-1817736</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Disney+&lt;/p&gt;&lt;p&gt;Dasher es la reno más rápida del mundo, pero vive bajo el sol de un circo ambulante y sueña con la nieve del Polo Norte. Una noche de tormenta, escapa en busca del hogar que imagina y se embarca en una aventura que cambiará la Navidad para siempre. Por el camino, descubrirá qué significa sentirse en casa.&lt;/p&gt;</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/sqkwlQgZnrCI99I4wFFphhI0CY4.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
