@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/netflix.xml</link>
     <description>Películas y series estrenadas disponibles en Netflix. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Thu, 31 Dec 2026 17:55:04 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:58:55 +0000</lastBuildDate>
     <item>
       <title>WWE NXT</title>
       <link>https://trakt.tv/shows/wwe-nxt</link>
@@ -55,20 +55,12 @@
       <enclosure url="https://image.tmdb.org/t/p/w1280/z67lpMtm8YGykJO4p89meuNMvj8.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>The King's Trust (2026)</title>
+      <title>The Trust (2026)</title>
       <link>https://www.themoviedb.org/movie/1843733</link>
       <guid isPermaLink="false">tmdb-movie-1843733</guid>
       <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;El actor Idris Elba se reúne con el rey Carlos III para reflexionar sobre cómo The King's Trust, una organización benéfica británica, cambia la vida de jóvenes en Reino Unido y más allá, igual que cambió la suya.&lt;/p&gt;</description>
       <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/eQpylC8lxR9SRUcW053DrS42T3X.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>NFL Netflix Gameday: Christmas, Bills vs. Broncos (2026)</title>
-      <link>https://www.themoviedb.org/movie/1890343</link>
-      <guid isPermaLink="false">tmdb-movie-1890343</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/37o6nhrTarmeATmYyBYy3ds4uhh.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Misiones cruzadas 2 (2026)</title>
@@ -247,6 +239,14 @@ La tensión aumenta cuando Bode es asignado al programa en su pequeño pueblo na
       <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Último episodio: T00E332 — The Three Kings&lt;/p&gt;&lt;p&gt;Emitido: 14/12/2026&lt;/p&gt;&lt;p&gt;Por primera vez, la historia más grande jamás contada se presenta en una serie de varias temporadas. Enfocada en los personajes y el contexto histórico de los Evangelios, la primera temporada del mayor proyecto audiovisual producido mediante crowdfunding nos muestra a personas como Pedro, Nicodemo, María Magdalena, Mateo y, por supuesto, Jesús, de una manera nunca vista antes en pantalla. La serie muestra la parte más auténtica e íntima de la vida y el ministerio de una de las figuras más importantes e influyentes de la Historia de la humanidad.&lt;/p&gt;</description>
       <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/2YQFwn9aF7huTFHxn9lFTAn14F.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Barrio Sesamo</title>
+      <link>https://trakt.tv/shows/sesame-street</link>
+      <guid isPermaLink="false">trakt-show-502</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Último episodio: T56E17 — Elmo's Game Night&lt;/p&gt;&lt;p&gt;Emitido: 14/12/2026&lt;/p&gt;&lt;p&gt;Barrio Sésamo fue una serie de programas infantiles emitidos por la primera cadena de TVE, entre 1979 y 2000. Aunque todos tuvieron el mismo esquema de tele-teatro infantil, con actores (en el caso de los protagonistas, disfrazados) acompañados de tiras de guiñol, sólo las dos primeras entregas eran productos de la familia Henson. El Barrio Sésamo español incluía los sketches del programa en el que se había basado, el Sesame Street (1969) del creador estadounidense de marionetas Jim Henson, en el que diversos personajes de guiñol acabarían por convertirse en auténticas estrellas del mundo del espectáculo y el show-bussiness.&lt;/p&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/tNi2aJPdCKfielGYzIi3IKxStz9.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

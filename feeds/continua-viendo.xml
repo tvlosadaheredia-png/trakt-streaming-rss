@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/continua-viendo.xml</link>
     <description>Películas y series estrenadas disponibles en Seguir viendo. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Thu, 31 Dec 2026 17:55:06 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:58:56 +0000</lastBuildDate>
     <item>
       <title>Grey's Anatomy (2005)</title>
       <link>https://trakt.tv/shows/grey-s-anatomy</link>
@@ -125,6 +125,14 @@
       <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Lista Seguir viendo&lt;/p&gt;&lt;p&gt;Una policía de Estocolmo sometida a una investigación interna se va a una estación de esquí para desconectar, pero la desaparición de una chica la obliga a volver al trabajo.&lt;/p&gt;</description>
       <pubDate>Thu, 31 Dec 2026 03:21:35 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/jTR4on48eFFDwrwW3vKxZ5VNIoC.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Dark (2017)</title>
+      <link>https://trakt.tv/shows/dark</link>
+      <guid isPermaLink="false">trakt-personal-show-123775</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Lista Seguir viendo&lt;/p&gt;&lt;p&gt;Tras la desaparición de un niño, cuatro familias desesperadas tratan de entender lo ocurrido a medida que van desvelando un retorcido misterio que abarca tres décadas.&lt;/p&gt;</description>
+      <pubDate>Thu, 31 Dec 2026 18:16:09 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/3jDXL4Xvj3AzDOF6UH1xeyHW8MH.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

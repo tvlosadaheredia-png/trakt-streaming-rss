@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/paramount-plus.xml</link>
     <description>Películas y series estrenadas disponibles en Paramount+. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Thu, 31 Dec 2026 17:55:04 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:58:55 +0000</lastBuildDate>
     <item>
       <title>Tyler Perry's Ruthless</title>
       <link>https://trakt.tv/shows/tyler-perry-s-ruthless</link>
@@ -241,12 +241,12 @@ La tensión aumenta cuando Bode es asignado al programa en su pequeño pueblo na
       <enclosure url="https://image.tmdb.org/t/p/w1280/ezbrL1dMymKQZw7mDEWa2ZTzN7d.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Jackass: Lo mejor para el final (2026)</title>
-      <link>https://www.themoviedb.org/movie/1612018</link>
-      <guid isPermaLink="false">tmdb-movie-1612018</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Paramount+&lt;/p&gt;&lt;p&gt;Johnny Knoxville, Steve-O y el elenco clásico —junto a los integrantes más jóvenes— se reúnen por última vez en un formato que combina nuevas bromas y acrobacias extremas con escenas inéditas, descartes históricos y material de archivo. Acompañada de comentarios e intervenciones del director Jeff Tremaine, la película funciona como un homenaje caótico, irreverente y nostálgico al legado del grupo y al paso de los años entre sus miembros.&lt;/p&gt;</description>
-      <pubDate>Thu, 25 Jun 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/dUbP1HNdI0aCq1zgRJw28PWSqmk.jpg" type="image/jpeg" length="0"/>
+      <title>La Patrulla Canina: La dino película (2026)</title>
+      <link>https://www.themoviedb.org/movie/1185806</link>
+      <guid isPermaLink="false">tmdb-movie-1185806</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Paramount+&lt;/p&gt;&lt;p&gt;Cuando una fuerte tormenta deja a la patrulla canina varada en una isla inexplorada llena de dinosaurios vivos, los cachorros deben unirse a su nuevo aliado, Rex, para detener al alcalde Humdinger antes de que la codicia de este provoque una catastrófica erupción volcánica.&lt;/p&gt;</description>
+      <pubDate>Thu, 23 Jul 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/6TSxLmwT7j1ugtKi8NyMmdzWAGj.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/prime-video.xml</link>
     <description>Películas y series estrenadas disponibles en Prime Video. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Thu, 31 Dec 2026 17:55:04 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:58:55 +0000</lastBuildDate>
     <item>
       <title>Super Jett</title>
       <link>https://trakt.tv/shows/super-wings</link>
@@ -26,7 +26,15 @@ SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 
       <guid isPermaLink="false">trakt-show-207863</guid>
       <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T03E01 — Salem Coven: Witch City&lt;/p&gt;&lt;p&gt;Emitido: 30/12/2026&lt;/p&gt;&lt;p&gt;Basada en la trilogía superventas de Anne Rice, se centra en Rowan Mayfair, una joven e intuitiva neurocirujana que descubre que es la heredera de una familia de brujas. Mientras lidia con sus nuevos poderes, deberá enfrentarse a una presencia siniestra que ha perseguido a su familia durante generaciones.&lt;/p&gt;</description>
       <pubDate>Thu, 31 Dec 2026 02:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/9DHo5qXkG0titQmr2PF92N3aYYk.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/cSnZH29GQlkpv1KyhSAjHvRlEbk.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Beast Games</title>
+      <link>https://trakt.tv/shows/beast-games</link>
+      <guid isPermaLink="false">trakt-show-249522</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T03E06 — Last Ship Standing&lt;/p&gt;&lt;p&gt;Emitido: 30/12/2026&lt;/p&gt;&lt;p&gt;Unos increíbles 1000 concursantes compiten en desafíos físicos y mentales por una oportunidad de ganar un enorme premio en efectivo de 5 millones de dólares. Semana a semana, los concursantes utilizarán su fuerza e ingenio para permanecer en el juego, ¡con la esperanza de ser el ganador multimillonario!&lt;/p&gt;</description>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/vK4dOhUKeBvroylOwFaNISLbJdg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Totally Spies !</title>
@@ -59,6 +67,14 @@ SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 
       <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;ROSALÍA nos trae toda la energía de su gira mundial «LUX», con todas las entradas agotadas. No te pierdas la electrizante película del concierto completo de su actuación en Miami.&lt;/p&gt;</description>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/bySPgZf3Nbl1trSbIideYgwaasq.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Maxton Hall: Un mundo entre nosotros</title>
+      <link>https://trakt.tv/shows/maxton-hall-the-world-between-us</link>
+      <guid isPermaLink="false">trakt-show-250670</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T03E05 — A Village for Lydia&lt;/p&gt;&lt;p&gt;Emitido: 22/12/2026&lt;/p&gt;&lt;p&gt;Ruby Bell, una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort, un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos.&lt;/p&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 03:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Tougen Anki</title>
@@ -165,14 +181,6 @@ SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 
       <enclosure url="https://image.tmdb.org/t/p/w1280/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>La hora del diablo</title>
-      <link>https://trakt.tv/shows/the-devil-s-hour</link>
-      <guid isPermaLink="false">trakt-show-157061</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T03E01 — What Would Be&lt;/p&gt;&lt;p&gt;Emitido: 03/12/2026&lt;/p&gt;&lt;p&gt;Lucy se despierta todas las noches con visiones aterradoras exactamente a las 3:33 am: la hora del diablo. Cuando el nombre de Lucy se relaciona inexplicablemente con una serie de brutales asesinatos en el área, las respuestas que la han eludido todos estos años finalmente se enfocarán.&lt;/p&gt;</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/8rBrzG1JbZPmuolA26Og3k8pPQA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
       <title>Verão da Lata (2026)</title>
       <link>https://www.themoviedb.org/movie/1587351</link>
       <guid isPermaLink="false">tmdb-movie-1587351</guid>
@@ -243,14 +251,6 @@ SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 
       <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/uyaSdkCnGDWnb0YQP36s6WQe1J7.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Zeta (2026)</title>
-      <link>https://www.themoviedb.org/movie/1314786</link>
-      <guid isPermaLink="false">tmdb-movie-1314786</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Cuatro ex-oficiales de inteligencia españoles son asesinados al mismo tiempo en distintas embajadas del mundo. El CNI descubre que todos participaron hace 35 años en la oculta “Operación Ciénaga”, que ocurrió en Colombia y donde un quinto oficial de inteligencia –el único que ha escapado de los asesinos– estuvo implicado. Encontrarle será el primer objetivo para el CNI, que pone al frente de la misión a su mejor miembro: Zeta.&lt;/p&gt;</description>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/cmP55W8EqqIE41Ck9D7uWRpzLwS.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
