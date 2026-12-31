@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/netflix.xml</link>
     <description>Películas y series estrenadas disponibles en Netflix. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Thu, 31 Dec 2026 05:08:24 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:03:43 +0000</lastBuildDate>
     <item>
       <title>WWE NXT</title>
       <link>https://trakt.tv/shows/wwe-nxt</link>
@@ -151,6 +151,14 @@ La tensión aumenta cuando Bode es asignado al programa en su pequeño pueblo na
       <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Último episodio: T14E08 — Winter Son&lt;/p&gt;&lt;p&gt;Emitido: 09/12/2026&lt;/p&gt;&lt;p&gt;Narra las historias del Distrito 21 del Departamento de Policía de Chicago, hombres y mujeres que lo dan todo para proteger su comunidad El distrito 21 está compuesto por dos grupos, los uniformados que patrullan la ciudad y se enfrentan a los delitos callejeros, y la unidad de inteligencia, que combate los grandes delitos - crimen organizado, tráfico de drogas, asesinatos y más.&lt;/p&gt;</description>
       <pubDate>Thu, 10 Dec 2026 03:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/18KSsDgcGQds7yOMC6MVRTbVJwt.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Heartland</title>
+      <link>https://trakt.tv/shows/heartland-2007</link>
+      <guid isPermaLink="false">trakt-show-14929</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Último episodio: T20E10 — Defy the Odds&lt;/p&gt;&lt;p&gt;Emitido: 06/12/2026&lt;/p&gt;&lt;p&gt;Amy (Amber Marshall) y Lou (Michelle Morgan) son dos hermanas que se mudan desde Nueva York a Heartland (en Alberta, Canadá), el viejo rancho con caballos de su abuelo Jack (Shaun Johnston), después de la inesperada muerte de su madre.&lt;/p&gt;</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/11nGiX6hLdexBD4TVUAAVzSIAQy.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Miraculous: Las aventuras de Ladybug</title>
