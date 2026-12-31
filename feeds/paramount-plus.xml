@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/paramount-plus.xml</link>
     <description>Películas y series estrenadas disponibles en Paramount+. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Thu, 31 Dec 2026 06:03:43 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 07:28:05 +0000</lastBuildDate>
     <item>
       <title>Tyler Perry's Ruthless</title>
       <link>https://trakt.tv/shows/tyler-perry-s-ruthless</link>
@@ -159,6 +159,94 @@ La tensión aumenta cuando Bode es asignado al programa en su pequeño pueblo na
       <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Paramount+&lt;/p&gt;&lt;p&gt;Último episodio: T05E16 — Let Me Put Y'all on Game&lt;/p&gt;&lt;p&gt;Emitido: 02/12/2026&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
       <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/8cRV6nGfJGbqcqUwh1ZpTigqCzU.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>The JLO Show (2026)</title>
+      <link>https://www.themoviedb.org/movie/1773727</link>
+      <guid isPermaLink="false">tmdb-movie-1773727</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Paramount+&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/qBSWU70e99BH6t06DsNjzQovyyK.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Bob Esponja: Feliz Navidad, Sr. Plankton (2026)</title>
+      <link>https://www.themoviedb.org/movie/1723884</link>
+      <guid isPermaLink="false">tmdb-movie-1723884</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Paramount+&lt;/p&gt;&lt;p&gt;Cuando Plankton toma el Polo Norte, Bob Esponja, Don Cangrejo y un grupo de inadaptados se unen para salvar la Navidad.&lt;/p&gt;</description>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/hPonkzf1RpR2t3RQa3rXYdEtYLw.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Hanging by a Wire (2026)</title>
+      <link>https://www.themoviedb.org/movie/1480856</link>
+      <guid isPermaLink="false">tmdb-movie-1480856</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Paramount+&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/q90G7OV76xR7NOHu8m19iaudHO1.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>¡Vamos a tener hijos! (2026)</title>
+      <link>https://www.themoviedb.org/movie/1282159</link>
+      <guid isPermaLink="false">tmdb-movie-1282159</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Paramount+&lt;/p&gt;&lt;p&gt;Cuenta la historia de Emma y Phoebe, mejores amigas de toda la vida, que deciden intentar tener sus primeros bebés al mismo tiempo para poder navegar juntas por el gran y desconocido mundo de la maternidad, pero descubren que su amistad se pone profundamente a prueba cuando solo una de ellas queda embarazada.&lt;/p&gt;</description>
+      <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/dtOHrO67PmcU8foXQIt3vHhNpX7.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Era Uma Vez Minha 1ª Vez (2026)</title>
+      <link>https://www.themoviedb.org/movie/1400119</link>
+      <guid isPermaLink="false">tmdb-movie-1400119</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Paramount+&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
+      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/n2gLZAl4sjCOhdYn8hmRLMEPZxS.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>En Ruta de Escape (2026)</title>
+      <link>https://www.themoviedb.org/movie/1378742</link>
+      <guid isPermaLink="false">tmdb-movie-1378742</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Paramount+&lt;/p&gt;&lt;p&gt;Un veterano de guerra adicto convertido en conductor de viajes compartidos intenta ayudar a un pasajero aterrorizado a escapar de una red de trata de personas que atiende a clientes adinerados.&lt;/p&gt;</description>
+      <pubDate>Fri, 11 Sep 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/8Tw90S4hVrvUoqmQWDoO6U4toZT.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Furia de los Thunderman (2026)</title>
+      <link>https://www.themoviedb.org/movie/1506560</link>
+      <guid isPermaLink="false">tmdb-movie-1506560</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Paramount+&lt;/p&gt;&lt;p&gt;Chloe, la hermana pequeña, desarrolla de repente un poder energético impredecible, y la Liga de Héroes exige enviarla a un internado de alta seguridad. La familia se divide: unos quieren entregarla por seguridad y otros deciden esconderla. Cuando la decana revela un plan oculto y peligroso, todos tendrán que unirse para salvarla y proteger la ciudad.&lt;/p&gt;</description>
+      <pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/hDwl0YMxwGhNe7u8wgHHk2Hyw3W.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Confinada (2026)</title>
+      <link>https://www.themoviedb.org/movie/1742458</link>
+      <guid isPermaLink="false">tmdb-movie-1742458</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Paramount+&lt;/p&gt;&lt;p&gt;Embarazada y viuda desde hace poco, Stella es acogida por la familia de su difunto marido, con la que no tenía relación. Pero tras su generosidad se esconde algo profundamente inquietante, lo que lleva a Stella a luchar por su vida cuando la obsesión de ellos por su hijo aún no nacido se vuelve mortal. Cuando se ve obligada a quedarse hasta dar a luz, debe enfrentarse a la duda de si su hijo está maldito o si ella está perdiendo la cabeza.&lt;/p&gt;</description>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/xQbHmeJdT95pSDMzP92CrvjceBh.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Juan Gabriel: Mi Primer Bellas Artes (2026)</title>
+      <link>https://www.themoviedb.org/movie/1733257</link>
+      <guid isPermaLink="false">tmdb-movie-1733257</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Paramount+&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
+      <pubDate>Fri, 28 Aug 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/5H2yLcrDz3f4BWlLdR3ifY5jzZy.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Avatar Aang: El último maestro del aire (2026)</title>
+      <link>https://www.themoviedb.org/movie/980431</link>
+      <guid isPermaLink="false">tmdb-movie-980431</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Paramount+&lt;/p&gt;&lt;p&gt;Cuando el Avatar Aang, el último maestro del aire del mundo, descubre un poder ancestral que podría salvar a su cultura de la extinción, él y sus amigos se lanzan a la búsqueda de ese poder antes de que caiga en malas manos.&lt;/p&gt;</description>
+      <pubDate>Fri, 24 Jul 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/ezbrL1dMymKQZw7mDEWa2ZTzN7d.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Jackass: Lo mejor para el final (2026)</title>
+      <link>https://www.themoviedb.org/movie/1612018</link>
+      <guid isPermaLink="false">tmdb-movie-1612018</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Paramount+&lt;/p&gt;&lt;p&gt;Johnny Knoxville, Steve-O y el elenco clásico —junto a los integrantes más jóvenes— se reúnen por última vez en un formato que combina nuevas bromas y acrobacias extremas con escenas inéditas, descartes históricos y material de archivo. Acompañada de comentarios e intervenciones del director Jeff Tremaine, la película funciona como un homenaje caótico, irreverente y nostálgico al legado del grupo y al paso de los años entre sus miembros.&lt;/p&gt;</description>
+      <pubDate>Thu, 25 Jun 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/dUbP1HNdI0aCq1zgRJw28PWSqmk.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
