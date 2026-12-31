@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/hbo-max.xml</link>
     <description>Películas y series estrenadas disponibles en Max. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Thu, 31 Dec 2026 20:52:46 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 21:50:36 +0000</lastBuildDate>
     <item>
       <title>En Tierra Lejana</title>
       <link>https://trakt.tv/shows/far-away</link>
@@ -85,6 +85,14 @@
       <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Último episodio: T18E03 — The Family Worm&lt;/p&gt;&lt;p&gt;Emitido: 18/12/2026&lt;/p&gt;&lt;p&gt;Cerca del Atolón Bikini, a algunas leguas bajo el mar, en una ciudad submarina llamada Fondo de Bikini, vive Bob Esponja. No tiene un modo lógico de actuar en la vida, todo lo hace de una manera poco convencional. Sus buenas intenciones y sus ansias de hacer el bien suelen crear bastantes problemas. Bob Esponja ha sido producida en los estudios de Burbank, en California. Fue creado por Steve Hillenburg, el guionista de la serie de culto &quot;La vida moderna de Rocko&quot;.&lt;/p&gt;</description>
       <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/f3f5OzzYd8m3zN47DAjKs0sbx00.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Noche de Paz</title>
+      <link>https://trakt.tv/shows/silent-night-2026</link>
+      <guid isPermaLink="false">trakt-show-305245</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Último episodio: T01E06 — Odcinek 6&lt;/p&gt;&lt;p&gt;Emitido: 17/12/2026&lt;/p&gt;&lt;p&gt;Nochebuena de 1976. Nieve, silencio y oscuridad. Tres jóvenes mueren bajo las ruedas de un autobús mientras regresan de la misa del gallo: una chica embarazada, su esposo y su hermano menor. Nadie vio nada. O nadie quiere hablar. En lugar de respuestas, se levanta un férreo muro de silencio en toda la comunidad. Aunque el caso es cerrado oficialmente como un trágico accidente, la madre de las víctimas y un joven policía, Henryk Maczek, se niegan a creer en la versión oficial. Él arriesga su carrera; ella, lo único que le queda en la vida. Cuanto más profundo excavan, más información impactante sale a la superficie. Y la verdad... podría resultar mucho peor que la mentira.&lt;/p&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 23:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/eAEHeiCnGGDH6yuwXDziQuZcSw1.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Cormoran Strike (C.B. Strike)</title>
@@ -237,14 +245,6 @@
       <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
       <pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/qz8m7DGpuhc4RJmCbHsdueQKkTg.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Resident Evil (2026)</title>
-      <link>https://www.themoviedb.org/movie/1423191</link>
-      <guid isPermaLink="false">tmdb-movie-1423191</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Película basada en la saga de videojuegos de Capcom del mismo nombre. En una reinvención totalmente nueva, el mensajero médico Bryan se ve inmerso en una carrera de acción sin descanso por la supervivencia, mientras el caos se desata a su alrededor.&lt;/p&gt;</description>
-      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/3icyRAqgakNcQn6aDVz9libFmBA.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
