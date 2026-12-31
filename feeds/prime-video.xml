@@ -5,7 +5,15 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/prime-video.xml</link>
     <description>Películas y series estrenadas disponibles en Prime Video. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Thu, 31 Dec 2026 01:14:24 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 02:12:38 +0000</lastBuildDate>
+    <item>
+      <title>Las brujas de Mayfair</title>
+      <link>https://trakt.tv/shows/mayfair-witches</link>
+      <guid isPermaLink="false">trakt-show-207863</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T03E01 — Salem Coven: Witch City&lt;/p&gt;&lt;p&gt;Emitido: 30/12/2026&lt;/p&gt;&lt;p&gt;Basada en la trilogía superventas de Anne Rice, se centra en Rowan Mayfair, una joven e intuitiva neurocirujana que descubre que es la heredera de una familia de brujas. Mientras lidia con sus nuevos poderes, deberá enfrentarse a una presencia siniestra que ha perseguido a su familia durante generaciones.&lt;/p&gt;</description>
+      <pubDate>Thu, 31 Dec 2026 02:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/9DHo5qXkG0titQmr2PF92N3aYYk.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>Beast Games</title>
       <link>https://trakt.tv/shows/beast-games</link>
