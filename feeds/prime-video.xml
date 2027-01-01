@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/prime-video.xml</link>
     <description>Películas y series estrenadas disponibles en Prime Video. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Fri, 01 Jan 2027 18:59:42 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 19:53:58 +0000</lastBuildDate>
     <item>
       <title>Tougen Anki</title>
       <link>https://trakt.tv/shows/tougen-anki</link>
@@ -189,6 +189,14 @@ SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 
       <enclosure url="https://image.tmdb.org/t/p/w1280/aywV4Q9GIm6Oo9nTlhaOuQC8dSy.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
+      <title>पंचायत</title>
+      <link>https://trakt.tv/shows/panchayat</link>
+      <guid isPermaLink="false">trakt-show-101352</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T05E01 — Ghaayal Sher&lt;/p&gt;&lt;p&gt;Emitido: 02/12/2026&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
+      <pubDate>Wed, 02 Dec 2026 18:30:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/iZ8EtGAqKWZdRJPzWfFseNfVxjh.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>En busca del saco mágico (2026)</title>
       <link>https://www.themoviedb.org/movie/1137888</link>
       <guid isPermaLink="false">tmdb-movie-1137888</guid>
@@ -243,14 +251,6 @@ SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 
       <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/uyaSdkCnGDWnb0YQP36s6WQe1J7.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Zeta (2026)</title>
-      <link>https://www.themoviedb.org/movie/1314786</link>
-      <guid isPermaLink="false">tmdb-movie-1314786</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Cuatro ex-oficiales de inteligencia españoles son asesinados al mismo tiempo en distintas embajadas del mundo. El CNI descubre que todos participaron hace 35 años en la oculta “Operación Ciénaga”, que ocurrió en Colombia y donde un quinto oficial de inteligencia –el único que ha escapado de los asesinos– estuvo implicado. Encontrarle será el primer objetivo para el CNI, que pone al frente de la misión a su mejor miembro: Zeta.&lt;/p&gt;</description>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/cmP55W8EqqIE41Ck9D7uWRpzLwS.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
