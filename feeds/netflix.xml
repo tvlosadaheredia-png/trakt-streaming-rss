@@ -5,7 +5,15 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/netflix.xml</link>
     <description>Películas y series estrenadas disponibles en Netflix. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Fri, 01 Jan 2027 13:09:06 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:07:03 +0000</lastBuildDate>
+    <item>
+      <title>Tougen Anki</title>
+      <link>https://trakt.tv/shows/tougen-anki</link>
+      <guid isPermaLink="false">trakt-show-253811</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Último episodio: T02E14 — Episode 14&lt;/p&gt;&lt;p&gt;Emitido: 01/01/2027&lt;/p&gt;&lt;p&gt;Los descendientes de Momotarou y Oni han tenido una rivalidad de siglos. Shiki Ichinose, un adolescente rebelde, descubre que su padre adoptivo, Tsuyoshi, ha estado ocultando su origen Oni. Cuando un Momotarou llega buscando a Shiki, Tsuyoshi muere protegiéndolo, revelando la verdad y despertando el poder Oni de Shiki, quien se transforma en un monstruo lleno de furia.  Atraído por este estallido, Naito Mudano, un profesor Oni, lo lleva a la Academia Rakshasa, donde Shiki debe aprender a controlar su naturaleza impulsiva y luchar contra su sangre demoníaca antes de buscar venganza.&lt;/p&gt;</description>
+      <pubDate>Fri, 01 Jan 2027 14:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/k7h9p81H6X6TGV70TgOp4TmjXco.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>WWE NXT</title>
       <link>https://trakt.tv/shows/wwe-nxt</link>
@@ -37,14 +45,6 @@
       <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Último episodio: T01E37 — My Boyfriend Is...&lt;/p&gt;&lt;p&gt;Emitido: 27/12/2026&lt;/p&gt;&lt;p&gt;Taiki, que juega a bádminton, siempre ha admirado a la estrella del baloncesto Chinatsu desde la distancia. Pero un día de primavera, un giro inesperado une sus caminos.&lt;/p&gt;</description>
       <pubDate>Sun, 27 Dec 2026 14:55:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/8p39Ud6ZKMixBQ7R4frg2o3idzc.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Dragon Ball Super: Beerus</title>
-      <link>https://trakt.tv/shows/dragon-ball-super-beerus</link>
-      <guid isPermaLink="false">trakt-show-312359</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Último episodio: T01E12 — Universe 6's God of Destruction&lt;/p&gt;&lt;p&gt;Emitido: 27/12/2026&lt;/p&gt;&lt;p&gt;Años después de la derrota de Majin Buu, la Tierra ha recuperado la paz. Sin embargo, cuando Beerus, el Dios de la Destrucción, despierta, dicha paz se ve truncada. Atraído a la Tierra por los rumores sobre el Saiyan que derrotó a Freezer, Beerus busca desafiar a Goku con un poder capaz de destruir planetas enteros. Ahora, Goku y sus aliados deben enfrentarse a Beerus en una batalla que sacudirá el universo.&lt;/p&gt;</description>
-      <pubDate>Sun, 27 Dec 2026 14:15:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/kIDWT8gOEu6AufLKvT3Zq0gRodh.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Detective Conan</title>
@@ -153,14 +153,6 @@ La tensión aumenta cuando Bode es asignado al programa en su pequeño pueblo na
       <enclosure url="https://image.tmdb.org/t/p/w1280/7OrV2aAH5Yp7hA9zCCvUloLvZtl.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Tougen Anki</title>
-      <link>https://trakt.tv/shows/tougen-anki</link>
-      <guid isPermaLink="false">trakt-show-253811</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Último episodio: T02E12 — The Warm-Up Is Over&lt;/p&gt;&lt;p&gt;Emitido: 18/12/2026&lt;/p&gt;&lt;p&gt;Los descendientes de Momotarou y Oni han tenido una rivalidad de siglos. Shiki Ichinose, un adolescente rebelde, descubre que su padre adoptivo, Tsuyoshi, ha estado ocultando su origen Oni. Cuando un Momotarou llega buscando a Shiki, Tsuyoshi muere protegiéndolo, revelando la verdad y despertando el poder Oni de Shiki, quien se transforma en un monstruo lleno de furia.  Atraído por este estallido, Naito Mudano, un profesor Oni, lo lleva a la Academia Rakshasa, donde Shiki debe aprender a controlar su naturaleza impulsiva y luchar contra su sangre demoníaca antes de buscar venganza.&lt;/p&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 14:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/k7h9p81H6X6TGV70TgOp4TmjXco.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
       <title>Good Mythical Morning</title>
       <link>https://trakt.tv/shows/good-mythical-morning</link>
       <guid isPermaLink="false">trakt-show-65701</guid>
@@ -247,6 +239,14 @@ La tensión aumenta cuando Bode es asignado al programa en su pequeño pueblo na
       <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Último episodio: T56E17 — Elmo's Game Night&lt;/p&gt;&lt;p&gt;Emitido: 14/12/2026&lt;/p&gt;&lt;p&gt;Barrio Sésamo fue una serie de programas infantiles emitidos por la primera cadena de TVE, entre 1979 y 2000. Aunque todos tuvieron el mismo esquema de tele-teatro infantil, con actores (en el caso de los protagonistas, disfrazados) acompañados de tiras de guiñol, sólo las dos primeras entregas eran productos de la familia Henson. El Barrio Sésamo español incluía los sketches del programa en el que se había basado, el Sesame Street (1969) del creador estadounidense de marionetas Jim Henson, en el que diversos personajes de guiñol acabarían por convertirse en auténticas estrellas del mundo del espectáculo y el show-bussiness.&lt;/p&gt;</description>
       <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/tNi2aJPdCKfielGYzIi3IKxStz9.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>The Chosen - Los tres Reyes (2026)</title>
+      <link>https://www.themoviedb.org/movie/1822888</link>
+      <guid isPermaLink="false">tmdb-movie-1822888</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Sigue el viaje de los Tres Reyes a Belén siguiendo una señal profética que les lleva al descubrimiento del Rey recién nacido.&lt;/p&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/g1usV1NkXUuq6gasZkxn0RzAFTx.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

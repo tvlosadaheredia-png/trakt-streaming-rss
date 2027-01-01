@@ -5,7 +5,15 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/prime-video.xml</link>
     <description>Películas y series estrenadas disponibles en Prime Video. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Fri, 01 Jan 2027 13:09:06 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:07:03 +0000</lastBuildDate>
+    <item>
+      <title>Tougen Anki</title>
+      <link>https://trakt.tv/shows/tougen-anki</link>
+      <guid isPermaLink="false">trakt-show-253811</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T02E14 — Episode 14&lt;/p&gt;&lt;p&gt;Emitido: 01/01/2027&lt;/p&gt;&lt;p&gt;Los descendientes de Momotarou y Oni han tenido una rivalidad de siglos. Shiki Ichinose, un adolescente rebelde, descubre que su padre adoptivo, Tsuyoshi, ha estado ocultando su origen Oni. Cuando un Momotarou llega buscando a Shiki, Tsuyoshi muere protegiéndolo, revelando la verdad y despertando el poder Oni de Shiki, quien se transforma en un monstruo lleno de furia.  Atraído por este estallido, Naito Mudano, un profesor Oni, lo lleva a la Academia Rakshasa, donde Shiki debe aprender a controlar su naturaleza impulsiva y luchar contra su sangre demoníaca antes de buscar venganza.&lt;/p&gt;</description>
+      <pubDate>Fri, 01 Jan 2027 14:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/k7h9p81H6X6TGV70TgOp4TmjXco.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>Super Jett</title>
       <link>https://trakt.tv/shows/super-wings</link>
@@ -75,14 +83,6 @@ SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 
       <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T03E05 — A Village for Lydia&lt;/p&gt;&lt;p&gt;Emitido: 22/12/2026&lt;/p&gt;&lt;p&gt;Ruby Bell, una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort, un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos.&lt;/p&gt;</description>
       <pubDate>Wed, 23 Dec 2026 03:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Tougen Anki</title>
-      <link>https://trakt.tv/shows/tougen-anki</link>
-      <guid isPermaLink="false">trakt-show-253811</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T02E12 — The Warm-Up Is Over&lt;/p&gt;&lt;p&gt;Emitido: 18/12/2026&lt;/p&gt;&lt;p&gt;Los descendientes de Momotarou y Oni han tenido una rivalidad de siglos. Shiki Ichinose, un adolescente rebelde, descubre que su padre adoptivo, Tsuyoshi, ha estado ocultando su origen Oni. Cuando un Momotarou llega buscando a Shiki, Tsuyoshi muere protegiéndolo, revelando la verdad y despertando el poder Oni de Shiki, quien se transforma en un monstruo lleno de furia.  Atraído por este estallido, Naito Mudano, un profesor Oni, lo lleva a la Academia Rakshasa, donde Shiki debe aprender a controlar su naturaleza impulsiva y luchar contra su sangre demoníaca antes de buscar venganza.&lt;/p&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 14:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/k7h9p81H6X6TGV70TgOp4TmjXco.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Il ministero dell’amore (2026)</title>

@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/paramount-plus.xml</link>
     <description>Películas y series estrenadas disponibles en Paramount+. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Fri, 01 Jan 2027 13:09:06 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:07:03 +0000</lastBuildDate>
     <item>
       <title>Frisco King</title>
       <link>https://trakt.tv/shows/frisco-king</link>
@@ -13,6 +13,14 @@
       <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Paramount+&lt;/p&gt;&lt;p&gt;Último episodio: T01E04 — Pigs on the Horizon&lt;/p&gt;&lt;p&gt;Emitido: 01/01/2027&lt;/p&gt;&lt;p&gt;El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos.&lt;/p&gt;</description>
       <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/6XqgGafxytktuDAdVBmDpJxzEnT.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>The Day</title>
+      <link>https://trakt.tv/shows/the-day-330004</link>
+      <guid isPermaLink="false">trakt-show-339650</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Paramount+&lt;/p&gt;&lt;p&gt;Último episodio: T01E01 — Episode 1&lt;/p&gt;&lt;p&gt;Emitido: 31/12/2026&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/eZwajFwwsEK8PyntRm6x1VMjZw4.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Tyler Perry's Ruthless</title>
@@ -239,14 +247,6 @@ La tensión aumenta cuando Bode es asignado al programa en su pequeño pueblo na
       <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Paramount+&lt;/p&gt;&lt;p&gt;Cuando el Avatar Aang, el último maestro del aire del mundo, descubre un poder ancestral que podría salvar a su cultura de la extinción, él y sus amigos se lanzan a la búsqueda de ese poder antes de que caiga en malas manos.&lt;/p&gt;</description>
       <pubDate>Fri, 24 Jul 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/ezbrL1dMymKQZw7mDEWa2ZTzN7d.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>La Patrulla Canina: La dino película (2026)</title>
-      <link>https://www.themoviedb.org/movie/1185806</link>
-      <guid isPermaLink="false">tmdb-movie-1185806</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Paramount+&lt;/p&gt;&lt;p&gt;Cuando una fuerte tormenta deja a la patrulla canina varada en una isla inexplorada llena de dinosaurios vivos, los cachorros deben unirse a su nuevo aliado, Rex, para detener al alcalde Humdinger antes de que la codicia de este provoque una catastrófica erupción volcánica.&lt;/p&gt;</description>
-      <pubDate>Thu, 23 Jul 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/6TSxLmwT7j1ugtKi8NyMmdzWAGj.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
