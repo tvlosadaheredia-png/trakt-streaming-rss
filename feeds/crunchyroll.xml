@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/crunchyroll.xml</link>
     <description>Películas y series estrenadas disponibles en Crunchyroll. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Fri, 01 Jan 2027 14:07:03 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:59:20 +0000</lastBuildDate>
     <item>
       <title>Tougen Anki</title>
       <link>https://trakt.tv/shows/tougen-anki</link>
@@ -29,14 +29,6 @@
       <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Crunchyroll&lt;/p&gt;&lt;p&gt;Último episodio: T02E13 — This Is My &quot;To Live&quot;&lt;/p&gt;&lt;p&gt;Emitido: 30/12/2026&lt;/p&gt;&lt;p&gt;Kimizuka pasa 3 años como asistente de la misteriosa detective Siesta. Cuando ella muere, él debe regresar a una vida típica de la escuela secundaria. Pero ¿está realmente muerta?&lt;/p&gt;</description>
       <pubDate>Wed, 30 Dec 2026 12:30:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/aqETSDXdeYqcD1PPd2WBfeWtoct.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Firefly Wedding</title>
-      <link>https://trakt.tv/shows/firefly-wedding</link>
-      <guid isPermaLink="false">trakt-show-320909</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Crunchyroll&lt;/p&gt;&lt;p&gt;Último episodio: T00E12 — Extra 12: Special Training&lt;/p&gt;&lt;p&gt;Emitido: 28/12/2026&lt;/p&gt;&lt;p&gt;En la era Meiji, Satoko Kirigaya, una joven aristócrata con una esperanza de vida limitada, sueña con casarse con un noble y convertirse en el orgullo de su familia. Cuando una conspiración la pone al borde de la muerte, se ve obligada a aceptar la ayuda de Shinpei Goto, un asesino que acaba obsesionándose con ella.&lt;/p&gt;</description>
-      <pubDate>Mon, 28 Dec 2026 14:30:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/3zmB6PLnjf7rNNC2lnvinQtlJMx.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Tun Shi Xing Kong</title>
@@ -245,6 +237,14 @@
       <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Crunchyroll&lt;/p&gt;&lt;p&gt;En el humo púrpura yace un débil sueño, y en la ciudad, los rumores se arremolinan como el humo. Ahora, ante la extrañeza de la &quot;desaparición masiva&quot; que desconcierta a la sociedad, ¡el detective Soutarou se enfrenta a ella! Sin testigos y con intenciones poco claras, la identidad de las &quot;ominosas huellas&quot; que siempre aparecen tras sus pasos... En busca de pistas, el detective se adentra en el reino subterráneo de la ciudad llamada &quot;Kuragari&quot;. Allí, el encuentro con el tren blindado de hierro negro y su comandante, Tanne, ¡sacudirá significativamente el destino del detective!&lt;/p&gt;</description>
       <pubDate>Fri, 12 Apr 2024 00:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/kGcaOzVyfa71TAp2Ac1nGCj26Ij.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Kuramerukagari (2024)</title>
+      <link>https://www.themoviedb.org/movie/1250784</link>
+      <guid isPermaLink="false">tmdb-movie-1250784</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Crunchyroll&lt;/p&gt;&lt;p&gt;En una ciudad minera atestada de pequeños mineros, conocida como &quot;Hakoniwa&quot;, viven una chica llamada Kagari, que administra una tienda de mapas, y su amigo de la infancia Yuya, que sueña con liberarse del &quot;Hakoniwa&quot; y del siempre cambiante camino en forma de laberinto. Últimamente, los sospechosos &quot;accidentes de socavón&quot; que ocurren con frecuencia en la ciudad empiezan a invadir sus vidas cotidianas. ¿Será capaz Kagari de superar esta situación y determinar el destino del pueblo? Más allá de los desafíos, la niña crecerá un poco hoy.&lt;/p&gt;</description>
+      <pubDate>Fri, 12 Apr 2024 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/fsgGP4ZzPAUSFGu9No3upiw9FLh.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
