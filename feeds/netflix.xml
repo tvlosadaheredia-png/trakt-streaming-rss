@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/netflix.xml</link>
     <description>Películas y series estrenadas disponibles en Netflix. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Fri, 01 Jan 2027 14:59:20 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:58:03 +0000</lastBuildDate>
     <item>
       <title>Tougen Anki</title>
       <link>https://trakt.tv/shows/tougen-anki</link>
@@ -145,14 +145,6 @@ La tensión aumenta cuando Bode es asignado al programa en su pequeño pueblo na
       <enclosure url="https://image.tmdb.org/t/p/w1280/r6jUY6q3ObYOeFFWxM7jemS7IWE.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>La Patrulla Canina</title>
-      <link>https://trakt.tv/shows/paw-patrol</link>
-      <guid isPermaLink="false">trakt-show-57532</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Último episodio: T14E21 — Pups Stop a Snow Queen&lt;/p&gt;&lt;p&gt;Emitido: 18/12/2026&lt;/p&gt;&lt;p&gt;Protagonizada por 6 heroicos cachorros: Chase, Marshall, Rocky, Zuma, Rubble y Skye, que son entrenados y dirigidos por Ryder, un niño de 10 años que los rescató y les enseñó a utilizar sus habilidades para ayudar a los demás, formando la patrulla canina.&lt;/p&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 17:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/7OrV2aAH5Yp7hA9zCCvUloLvZtl.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
       <title>Good Mythical Morning</title>
       <link>https://trakt.tv/shows/good-mythical-morning</link>
       <guid isPermaLink="false">trakt-show-65701</guid>
@@ -247,6 +239,14 @@ La tensión aumenta cuando Bode es asignado al programa en su pequeño pueblo na
       <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Sigue el viaje de los Tres Reyes a Belén siguiendo una señal profética que les lleva al descubrimiento del Rey recién nacido.&lt;/p&gt;</description>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/g1usV1NkXUuq6gasZkxn0RzAFTx.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Percy Jackson y los dioses del Olimpo</title>
+      <link>https://trakt.tv/shows/percy-jackson-and-the-olympians</link>
+      <guid isPermaLink="false">trakt-show-103540</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Netflix&lt;/p&gt;&lt;p&gt;Último episodio: T03E07 — I Put on a Few Million Extra Pounds&lt;/p&gt;&lt;p&gt;Emitido: 11/12/2026&lt;/p&gt;&lt;p&gt;Percy Jackson emprende una peligrosa misión. Dejando atrás a los monstruos y burlando a los dioses, recorrerá Estados Unidos para devolver el Rayo Maestro de Zeus y evitar la guerra. Con ayuda de sus compañeros de misión, Annabeth y Grover, el viaje de Percy lo acercará más a las respuestas que busca: cómo encajar en un mundo que le es ajeno y si logrará entender su destino.&lt;/p&gt;</description>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

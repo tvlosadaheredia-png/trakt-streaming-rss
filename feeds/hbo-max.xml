@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/hbo-max.xml</link>
     <description>Películas y series estrenadas disponibles en Max. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Fri, 01 Jan 2027 14:59:20 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:58:03 +0000</lastBuildDate>
     <item>
       <title>En Tierra Lejana</title>
       <link>https://trakt.tv/shows/far-away</link>
@@ -79,14 +79,6 @@
       <enclosure url="https://image.tmdb.org/t/p/w1280/7phPrvswZeLQDc0n381q6xmgJGw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Bob Esponja</title>
-      <link>https://trakt.tv/shows/spongebob-squarepants</link>
-      <guid isPermaLink="false">trakt-show-387</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Último episodio: T18E03 — The Family Worm&lt;/p&gt;&lt;p&gt;Emitido: 18/12/2026&lt;/p&gt;&lt;p&gt;Cerca del Atolón Bikini, a algunas leguas bajo el mar, en una ciudad submarina llamada Fondo de Bikini, vive Bob Esponja. No tiene un modo lógico de actuar en la vida, todo lo hace de una manera poco convencional. Sus buenas intenciones y sus ansias de hacer el bien suelen crear bastantes problemas. Bob Esponja ha sido producida en los estudios de Burbank, en California. Fue creado por Steve Hillenburg, el guionista de la serie de culto &quot;La vida moderna de Rocko&quot;.&lt;/p&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/f3f5OzzYd8m3zN47DAjKs0sbx00.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
       <title>Noche de Paz</title>
       <link>https://trakt.tv/shows/silent-night-2026</link>
       <guid isPermaLink="false">trakt-show-305245</guid>
@@ -117,14 +109,6 @@
       <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Último episodio: T56E17 — Elmo's Game Night&lt;/p&gt;&lt;p&gt;Emitido: 14/12/2026&lt;/p&gt;&lt;p&gt;Barrio Sésamo fue una serie de programas infantiles emitidos por la primera cadena de TVE, entre 1979 y 2000. Aunque todos tuvieron el mismo esquema de tele-teatro infantil, con actores (en el caso de los protagonistas, disfrazados) acompañados de tiras de guiñol, sólo las dos primeras entregas eran productos de la familia Henson. El Barrio Sésamo español incluía los sketches del programa en el que se había basado, el Sesame Street (1969) del creador estadounidense de marionetas Jim Henson, en el que diversos personajes de guiñol acabarían por convertirse en auténticas estrellas del mundo del espectáculo y el show-bussiness.&lt;/p&gt;</description>
       <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/tNi2aJPdCKfielGYzIi3IKxStz9.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>El primer matrimonio de Georgie y Mandy</title>
-      <link>https://trakt.tv/shows/georgie-mandy-s-first-marriage</link>
-      <guid isPermaLink="false">trakt-show-243875</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Último episodio: T03E09 — A Community Center and the Sexiest Kind of Tub&lt;/p&gt;&lt;p&gt;Emitido: 10/12/2026&lt;/p&gt;&lt;p&gt;Georgie y Mandy crían a su joven familia en Texas mientras enfrentan los desafíos de la edad adulta, la crianza de su hija y el matrimonio.&lt;/p&gt;</description>
-      <pubDate>Fri, 11 Dec 2026 01:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/h927CLfeAjiy0MNKRxWZgEq7bHR.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Los Soprano</title>
@@ -245,6 +229,22 @@
       <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
       <pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/qz8m7DGpuhc4RJmCbHsdueQKkTg.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Resident Evil (2026)</title>
+      <link>https://www.themoviedb.org/movie/1423191</link>
+      <guid isPermaLink="false">tmdb-movie-1423191</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Película basada en la saga de videojuegos de Capcom del mismo nombre. En una reinvención totalmente nueva, el mensajero médico Bryan se ve inmerso en una carrera de acción sin descanso por la supervivencia, mientras el caos se desata a su alrededor.&lt;/p&gt;</description>
+      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/3icyRAqgakNcQn6aDVz9libFmBA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Band of Brothers: Legacy (2026)</title>
+      <link>https://www.themoviedb.org/movie/1762506</link>
+      <guid isPermaLink="false">tmdb-movie-1762506</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
+      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/mMLVXM8UOKSxVSxnXcmuBPMiHsC.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
