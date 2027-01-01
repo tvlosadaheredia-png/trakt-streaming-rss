@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/prime-video.xml</link>
     <description>Películas y series estrenadas disponibles en Prime Video. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Fri, 01 Jan 2027 11:53:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:09:06 +0000</lastBuildDate>
     <item>
       <title>Super Jett</title>
       <link>https://trakt.tv/shows/super-wings</link>
@@ -133,14 +133,6 @@ SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 
       <enclosure url="https://image.tmdb.org/t/p/w1280/otaBZzLIqrKdXcovbAvVONJCnb4.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Chicago Med</title>
-      <link>https://trakt.tv/shows/chicago-med</link>
-      <guid isPermaLink="false">trakt-show-62650</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T12E08 — Last Christmas I Gave You My Heart...&lt;/p&gt;&lt;p&gt;Emitido: 09/12/2026&lt;/p&gt;&lt;p&gt;Chicago Med se describe como &quot;un viaje emocional a través del caos del día a día del hospital más explosivo de la ciudad y el equipo de valientes médicos que lo mantiene unido.&quot; La serie hace frente a casos inspirados por acontecimientos de la actualidad, además de entrelazar con los personajes de Chicago Fire y Chicago P.D.&lt;/p&gt;</description>
-      <pubDate>Thu, 10 Dec 2026 01:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/fFgVoJuSBewZWlzgaoUWGm8MvD4.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
       <title>Navy: Investigación criminal</title>
       <link>https://trakt.tv/shows/ncis</link>
       <guid isPermaLink="false">trakt-show-4614</guid>
@@ -154,7 +146,7 @@ SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 
       <guid isPermaLink="false">trakt-show-84773</guid>
       <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T00E50 — The Rings of Power - Season 1: Building Middle-Earth: A Story in a Song&lt;/p&gt;&lt;p&gt;Emitido: 08/12/2026&lt;/p&gt;&lt;p&gt;Un reparto coral de personajes —unos conocidos y otros nuevos— debe afrontar la reaparición del mal en la Tierra Media. Desde las profundidades más oscuras de las Montañas Nubladas hasta los majestuosos bosques de Lindon, desde el reino insular de Númenor hasta los extremos más remotos del mapa, estos parajes y personajes forjarán los legados que perdurarán más allá de su desaparición.&lt;/p&gt;</description>
       <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/i1phX1JpaqSnHBBGta6LBFYVCZq.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Heartland</title>
@@ -251,6 +243,14 @@ SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 
       <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/uyaSdkCnGDWnb0YQP36s6WQe1J7.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Zeta (2026)</title>
+      <link>https://www.themoviedb.org/movie/1314786</link>
+      <guid isPermaLink="false">tmdb-movie-1314786</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Cuatro ex-oficiales de inteligencia españoles son asesinados al mismo tiempo en distintas embajadas del mundo. El CNI descubre que todos participaron hace 35 años en la oculta “Operación Ciénaga”, que ocurrió en Colombia y donde un quinto oficial de inteligencia –el único que ha escapado de los asesinos– estuvo implicado. Encontrarle será el primer objetivo para el CNI, que pone al frente de la misión a su mejor miembro: Zeta.&lt;/p&gt;</description>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/cmP55W8EqqIE41Ck9D7uWRpzLwS.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
