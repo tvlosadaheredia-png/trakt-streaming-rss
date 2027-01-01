@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/prime-video.xml</link>
     <description>Películas y series estrenadas disponibles en Prime Video. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Fri, 01 Jan 2027 10:57:39 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:53:00 +0000</lastBuildDate>
     <item>
       <title>Super Jett</title>
       <link>https://trakt.tv/shows/super-wings</link>
@@ -51,6 +51,14 @@ SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 
       <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T08E19 — Episode 19&lt;/p&gt;&lt;p&gt;Emitido: 30/12/2026&lt;/p&gt;&lt;p&gt;Clover, Alex y Sam tres chicas adolescentes de Beverly Hills que se convierten en agentes secretas internacionales para la Organización Mundial de Protección Humana.&lt;/p&gt;</description>
       <pubDate>Wed, 30 Dec 2026 07:45:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/gbmN2y9Dqm6XKEev1kd8GkGLLn.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Señal</title>
+      <link>https://trakt.tv/shows/signal</link>
+      <guid isPermaLink="false">trakt-show-64840</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T02E08 — Finale&lt;/p&gt;&lt;p&gt;Emitido: 28/12/2026&lt;/p&gt;&lt;p&gt;Signal: El pasado y el presente se fusionan a través de un potente walkie-talkie. Park Hae Young (Lee Je Hoon) es un teniente de policía experto en perfiles criminales. Hae Young entró a trabajar como policía a pesar de de desconfiar profundamente de ellos luego de un evento traumático en su niñez. Cuando él era niño, su amiga Yoon Jung fue secuestrada y posteriormente la encontraron muerta. Hae Young miró a una mujer recoger a Yoon Jung en la escuela el día en que ella desapareció, pero los policías no le creyeron y determinaron que un hombre se la había llevado. El caso sigue sin ser resuelto hasta el día de hoy. Ahora, Hae Young trabaja en la misma estación de policía donde él trató de que los investigadores le creyeran cuando era niño, entonces un día sale de la estación y escucha que alguien le habla, mira a su alrededor y encuentra un walkie-talkie donde se escucha la voz del detective Lee Jae Han (Cho Jin Woong) que lo llama. Pero Jae Han pertenece a varias décadas atrás y está investigando la muerte de Yoon Jung, la amiga de Young. Cha Soo Hyun (Kim Hye Soo) era un novato en la época de Jae Han y ahora es un experimentado detective. ¿Podrá este inesperado trío trabajar conjuntamente para solucionar antiguos casos sin resolver comunicándose a través del walkie-talkie?&lt;/p&gt;</description>
+      <pubDate>Mon, 28 Dec 2026 11:30:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>ROSALÍA, Gira LUX en directo desde Miami (2026)</title>
@@ -123,6 +131,14 @@ SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 
       <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T15E08 — Sanctuary&lt;/p&gt;&lt;p&gt;Emitido: 09/12/2026&lt;/p&gt;&lt;p&gt;El espectáculo sigue las vidas de los bomberos y paramédicos que trabajan en el Departamento de Bomberos de la ciudad de Chicago en la estación de bomberos 51, formada por el Camión 81, la Brigada 3, la Ambulancia 61 y la Patrulla 25.&lt;/p&gt;</description>
       <pubDate>Thu, 10 Dec 2026 02:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/otaBZzLIqrKdXcovbAvVONJCnb4.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Chicago Med</title>
+      <link>https://trakt.tv/shows/chicago-med</link>
+      <guid isPermaLink="false">trakt-show-62650</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T12E08 — Last Christmas I Gave You My Heart...&lt;/p&gt;&lt;p&gt;Emitido: 09/12/2026&lt;/p&gt;&lt;p&gt;Chicago Med se describe como &quot;un viaje emocional a través del caos del día a día del hospital más explosivo de la ciudad y el equipo de valientes médicos que lo mantiene unido.&quot; La serie hace frente a casos inspirados por acontecimientos de la actualidad, además de entrelazar con los personajes de Chicago Fire y Chicago P.D.&lt;/p&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 01:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/fFgVoJuSBewZWlzgaoUWGm8MvD4.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Navy: Investigación criminal</title>
@@ -235,22 +251,6 @@ SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 
       <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/uyaSdkCnGDWnb0YQP36s6WQe1J7.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Zeta (2026)</title>
-      <link>https://www.themoviedb.org/movie/1314786</link>
-      <guid isPermaLink="false">tmdb-movie-1314786</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Cuatro ex-oficiales de inteligencia españoles son asesinados al mismo tiempo en distintas embajadas del mundo. El CNI descubre que todos participaron hace 35 años en la oculta “Operación Ciénaga”, que ocurrió en Colombia y donde un quinto oficial de inteligencia –el único que ha escapado de los asesinos– estuvo implicado. Encontrarle será el primer objetivo para el CNI, que pone al frente de la misión a su mejor miembro: Zeta.&lt;/p&gt;</description>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/cmP55W8EqqIE41Ck9D7uWRpzLwS.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>El último rescate en la Patagonia (2026)</title>
-      <link>https://www.themoviedb.org/movie/1822838</link>
-      <guid isPermaLink="false">tmdb-movie-1822838</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/8eXgozAp6by2PKKzjUgd52ColgH.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
