@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/disney-plus.xml</link>
     <description>Películas y series estrenadas disponibles en Disney+. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Fri, 01 Jan 2027 04:07:43 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 05:12:35 +0000</lastBuildDate>
     <item>
       <title>Disney Twisted-Wonderland: La serie</title>
       <link>https://trakt.tv/shows/disney-twisted-wonderland-the-animation</link>
@@ -191,14 +191,6 @@
       <enclosure url="https://image.tmdb.org/t/p/w1280/iTt37Rl8AidvU5aQf5M4odroCuF.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Phineas y Ferb</title>
-      <link>https://trakt.tv/shows/phineas-and-ferb</link>
-      <guid isPermaLink="false">trakt-show-1877</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Disney+&lt;/p&gt;&lt;p&gt;Último episodio: T06E03 — Doofenclaus and the Curse of Pirate Santa&lt;/p&gt;&lt;p&gt;Emitido: 01/12/2026&lt;/p&gt;&lt;p&gt;Phineas y Ferb son dos hermanastros que viven en compañía de su hermana y hermanastra Candace y sus padres Lynda y Lawrence en el pequeño pueblo de Danville. Ambos están insatisfechos con estar todo el verano sin hacer nada, por lo que se dedican a buscar una idea novedosa y excitante para disfrutar más las vacaciones. Candace sabe de sus inusuales actividades y constantemente está tratando de llamar la atención de su madre al respecto, para que esta castigue a los niños.  Su ornitorrinco mascota llamado Perry resulta ser en realidad un agente secreto encubierto conocido simplemente como &quot;Agente P&quot;. En su constante lucha por detener los malévolos planes del malvado Doctor Doofenshmirtz, toda traza de actividad inusual de los chicos es eliminada por mera coincidencia, antes de que Candace pueda mostrársela a su madre, por lo que siempre queda como un tonta ante ella..&lt;/p&gt;</description>
-      <pubDate>Tue, 01 Dec 2026 14:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/5MWFjQ3NuNtNeOE9FdrVLeNMNPs.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
       <title>The Wonderful World of Disney: Holiday Spectacular (2026)</title>
       <link>https://www.themoviedb.org/movie/1844859</link>
       <guid isPermaLink="false">tmdb-movie-1844859</guid>
@@ -245,6 +237,14 @@
       <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Disney+&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/z9xWewzdJmH2ewuFcBkLywzAGyL.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Ceniella, el reno que cambió la Navidad (2026)</title>
+      <link>https://www.themoviedb.org/movie/1817736</link>
+      <guid isPermaLink="false">tmdb-movie-1817736</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Disney+&lt;/p&gt;&lt;p&gt;Dasher es la reno más rápida del mundo, pero vive bajo el sol de un circo ambulante y sueña con la nieve del Polo Norte. Una noche de tormenta, escapa en busca del hogar que imagina y se embarca en una aventura que cambiará la Navidad para siempre. Por el camino, descubrirá qué significa sentirse en casa.&lt;/p&gt;</description>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/sqkwlQgZnrCI99I4wFFphhI0CY4.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

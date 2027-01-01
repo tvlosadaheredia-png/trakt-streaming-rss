@@ -5,12 +5,20 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/paramount-plus.xml</link>
     <description>Películas y series estrenadas disponibles en Paramount+. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Fri, 01 Jan 2027 04:07:43 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 05:12:35 +0000</lastBuildDate>
+    <item>
+      <title>Frisco King</title>
+      <link>https://trakt.tv/shows/frisco-king</link>
+      <guid isPermaLink="false">trakt-show-296244</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Paramount+&lt;/p&gt;&lt;p&gt;Último episodio: T01E04 — Pigs on the Horizon&lt;/p&gt;&lt;p&gt;Emitido: 01/01/2027&lt;/p&gt;&lt;p&gt;El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos.&lt;/p&gt;</description>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>Tyler Perry's Ruthless</title>
       <link>https://trakt.tv/shows/tyler-perry-s-ruthless</link>
       <guid isPermaLink="false">trakt-show-100575</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Paramount+&lt;/p&gt;&lt;p&gt;Último episodio: T06E16 — Episode 16&lt;/p&gt;&lt;p&gt;Emitido: 29/12/2026&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Paramount+&lt;/p&gt;&lt;p&gt;Último episodio: T06E16 — Guess Who's Coming to the Wedding&lt;/p&gt;&lt;p&gt;Emitido: 29/12/2026&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
       <pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/m4Ll8IKd5EFtyECqQjxiMMl4hjs.jpg" type="image/jpeg" length="0"/>
     </item>
@@ -29,14 +37,6 @@
       <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Paramount+&lt;/p&gt;&lt;p&gt;Último episodio: T02E09 — Credit Where Credit Is Due&lt;/p&gt;&lt;p&gt;Emitido: 27/12/2026&lt;/p&gt;&lt;p&gt;Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.&lt;/p&gt;</description>
       <pubDate>Mon, 28 Dec 2026 01:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Frisco King</title>
-      <link>https://trakt.tv/shows/frisco-king</link>
-      <guid isPermaLink="false">trakt-show-296244</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Paramount+&lt;/p&gt;&lt;p&gt;Último episodio: T01E03 — Slow Ride&lt;/p&gt;&lt;p&gt;Emitido: 25/12/2026&lt;/p&gt;&lt;p&gt;El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos.&lt;/p&gt;</description>
-      <pubDate>Fri, 25 Dec 2026 05:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Drag Race España</title>
