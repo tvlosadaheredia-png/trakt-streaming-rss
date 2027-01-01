@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/trending.xml</link>
     <description>Películas y series en tendencia semanal a nivel global, sin filtrar por servicio de streaming.</description>
     <language>es-CO</language>
-    <lastBuildDate>Fri, 01 Jan 2027 20:52:20 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:47:13 +0000</lastBuildDate>
     <item>
       <title>Vengadores: Doomsday (2026)</title>
       <link>https://www.themoviedb.org/movie/1003596</link>
@@ -71,6 +71,14 @@
       <enclosure url="https://image.tmdb.org/t/p/w1280/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
+      <title>Licantropo (2026)</title>
+      <link>https://www.themoviedb.org/movie/1421903</link>
+      <guid isPermaLink="false">tmdb-movie-1421903</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;Un relato estremecedor sobre la devoción, la condenación y el diablo que habita en nuestro interior.&lt;/p&gt;</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/1FJ1T657TcQFqavlf4blZayajOr.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>Soldado fantasma (2026)</title>
       <link>https://www.themoviedb.org/movie/1562642</link>
       <guid isPermaLink="false">tmdb-movie-1562642</guid>
@@ -79,12 +87,12 @@
       <enclosure url="https://image.tmdb.org/t/p/w1280/3yBbNsYEvhpC5IFTOie4muljvsI.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Licantropo (2026)</title>
-      <link>https://www.themoviedb.org/movie/1421903</link>
-      <guid isPermaLink="false">tmdb-movie-1421903</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;Un relato estremecedor sobre la devoción, la condenación y el diablo que habita en nuestro interior.&lt;/p&gt;</description>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/1FJ1T657TcQFqavlf4blZayajOr.jpg" type="image/jpeg" length="0"/>
+      <title>Dexter: Resurrección (2025)</title>
+      <link>https://www.themoviedb.org/tv/259909</link>
+      <guid isPermaLink="false">tmdb-tv-259909</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.&lt;/p&gt;</description>
+      <pubDate>Sun, 13 Jul 2025 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Las nuevas desventuras de Cliff Booth (2026)</title>
@@ -103,12 +111,12 @@
       <enclosure url="https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Dexter: Resurrección (2025)</title>
-      <link>https://www.themoviedb.org/tv/259909</link>
-      <guid isPermaLink="false">tmdb-tv-259909</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.&lt;/p&gt;</description>
-      <pubDate>Sun, 13 Jul 2025 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg" type="image/jpeg" length="0"/>
+      <title>Ray Gunn (2026)</title>
+      <link>https://www.themoviedb.org/movie/940009</link>
+      <guid isPermaLink="false">tmdb-movie-940009</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;En la retrofuturista ciudad de Metropia, el detective privado Raymond Gunn se ve envuelto en un caso de alienígenas, asesinatos y una estrella del pop llamada Venus Nova.&lt;/p&gt;</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/16Ofd22lSAlOxnKPffIuJiUrBm.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Obsession (2026)</title>
@@ -127,12 +135,12 @@
       <enclosure url="https://image.tmdb.org/t/p/w1280/a8xudyesPoFALJ7l56MY27MJivu.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Ray Gunn (2026)</title>
-      <link>https://www.themoviedb.org/movie/940009</link>
-      <guid isPermaLink="false">tmdb-movie-940009</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;En la retrofuturista ciudad de Metropia, el detective privado Raymond Gunn se ve envuelto en un caso de alienígenas, asesinatos y una estrella del pop llamada Venus Nova.&lt;/p&gt;</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/16Ofd22lSAlOxnKPffIuJiUrBm.jpg" type="image/jpeg" length="0"/>
+      <title>El gemelo (2027)</title>
+      <link>https://www.themoviedb.org/tv/249037</link>
+      <guid isPermaLink="false">tmdb-tv-249037</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;Tras un trágico accidente, un hombre desesperado pide ayuda a su distanciado gemelo y su cuñada, pero su reencuentro desata una cadena de devastadores sucesos.&lt;/p&gt;</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/jVngpjvlTHJBCIejlGCPjkRZGA4.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Wildwood: El Bosque Salvaje (2026)</title>
@@ -151,14 +159,6 @@
       <enclosure url="https://image.tmdb.org/t/p/w1280/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Misiones cruzadas 2 (2026)</title>
-      <link>https://www.themoviedb.org/movie/1579433</link>
-      <guid isPermaLink="false">tmdb-movie-1579433</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;Justo cuando la vida vuelve a la normalidad, una misión secreta irrumpe en la vida de un ex agente y su esposa, una detective: recuperar un tesoro real perdido de la dinastía Joseon.&lt;/p&gt;</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/2L9USMyzeNsSNY3wjyBhrpYZOPS.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
       <title>Resident Evil (2026)</title>
       <link>https://www.themoviedb.org/movie/1423191</link>
       <guid isPermaLink="false">tmdb-movie-1423191</guid>
@@ -175,12 +175,12 @@
       <enclosure url="https://image.tmdb.org/t/p/w1280/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>किंग (2026)</title>
-      <link>https://www.themoviedb.org/movie/1145110</link>
-      <guid isPermaLink="false">tmdb-movie-1145110</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/tInyP783MTHruydmJMSo7mfag1U.jpg" type="image/jpeg" length="0"/>
+      <title>Clayface (2026)</title>
+      <link>https://www.themoviedb.org/movie/1400940</link>
+      <guid isPermaLink="false">tmdb-movie-1400940</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente desfigurado. Abandonado por su equipo y sin nada que perder, Matt busca un tratamiento celular vanguardista que, milagrosamente, le devuelve su aspecto anterior… pero que también afecta inesperadamente a su percepción de la realidad, sumiéndolo en una espiral destructiva de venganza que lo consume por completo.&lt;/p&gt;</description>
+      <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/egKlexikp6Gty2xgd7TacPnS3oF.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Proyecto Salvación (2026)</title>
@@ -189,6 +189,14 @@
       <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;El profesor de ciencias Ryland Grace se despierta en una nave espacial a años luz de casa sin recordar quién es ni cómo ha llegado hasta allí. A medida que recupera la memoria, empieza a descubrir su misión: resolver el enigma de la misteriosa sustancia que provoca la extinción del sol. Deberá recurrir a sus conocimientos científicos y a sus ideas poco ortodoxas para salvar todo lo que hay en la Tierra de la extinción... pero una amistad inesperada significa que quizá no tenga que hacerlo solo.&lt;/p&gt;</description>
       <pubDate>Sun, 15 Mar 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/umtXaHDmICqfgoQGghx11Y3sSCW.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>किंग (2026)</title>
+      <link>https://www.themoviedb.org/movie/1145110</link>
+      <guid isPermaLink="false">tmdb-movie-1145110</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/tInyP783MTHruydmJMSo7mfag1U.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Puedes verlo todo (2026)</title>
@@ -207,14 +215,6 @@
       <enclosure url="https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Clayface (2026)</title>
-      <link>https://www.themoviedb.org/movie/1400940</link>
-      <guid isPermaLink="false">tmdb-movie-1400940</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente desfigurado. Abandonado por su equipo y sin nada que perder, Matt busca un tratamiento celular vanguardista que, milagrosamente, le devuelve su aspecto anterior… pero que también afecta inesperadamente a su percepción de la realidad, sumiéndolo en una espiral destructiva de venganza que lo consume por completo.&lt;/p&gt;</description>
-      <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/egKlexikp6Gty2xgd7TacPnS3oF.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
       <title>La bola negra (2026)</title>
       <link>https://www.themoviedb.org/movie/1422041</link>
       <guid isPermaLink="false">tmdb-movie-1422041</guid>
@@ -231,12 +231,12 @@
       <enclosure url="https://image.tmdb.org/t/p/w1280/6XqgGafxytktuDAdVBmDpJxzEnT.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Yo soy Rocky (2026)</title>
-      <link>https://www.themoviedb.org/movie/1286656</link>
-      <guid isPermaLink="false">tmdb-movie-1286656</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;La electrizante historia real de un actor desconocido con la convicción inquebrantable de que no solo estaba destinado a escribir *Rocky*, sino a ser Rocky Balboa. Tras recibir negativas constantes, Sylvester Stallone lo apuesta todo a sí mismo y se mantiene firme en su empeño de interpretar el papel protagonista, contra todo pronóstico.&lt;/p&gt;</description>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg" type="image/jpeg" length="0"/>
+      <title>Misiones cruzadas 2 (2026)</title>
+      <link>https://www.themoviedb.org/movie/1579433</link>
+      <guid isPermaLink="false">tmdb-movie-1579433</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;Justo cuando la vida vuelve a la normalidad, una misión secreta irrumpe en la vida de un ex agente y su esposa, una detective: recuperar un tesoro real perdido de la dinastía Joseon.&lt;/p&gt;</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/2L9USMyzeNsSNY3wjyBhrpYZOPS.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Godzilla Minus Zero (2026)</title>
