@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/trending.xml</link>
     <description>Películas y series en tendencia semanal a nivel global, sin filtrar por servicio de streaming.</description>
     <language>es-CO</language>
-    <lastBuildDate>Sat, 02 Jan 2027 08:02:18 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 08:55:44 +0000</lastBuildDate>
     <item>
       <title>Vengadores: Doomsday (2026)</title>
       <link>https://www.themoviedb.org/movie/1003596</link>
@@ -39,28 +39,12 @@
       <enclosure url="https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>La Odisea (2026)</title>
-      <link>https://www.themoviedb.org/movie/1368337</link>
-      <guid isPermaLink="false">tmdb-movie-1368337</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;Tras la caída de Troya, el legendario rey de Ítaca, Odiseo, emprende un largo y peligroso viaje para regresar junto a su esposa Penélope y su hijo Telémaco. En el camino deberá enfrentarse a criaturas mitológicas, dioses caprichosos y pruebas que pondrán a prueba su ingenio, su resistencia y su humanidad. Mientras tanto, en Ítaca, el futuro de su reino pende de un hilo ante la creciente amenaza de quienes creen que jamás volverá.&lt;/p&gt;</description>
-      <pubDate>Wed, 15 Jul 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
       <title>Digger (2026)</title>
       <link>https://www.themoviedb.org/movie/1248832</link>
       <guid isPermaLink="false">tmdb-movie-1248832</guid>
       <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;El hombre más poderoso del mundo se embarca en una misión frenética para demostrar que es el salvador de la humanidad antes de que el desastre que ha desencadenado lo destruya todo.&lt;/p&gt;</description>
       <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Scrooge y los fantasmas de la Navidad (2026)</title>
-      <link>https://www.themoviedb.org/movie/1567605</link>
-      <guid isPermaLink="false">tmdb-movie-1567605</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.&lt;/p&gt;</description>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Spider-Man: Brand New Day (2026)</title>
@@ -71,12 +55,20 @@
       <enclosure url="https://image.tmdb.org/t/p/w1280/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Soldado fantasma (2026)</title>
-      <link>https://www.themoviedb.org/movie/1562642</link>
-      <guid isPermaLink="false">tmdb-movie-1562642</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;Henry Fitzgerald, un agente gubernamental que vive apartado de la sociedad en Wyoming, diseña nuevos sistemas para una agencia de investigación armamentística. Cuando una firma de gestión de inversiones multimillonaria empieza a utilizar policías corruptos y mercenarios extranjeros para expulsar a los ganaderos de sus tierras, este veterano de los Boinas Verdes decide emplear sus prototipos de armas para ayudar a sus vecinos.&lt;/p&gt;</description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/3yBbNsYEvhpC5IFTOie4muljvsI.jpg" type="image/jpeg" length="0"/>
+      <title>Scrooge y los fantasmas de la Navidad (2026)</title>
+      <link>https://www.themoviedb.org/movie/1567605</link>
+      <guid isPermaLink="false">tmdb-movie-1567605</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.&lt;/p&gt;</description>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>La Odisea (2026)</title>
+      <link>https://www.themoviedb.org/movie/1368337</link>
+      <guid isPermaLink="false">tmdb-movie-1368337</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;Tras la caída de Troya, el legendario rey de Ítaca, Odiseo, emprende un largo y peligroso viaje para regresar junto a su esposa Penélope y su hijo Telémaco. En el camino deberá enfrentarse a criaturas mitológicas, dioses caprichosos y pruebas que pondrán a prueba su ingenio, su resistencia y su humanidad. Mientras tanto, en Ítaca, el futuro de su reino pende de un hilo ante la creciente amenaza de quienes creen que jamás volverá.&lt;/p&gt;</description>
+      <pubDate>Wed, 15 Jul 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Licantropo (2026)</title>
@@ -87,12 +79,12 @@
       <enclosure url="https://image.tmdb.org/t/p/w1280/1FJ1T657TcQFqavlf4blZayajOr.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Las nuevas desventuras de Cliff Booth (2026)</title>
-      <link>https://www.themoviedb.org/movie/1457866</link>
-      <guid isPermaLink="false">tmdb-movie-1457866</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;Ocho años después de los eventos de &quot;Érase una vez en... Hollywood&quot;, Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como &quot;fixer&quot; en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.&lt;/p&gt;</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg" type="image/jpeg" length="0"/>
+      <title>Soldado fantasma (2026)</title>
+      <link>https://www.themoviedb.org/movie/1562642</link>
+      <guid isPermaLink="false">tmdb-movie-1562642</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;Henry Fitzgerald, un agente gubernamental que vive apartado de la sociedad en Wyoming, diseña nuevos sistemas para una agencia de investigación armamentística. Cuando una firma de gestión de inversiones multimillonaria empieza a utilizar policías corruptos y mercenarios extranjeros para expulsar a los ganaderos de sus tierras, este veterano de los Boinas Verdes decide emplear sus prototipos de armas para ayudar a sus vecinos.&lt;/p&gt;</description>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/3yBbNsYEvhpC5IFTOie4muljvsI.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Ahora los suegros son ellos (2026)</title>
@@ -101,6 +93,22 @@
       <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.&lt;/p&gt;</description>
       <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Las nuevas desventuras de Cliff Booth (2026)</title>
+      <link>https://www.themoviedb.org/movie/1457866</link>
+      <guid isPermaLink="false">tmdb-movie-1457866</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;Ocho años después de los eventos de &quot;Érase una vez en... Hollywood&quot;, Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como &quot;fixer&quot; en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.&lt;/p&gt;</description>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Dexter: Resurrección (2025)</title>
+      <link>https://www.themoviedb.org/tv/259909</link>
+      <guid isPermaLink="false">tmdb-tv-259909</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.&lt;/p&gt;</description>
+      <pubDate>Sun, 13 Jul 2025 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Jumanji: Mundo abierto (2026)</title>
@@ -119,20 +127,20 @@
       <enclosure url="https://image.tmdb.org/t/p/w1280/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
+      <title>El gemelo (2027)</title>
+      <link>https://www.themoviedb.org/tv/249037</link>
+      <guid isPermaLink="false">tmdb-tv-249037</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;Tras un trágico accidente, un hombre desesperado pide ayuda a su distanciado gemelo y su cuñada, pero su reencuentro desata una cadena de devastadores sucesos.&lt;/p&gt;</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/jVngpjvlTHJBCIejlGCPjkRZGA4.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>Ray Gunn (2026)</title>
       <link>https://www.themoviedb.org/movie/940009</link>
       <guid isPermaLink="false">tmdb-movie-940009</guid>
       <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;En la retrofuturista ciudad de Metropia, el detective privado Raymond Gunn se ve envuelto en un caso de alienígenas, asesinatos y una estrella del pop llamada Venus Nova.&lt;/p&gt;</description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/16Ofd22lSAlOxnKPffIuJiUrBm.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Club Kid (2026)</title>
-      <link>https://www.themoviedb.org/movie/1585239</link>
-      <guid isPermaLink="false">tmdb-movie-1585239</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora.&lt;/p&gt;</description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Wildwood: El Bosque Salvaje (2026)</title>
@@ -143,20 +151,12 @@
       <enclosure url="https://image.tmdb.org/t/p/w1280/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>La invitación (2026)</title>
-      <link>https://www.themoviedb.org/movie/950028</link>
-      <guid isPermaLink="false">tmdb-movie-950028</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;Una pareja invita a los vecinos a su casa, lo que desencadena una velada llena de giros inesperados, revelando emociones profundamente reprimidas y una sexualidad inexplorada en esta historia que explora las complejidades de las relaciones de hoy en día.&lt;/p&gt;</description>
-      <pubDate>Thu, 25 Jun 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/w83IdXDgD2g82cWqJnbiYf8UQTR.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Dexter: Resurrección (2025)</title>
-      <link>https://www.themoviedb.org/tv/259909</link>
-      <guid isPermaLink="false">tmdb-tv-259909</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.&lt;/p&gt;</description>
-      <pubDate>Sun, 13 Jul 2025 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg" type="image/jpeg" length="0"/>
+      <title>Club Kid (2026)</title>
+      <link>https://www.themoviedb.org/movie/1585239</link>
+      <guid isPermaLink="false">tmdb-movie-1585239</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora.&lt;/p&gt;</description>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Resident Evil (2026)</title>
@@ -165,30 +165,6 @@
       <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;Película basada en la saga de videojuegos de Capcom del mismo nombre. En una reinvención totalmente nueva, el mensajero médico Bryan se ve inmerso en una carrera de acción sin descanso por la supervivencia, mientras el caos se desata a su alrededor.&lt;/p&gt;</description>
       <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/3icyRAqgakNcQn6aDVz9libFmBA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Puedes verlo todo (2026)</title>
-      <link>https://www.themoviedb.org/movie/1765072</link>
-      <guid isPermaLink="false">tmdb-movie-1765072</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;Treinta y cuatro días antes de ingresar en prisión, la famosa fundadora de Theranos, Elizabeth Holmes, invita a un equipo de rodaje escéptico a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo se convierte en un alucinante viaje de tres años.&lt;/p&gt;</description>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/9rPqDhrZu82mI3ckisMWIKKJod8.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Misiones cruzadas 2 (2026)</title>
-      <link>https://www.themoviedb.org/movie/1579433</link>
-      <guid isPermaLink="false">tmdb-movie-1579433</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;Justo cuando la vida vuelve a la normalidad, una misión secreta irrumpe en la vida de un ex agente y su esposa, una detective: recuperar un tesoro real perdido de la dinastía Joseon.&lt;/p&gt;</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/2L9USMyzeNsSNY3wjyBhrpYZOPS.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Primetime (2026)</title>
-      <link>https://www.themoviedb.org/movie/1375441</link>
-      <guid isPermaLink="false">tmdb-movie-1375441</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;En 2006, Chris Hansen, presentador de *To Catch a Predator*, se propone hacer historia en la televisión.&lt;/p&gt;</description>
-      <pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Clayface (2026)</title>
@@ -207,28 +183,20 @@
       <enclosure url="https://image.tmdb.org/t/p/w1280/tInyP783MTHruydmJMSo7mfag1U.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
+      <title>Primetime (2026)</title>
+      <link>https://www.themoviedb.org/movie/1375441</link>
+      <guid isPermaLink="false">tmdb-movie-1375441</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;En 2006, Chris Hansen, presentador de *To Catch a Predator*, se propone hacer historia en la televisión.&lt;/p&gt;</description>
+      <pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>Proyecto Salvación (2026)</title>
       <link>https://www.themoviedb.org/movie/687163</link>
       <guid isPermaLink="false">tmdb-movie-687163</guid>
       <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;El profesor de ciencias Ryland Grace se despierta en una nave espacial a años luz de casa sin recordar quién es ni cómo ha llegado hasta allí. A medida que recupera la memoria, empieza a descubrir su misión: resolver el enigma de la misteriosa sustancia que provoca la extinción del sol. Deberá recurrir a sus conocimientos científicos y a sus ideas poco ortodoxas para salvar todo lo que hay en la Tierra de la extinción... pero una amistad inesperada significa que quizá no tenga que hacerlo solo.&lt;/p&gt;</description>
       <pubDate>Sun, 15 Mar 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/umtXaHDmICqfgoQGghx11Y3sSCW.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>El gemelo (2027)</title>
-      <link>https://www.themoviedb.org/tv/249037</link>
-      <guid isPermaLink="false">tmdb-tv-249037</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;Tras un trágico accidente, un hombre desesperado pide ayuda a su distanciado gemelo y su cuñada, pero su reencuentro desata una cadena de devastadores sucesos.&lt;/p&gt;</description>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/jVngpjvlTHJBCIejlGCPjkRZGA4.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Yellowjackets (2021)</title>
-      <link>https://www.themoviedb.org/tv/117488</link>
-      <guid isPermaLink="false">tmdb-tv-117488</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;Después de un accidente de avión en las profundidades de Ontario, los miembros de un equipo de fútbol femenino son los únicos supervivientes del accidente. Las chicas de secundaria tendrán que luchar por su supervivencia contra los clanes caníbales.&lt;/p&gt;</description>
-      <pubDate>Sun, 14 Nov 2021 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Godzilla Minus Zero (2026)</title>
@@ -239,12 +207,44 @@
       <enclosure url="https://image.tmdb.org/t/p/w1280/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Yo soy Rocky (2026)</title>
-      <link>https://www.themoviedb.org/movie/1286656</link>
-      <guid isPermaLink="false">tmdb-movie-1286656</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;La electrizante historia real de un actor desconocido con la convicción inquebrantable de que no solo estaba destinado a escribir *Rocky*, sino a ser Rocky Balboa. Tras recibir negativas constantes, Sylvester Stallone lo apuesta todo a sí mismo y se mantiene firme en su empeño de interpretar el papel protagonista, contra todo pronóstico.&lt;/p&gt;</description>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg" type="image/jpeg" length="0"/>
+      <title>Toy Story 5 (2026)</title>
+      <link>https://www.themoviedb.org/movie/1084244</link>
+      <guid isPermaLink="false">tmdb-movie-1084244</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;Los juguetes de Bonnie se enfrentan a otra amenaza cuando la niña recibe una tableta llamada Lilypad, la cual absorbe toda su atención y pone en peligro el juego tradicional. Todos deben unirse para competir contra la tecnología y recuperar su lugar.&lt;/p&gt;</description>
+      <pubDate>Wed, 17 Jun 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/qjTqY5coNiz6sVtPng40IzltsoN.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Misiones cruzadas 2 (2026)</title>
+      <link>https://www.themoviedb.org/movie/1579433</link>
+      <guid isPermaLink="false">tmdb-movie-1579433</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;Justo cuando la vida vuelve a la normalidad, una misión secreta irrumpe en la vida de un ex agente y su esposa, una detective: recuperar un tesoro real perdido de la dinastía Joseon.&lt;/p&gt;</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/2L9USMyzeNsSNY3wjyBhrpYZOPS.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Angry Birds 3: La Pelicula (2026)</title>
+      <link>https://www.themoviedb.org/movie/1300926</link>
+      <guid isPermaLink="false">tmdb-movie-1300926</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;Red se enfrenta a su mayor desafío hasta la fecha: sobrevivir a la paternidad mientras salva el mundo.&lt;/p&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Frisco King (2026)</title>
+      <link>https://www.themoviedb.org/tv/296244</link>
+      <guid isPermaLink="false">tmdb-tv-296244</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos.&lt;/p&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/6XqgGafxytktuDAdVBmDpJxzEnT.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Puedes verlo todo (2026)</title>
+      <link>https://www.themoviedb.org/movie/1765072</link>
+      <guid isPermaLink="false">tmdb-movie-1765072</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Tendencia global&lt;/p&gt;&lt;p&gt;Treinta y cuatro días antes de ingresar en prisión, la famosa fundadora de Theranos, Elizabeth Holmes, invita a un equipo de rodaje escéptico a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo se convierte en un alucinante viaje de tres años.&lt;/p&gt;</description>
+      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/9rPqDhrZu82mI3ckisMWIKKJod8.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
