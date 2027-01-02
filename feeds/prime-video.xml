@@ -5,7 +5,21 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/prime-video.xml</link>
     <description>Películas y series estrenadas disponibles en Prime Video. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Sat, 02 Jan 2027 03:58:49 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:58:13 +0000</lastBuildDate>
+    <item>
+      <title>Super Jett</title>
+      <link>https://trakt.tv/shows/super-wings</link>
+      <guid isPermaLink="false">trakt-show-71026</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T24E11 — Episode 11&lt;/p&gt;&lt;p&gt;Emitido: 01/01/2027&lt;/p&gt;&lt;p&gt;SUPER WINGS™
+
+¿A dónde volamos hoy?  Haz las maletas y prepárate para viajar por el mundo con Super Wings™, los nuevos héroes del transporte. Acompaña a Jett y sus compañeros en sus envíos alrededor del mundo y vive unas increíbles aventuras descubriendo nuevos lugares y aprende nuevas palabras de diferentes idiomas.
+
+¿Estás preparado para volar?
+
+SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 y co-producida por FunnyFlux Entertainment en Corea del Sur, Qianqi Animation en China, y Little Airplane Productions en los Estados Unidos, con ayudas en la producción de Educational Broadcasting System y CJ E&amp;M en South Korea, ademas de KOCCA.&lt;/p&gt;</description>
+      <pubDate>Sat, 02 Jan 2027 04:30:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/vwgC68MFTgrLaTBaXFnsVAb6y1W.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>Tougen Anki</title>
       <link>https://trakt.tv/shows/tougen-anki</link>
@@ -13,20 +27,6 @@
       <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T02E14 — Episode 14&lt;/p&gt;&lt;p&gt;Emitido: 01/01/2027&lt;/p&gt;&lt;p&gt;Los descendientes de Momotarou y Oni han tenido una rivalidad de siglos. Shiki Ichinose, un adolescente rebelde, descubre que su padre adoptivo, Tsuyoshi, ha estado ocultando su origen Oni. Cuando un Momotarou llega buscando a Shiki, Tsuyoshi muere protegiéndolo, revelando la verdad y despertando el poder Oni de Shiki, quien se transforma en un monstruo lleno de furia.  Atraído por este estallido, Naito Mudano, un profesor Oni, lo lleva a la Academia Rakshasa, donde Shiki debe aprender a controlar su naturaleza impulsiva y luchar contra su sangre demoníaca antes de buscar venganza.&lt;/p&gt;</description>
       <pubDate>Fri, 01 Jan 2027 14:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/k7h9p81H6X6TGV70TgOp4TmjXco.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Super Jett</title>
-      <link>https://trakt.tv/shows/super-wings</link>
-      <guid isPermaLink="false">trakt-show-71026</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Prime Video&lt;/p&gt;&lt;p&gt;Último episodio: T24E09 — Episode 9&lt;/p&gt;&lt;p&gt;Emitido: 31/12/2026&lt;/p&gt;&lt;p&gt;SUPER WINGS™
-
-¿A dónde volamos hoy?  Haz las maletas y prepárate para viajar por el mundo con Super Wings™, los nuevos héroes del transporte. Acompaña a Jett y sus compañeros en sus envíos alrededor del mundo y vive unas increíbles aventuras descubriendo nuevos lugares y aprende nuevas palabras de diferentes idiomas.
-
-¿Estás preparado para volar?
-
-SUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 y co-producida por FunnyFlux Entertainment en Corea del Sur, Qianqi Animation en China, y Little Airplane Productions en los Estados Unidos, con ayudas en la producción de Educational Broadcasting System y CJ E&amp;M en South Korea, ademas de KOCCA.&lt;/p&gt;</description>
-      <pubDate>Fri, 01 Jan 2027 04:30:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/vwgC68MFTgrLaTBaXFnsVAb6y1W.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Sweetpea</title>
