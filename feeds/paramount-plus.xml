@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/paramount-plus.xml</link>
     <description>Películas y series estrenadas disponibles en Paramount+. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Fri, 01 Jan 2027 23:46:21 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 01:14:36 +0000</lastBuildDate>
     <item>
       <title>Frisco King</title>
       <link>https://trakt.tv/shows/frisco-king</link>
@@ -111,6 +111,14 @@ La tensión aumenta cuando Bode es asignado al programa en su pequeño pueblo na
       <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Paramount+&lt;/p&gt;&lt;p&gt;Último episodio: T09E10 — Albatross&lt;/p&gt;&lt;p&gt;Emitido: 14/12/2026&lt;/p&gt;&lt;p&gt;La unidad de élite de la oficina del FBI en Nueva York ofrece todos sus talentos, intelecto y experiencia técnica en casos importantes para mantener a salvo a Nueva York y el país.&lt;/p&gt;</description>
       <pubDate>Tue, 15 Dec 2026 01:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/j9nU0GHNakbQhoFCDE61OrvMjTC.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Eternally Yours</title>
+      <link>https://trakt.tv/shows/eternally-yours</link>
+      <guid isPermaLink="false">trakt-show-313630</guid>
+      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Paramount+&lt;/p&gt;&lt;p&gt;Último episodio: T01E09 — Merry Cursemas&lt;/p&gt;&lt;p&gt;Emitido: 10/12/2026&lt;/p&gt;&lt;p&gt;La historia se centra en Liz y Charles, dos vampiros que viven en el Seattle actual. Tras cinco siglos de relación, su apasionado romance se ha convertido en una rutina monótona y aburrida. Su vida da un giro cuando su hija se enamora y comienza a salir con un humano común y corriente, en lugar de elegir a otro vampiro.&lt;/p&gt;</description>
+      <pubDate>Fri, 11 Dec 2026 01:30:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/gwCBpVEwXl21rTPr61MSG5L6nlX.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Fantasmas (US)</title>
@@ -239,14 +247,6 @@ La tensión aumenta cuando Bode es asignado al programa en su pequeño pueblo na
       <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Paramount+&lt;/p&gt;&lt;p&gt;Cuando el Avatar Aang, el último maestro del aire del mundo, descubre un poder ancestral que podría salvar a su cultura de la extinción, él y sus amigos se lanzan a la búsqueda de ese poder antes de que caiga en malas manos.&lt;/p&gt;</description>
       <pubDate>Fri, 24 Jul 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/ezbrL1dMymKQZw7mDEWa2ZTzN7d.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>La Patrulla Canina: La dino película (2026)</title>
-      <link>https://www.themoviedb.org/movie/1185806</link>
-      <guid isPermaLink="false">tmdb-movie-1185806</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Paramount+&lt;/p&gt;&lt;p&gt;Cuando una fuerte tormenta deja a la patrulla canina varada en una isla inexplorada llena de dinosaurios vivos, los cachorros deben unirse a su nuevo aliado, Rex, para detener al alcalde Humdinger antes de que la codicia de este provoque una catastrófica erupción volcánica.&lt;/p&gt;</description>
-      <pubDate>Thu, 23 Jul 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/6TSxLmwT7j1ugtKi8NyMmdzWAGj.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
