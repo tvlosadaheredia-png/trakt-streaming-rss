@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/hbo-max.xml</link>
     <description>Películas y series estrenadas disponibles en Max. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Sat, 02 Jan 2027 09:51:09 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 10:47:36 +0000</lastBuildDate>
     <item>
       <title>Así es Florida, tío</title>
       <link>https://trakt.tv/shows/it-s-florida-man</link>
@@ -101,6 +101,14 @@
       <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Último episodio: T07E05 — The Running Grave: Part 5&lt;/p&gt;&lt;p&gt;Emitido: 15/12/2026&lt;/p&gt;&lt;p&gt;Cormoran Strike es un veterano de guerra que se convierte en detective privado y trabaja en una pequeña oficina en la calle Denmark de Londres, a pesar de tener heridas psicológicas y físicas. La experiencia de Cormoran como investigador de la Sección de Investigación Especial es importante en la resolución de los casos que han eludido a la policía por algún tiempo. Contará con la ayuda de su asistente de confianza Robin Ellacott.&lt;/p&gt;</description>
       <pubDate>Tue, 15 Dec 2026 21:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/ddkxC9D1dQdyInPGiVMTDXTSr7V.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Harry Potter and the Philosopher's Stone Yule Log (2026)</title>
+      <link>https://www.themoviedb.org/movie/1883281</link>
+      <guid isPermaLink="false">tmdb-movie-1883281</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/yYzqOMrkCj3vqtPiPavmUldt5Sn.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Barrio Sesamo</title>
@@ -237,14 +245,6 @@
       <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
       <pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/qz8m7DGpuhc4RJmCbHsdueQKkTg.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Resident Evil (2026)</title>
-      <link>https://www.themoviedb.org/movie/1423191</link>
-      <guid isPermaLink="false">tmdb-movie-1423191</guid>
-      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Max&lt;/p&gt;&lt;p&gt;Película basada en la saga de videojuegos de Capcom del mismo nombre. En una reinvención totalmente nueva, el mensajero médico Bryan se ve inmerso en una carrera de acción sin descanso por la supervivencia, mientras el caos se desata a su alrededor.&lt;/p&gt;</description>
-      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/3icyRAqgakNcQn6aDVz9libFmBA.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
