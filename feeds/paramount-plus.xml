@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/paramount-plus.xml</link>
     <description>Películas y series estrenadas disponibles en Paramount+. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Sat, 02 Jan 2027 04:58:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:53:21 +0000</lastBuildDate>
     <item>
       <title>Frisco King</title>
       <link>https://trakt.tv/shows/frisco-king</link>
@@ -161,14 +161,6 @@ La tensión aumenta cuando Bode es asignado al programa en su pequeño pueblo na
       <enclosure url="https://image.tmdb.org/t/p/w1280/c6c7RyX97X3Pr2MgI50QdLeVmbE.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>All the Queen's Men</title>
-      <link>https://trakt.tv/shows/all-the-queen-s-men</link>
-      <guid isPermaLink="false">trakt-show-133174</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Paramount+&lt;/p&gt;&lt;p&gt;Último episodio: T05E16 — Let Me Put Y'all on Game&lt;/p&gt;&lt;p&gt;Emitido: 02/12/2026&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
-      <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/8cRV6nGfJGbqcqUwh1ZpTigqCzU.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
       <title>The JLO Show (2026)</title>
       <link>https://www.themoviedb.org/movie/1773727</link>
       <guid isPermaLink="false">tmdb-movie-1773727</guid>
@@ -247,6 +239,14 @@ La tensión aumenta cuando Bode es asignado al programa en su pequeño pueblo na
       <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Paramount+&lt;/p&gt;&lt;p&gt;Cuando el Avatar Aang, el último maestro del aire del mundo, descubre un poder ancestral que podría salvar a su cultura de la extinción, él y sus amigos se lanzan a la búsqueda de ese poder antes de que caiga en malas manos.&lt;/p&gt;</description>
       <pubDate>Fri, 24 Jul 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/ezbrL1dMymKQZw7mDEWa2ZTzN7d.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>La Patrulla Canina: La dino película (2026)</title>
+      <link>https://www.themoviedb.org/movie/1185806</link>
+      <guid isPermaLink="false">tmdb-movie-1185806</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Paramount+&lt;/p&gt;&lt;p&gt;Cuando una fuerte tormenta deja a la patrulla canina varada en una isla inexplorada llena de dinosaurios vivos, los cachorros deben unirse a su nuevo aliado, Rex, para detener al alcalde Humdinger antes de que la codicia de este provoque una catastrófica erupción volcánica.&lt;/p&gt;</description>
+      <pubDate>Thu, 23 Jul 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/6TSxLmwT7j1ugtKi8NyMmdzWAGj.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

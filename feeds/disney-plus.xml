@@ -5,7 +5,7 @@
     <link>https://tvlosadaheredia-png.github.io/trakt-streaming-rss/feeds/disney-plus.xml</link>
     <description>Películas y series estrenadas disponibles en Disney+. Disponibilidad agregada de los territorios catalogados por TMDB.</description>
     <language>es-CO</language>
-    <lastBuildDate>Sat, 02 Jan 2027 04:58:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:53:21 +0000</lastBuildDate>
     <item>
       <title>Disney Twisted-Wonderland: La serie</title>
       <link>https://trakt.tv/shows/disney-twisted-wonderland-the-animation</link>
@@ -167,30 +167,6 @@
       <enclosure url="https://image.tmdb.org/t/p/w1280/fe0ZtJD6DdT776olIMbHKpDSW5y.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Spidey y su Superequipo</title>
-      <link>https://trakt.tv/shows/marvel-s-spidey-and-his-amazing-friends</link>
-      <guid isPermaLink="false">trakt-show-127635</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Disney+&lt;/p&gt;&lt;p&gt;Último episodio: T05E21 — A Very Symbie Christmas&lt;/p&gt;&lt;p&gt;Emitido: 02/12/2026&lt;/p&gt;&lt;p&gt;Sigue a Peter Parker, Gwen Stacy y Miles Morales y sus aventuras mientras los jóvenes héroes se unen a Hulk, Ms. Marvel y Black Panther para derrotar a enemigos como Rhino, Doc Ock y Green Goblin y aprender..&lt;/p&gt;</description>
-      <pubDate>Wed, 02 Dec 2026 14:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/7CvmnHAVxhDbYE7jPp0PbKunqqs.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Rivales</title>
-      <link>https://trakt.tv/shows/rivals-2024</link>
-      <guid isPermaLink="false">trakt-show-208921</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Disney+&lt;/p&gt;&lt;p&gt;Último episodio: T02E12 — Episode 12&lt;/p&gt;&lt;p&gt;Emitido: 01/12/2026&lt;/p&gt;&lt;p&gt;Corre el año 1986 y Gran Bretaña está en pleno auge. &quot;Rivales&quot; se adentra en el despiadado mundo de la televisión, donde los peinados son grandes y las ambiciones son aún más grandes. Los acuerdos se negocian en las salas de juntas y en los dormitorios. Nadie puede estar seguro de quién saldrá vencedor. Con todos preocupados sólo por sí mismos, ¿podrá florecer el amor verdadero en esta adaptación tan esperada de la novela superventas Rutshire Chronicles de Jilly Cooper?&lt;/p&gt;</description>
-      <pubDate>Wed, 02 Dec 2026 03:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/vPw5Gpg0YEEk1VsE8QlmyTxIJuU.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Doc (EEUU)</title>
-      <link>https://trakt.tv/shows/doc-2025</link>
-      <guid isPermaLink="false">trakt-show-255055</guid>
-      <description>&lt;p&gt;&lt;b&gt;Serie&lt;/b&gt; · Disney+&lt;/p&gt;&lt;p&gt;Último episodio: T03E09 — When It Rains...&lt;/p&gt;&lt;p&gt;Emitido: 01/12/2026&lt;/p&gt;&lt;p&gt;La doctora Amy Elias, que pierde la memoria durante un accidente de coche. Debe volver a ser interna y reconstruir de algún modo su vida a partir de los pedazos que le quedan.&lt;/p&gt;</description>
-      <pubDate>Wed, 02 Dec 2026 02:00:00 +0000</pubDate>
-      <enclosure url="https://image.tmdb.org/t/p/w1280/iTt37Rl8AidvU5aQf5M4odroCuF.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
       <title>The Wonderful World of Disney: Holiday Spectacular (2026)</title>
       <link>https://www.themoviedb.org/movie/1844859</link>
       <guid isPermaLink="false">tmdb-movie-1844859</guid>
@@ -245,6 +221,29 @@
       <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Disney+&lt;/p&gt;&lt;p&gt;Dasher es la reno más rápida del mundo, pero vive bajo el sol de un circo ambulante y sueña con la nieve del Polo Norte. Una noche de tormenta, escapa en busca del hogar que imagina y se embarca en una aventura que cambiará la Navidad para siempre. Por el camino, descubrirá qué significa sentirse en casa.&lt;/p&gt;</description>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
       <enclosure url="https://image.tmdb.org/t/p/w1280/sqkwlQgZnrCI99I4wFFphhI0CY4.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Mickey: Solo en casa (2026)</title>
+      <link>https://www.themoviedb.org/movie/1715686</link>
+      <guid isPermaLink="false">tmdb-movie-1715686</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Disney+&lt;/p&gt;&lt;p&gt;Cuando la pandilla se deja en casa sin querer a Mickey y Pluto por Navidad, la pareja debe proteger su cena de Nochebuena de unos peludos ladrones. Mientras, Minnie y sus amigos vuelven corriendo a casa.&lt;/p&gt;</description>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/pP46ZQ9o8ibKMmopr4cIBlIX9x9.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Time+ (2026)</title>
+      <link>https://www.themoviedb.org/movie/1853999</link>
+      <guid isPermaLink="false">tmdb-movie-1853999</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Disney+&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://image.tmdb.org/t/p/w1280/uxdXPW4ZNWXDxwFxkvnXsguRPty.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Viljen til sejr (2026)</title>
+      <link>https://www.themoviedb.org/movie/1843337</link>
+      <guid isPermaLink="false">tmdb-movie-1843337</guid>
+      <description>&lt;p&gt;&lt;b&gt;Película&lt;/b&gt; · Disney+&lt;/p&gt;&lt;p&gt;Sin sinopsis disponible.&lt;/p&gt;</description>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
